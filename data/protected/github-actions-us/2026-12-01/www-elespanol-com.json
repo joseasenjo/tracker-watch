@@ -1,0 +1,4400 @@
+{
+  "schema_version": "0.2",
+  "tool": {
+    "name": "traceguard",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-12-01T22:26:06+00:00",
+  "site": {
+    "name": "El Español",
+    "url": "https://www.elespanol.com",
+    "first_party_domains": [
+      "elespanol.com"
+    ]
+  },
+  "measurement": {
+    "vantage": "github-actions-us",
+    "locale": "en-US",
+    "timezone": "UTC",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36 TraceGuard/0.1.0",
+    "browser": "chromium 153.0.8010.12",
+    "playwright": "1.63.0",
+    "passes": 2,
+    "observe_seconds": 12.0,
+    "min_requests": 5,
+    "pause_seconds": 3.0,
+    "interaction": "none",
+    "tracker_list": "trackers.seed.json",
+    "blocklist": {
+      "name": "EasyPrivacy",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "sha256": "161c2f86cc60ffdf807327479d9e175cb5e8c09e7f9ed0ba75e01b5b5450f096",
+      "rules_total": 56868,
+      "rules_applied": 47539,
+      "rules_skipped": 9329,
+      "subset": "domain rules (||host^) with party and resource-type options only"
+    }
+  },
+  "summary": {
+    "passes_total": 2,
+    "passes_ok": 2,
+    "status": "ok",
+    "confidence": "high",
+    "failed_passes": {},
+    "http_status": 200,
+    "final_url": "https://www.elespanol.com/",
+    "navigation_redirects": [],
+    "security_headers": {
+      "strict_transport_security": true,
+      "content_security_policy": "header"
+    },
+    "tls_protocol": "TLS 1.3",
+    "metrics": {
+      "third_party_requests": 25,
+      "third_party_domains": 10,
+      "tracking_requests": 12,
+      "total_bytes": 5066870,
+      "third_party_bytes": 1003862,
+      "tracking_bytes": 506430,
+      "tracking_services": 4,
+      "third_party_cookies": 0,
+      "cookies_total": 2,
+      "storage_items": 6
+    },
+    "third_party_domains": [
+      {
+        "domain": "amazon-adsystem.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "cloudfront.net",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "doubleclick.net",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "eestatic.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "google.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "mrf.io",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "newsroom.bi",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "spreaker.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "ssm.codes",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "utiqcontent.com",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "services": [
+      {
+        "service": "amazon-adsystem.com",
+        "entity": "Amazon",
+        "category": "advertising",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "service": "doubleclick.net",
+        "entity": "Google",
+        "category": "advertising",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "service": "mrf.io",
+        "entity": "Marfeel",
+        "category": "analytics",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "service": "newsroom.bi",
+        "entity": "Marfeel",
+        "category": "analytics",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "observations": [
+      {
+        "kind": "key_listener",
+        "script_domain": "elespanol.com",
+        "party": "first",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "mrf.io",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "internal_requests_blocked": 0,
+    "protection": {
+      "blocked_requests": 4,
+      "blocked_domains": [
+        "cxense.com",
+        "newsroom.bi",
+        "scorecardresearch.com",
+        "sensic.net"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "THIRD_PARTY_REQUESTS",
+      "severity": "info",
+      "text": "During a 12-second window with no user interaction, the page made 25 requests to 10 third-party domains (median of 2 passes).",
+      "evidence": {
+        "requests": 25,
+        "domains": 10
+      }
+    },
+    {
+      "code": "THIRD_PARTY_WEIGHT",
+      "severity": "info",
+      "text": "Of 5.1 MB transferred in that window (compressed responses that finished loading), 1.0 MB (20%) came from third-party domains, 506 kB of it from services classified as tracking (12 requests).",
+      "evidence": {
+        "total_bytes": 5066870,
+        "third_party_bytes": 1003862,
+        "tracking_bytes": 506430,
+        "tracking_requests": 12
+      }
+    },
+    {
+      "code": "TRACKING_SERVICES",
+      "severity": "notable",
+      "text": "4 third-party services classified as advertising, analytics, social or audience measurement were contacted before any interaction: amazon-adsystem.com (Amazon, advertising), doubleclick.net (Google, advertising), mrf.io (Marfeel, analytics), newsroom.bi (Marfeel, analytics).",
+      "evidence": {
+        "services": [
+          {
+            "service": "amazon-adsystem.com",
+            "entity": "Amazon",
+            "category": "advertising",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          },
+          {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          },
+          {
+            "service": "mrf.io",
+            "entity": "Marfeel",
+            "category": "analytics",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          },
+          {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "PROTECTION_LIST_APPLIED",
+      "severity": "info",
+      "text": "With the EasyPrivacy filter list applied (domain rules only, 47539 rules), 4 requests were blocked. The page still made 25 requests to 10 third-party domains, including 4 tracking services in our list.",
+      "evidence": {
+        "blocked_requests": 4,
+        "blocked_domains": [
+          "cxense.com",
+          "newsroom.bi",
+          "scorecardresearch.com",
+          "sensic.net"
+        ]
+      }
+    }
+  ],
+  "runs": [
+    {
+      "pass": 1,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.elespanol.com/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": true,
+        "content_security_policy": "header"
+      },
+      "tls_protocol": "TLS 1.3",
+      "requests": [
+        {
+          "t_ms": 44,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.elespanol.com/",
+          "host": "www.elespanol.com",
+          "bytes": 122572,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 150,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/css/index.css",
+          "host": "s3.elespanol.com",
+          "bytes": 50157,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 164,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/portada_module.min.js",
+          "host": "s3.elespanol.com",
+          "bytes": 42682,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 175,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/outside-helper.min.js",
+          "host": "s3.elespanol.com",
+          "bytes": 4553,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 176,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414958.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 77529,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 177,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415104.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 101221,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 240,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414633.png",
+          "host": "s3.elespanol.com",
+          "bytes": 106350,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 241,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415248.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 69225,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 241,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414963.png",
+          "host": "s3.elespanol.com",
+          "bytes": 14615,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 242,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415396.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 85116,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 244,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414787.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 40502,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 245,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414990.png",
+          "host": "s3.elespanol.com",
+          "bytes": 89873,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 246,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415116.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 125510,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 246,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11107737.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 22193,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 247,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11306096.png",
+          "host": "s3.elespanol.com",
+          "bytes": 4894,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 247,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11126302.png",
+          "host": "s3.elespanol.com",
+          "bytes": 8803,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 248,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11373529.png",
+          "host": "s3.elespanol.com",
+          "bytes": 5058,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 249,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10800767.png",
+          "host": "s3.elespanol.com",
+          "bytes": 5306,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 258,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s2.elespanol.com/upload/bc/eventos/2026/foro-valencia-html-libre.svg",
+          "host": "s2.elespanol.com",
+          "bytes": 53006,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 259,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11410974.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 7506,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 260,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11410975.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 10184,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 260,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11410977.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5332,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 261,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11410978.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5582,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 263,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411011.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 7689,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 265,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411012.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4501,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 265,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411014.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4632,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 267,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411016.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4479,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 268,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411017.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4766,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 270,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411019.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 3263,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 271,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411020.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 7454,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 272,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411022.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 13815,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 274,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415090.png",
+          "host": "s3.elespanol.com",
+          "bytes": 9209,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 277,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411023.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 7287,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 279,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411025.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4475,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 279,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411026.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 8902,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 280,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411028.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5550,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 282,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411029.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5314,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 283,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411030.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 3943,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 283,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411031.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5237,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 284,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411032.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5492,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 285,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411033.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4653,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 288,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411034.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 6028,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 289,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411035.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 6156,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 291,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411036.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 6750,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 291,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411037.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4651,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 292,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411038.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 6448,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 292,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411040.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 14833,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 293,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943186.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 3297,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 294,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11309257.png",
+          "host": "s3.elespanol.com",
+          "bytes": 10169,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 294,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11314313.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 59379,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 294,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11151463.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 4031,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 295,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943212.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 7443,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 295,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11247146.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 9347,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 296,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11360418.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 8338,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 296,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414747.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 7662,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 297,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943200.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 51715,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 297,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414748.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 7662,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 298,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11321955.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 13616,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 298,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11126599.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 14546,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 299,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943202.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 117134,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 299,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943203.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 39152,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 300,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943207.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 2399,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 300,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943204.png",
+          "host": "s3.elespanol.com",
+          "bytes": 3034,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 301,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11362415.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 8042,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 301,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943217.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 7963,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 302,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943220.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 6826,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 302,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/coveredicion/lastcoverhome_v4.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 17212,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 348,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10921783.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 14023,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 348,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/logo_edition.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 14895,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 349,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/link-plus.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 556,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 350,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/open-sans/open-sans-latin-wght-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 48773,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 351,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/IconosElEspanol/IconosElEspanol.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 17135,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 352,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs/roboto/roboto-latin-400-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 21044,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 352,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/noto-serif/noto-serif-latin-wght-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 37195,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 354,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs/roboto/roboto-latin-700-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 21427,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 355,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/petrona/petrona-latin-wght-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 44465,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 356,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/petrona/petrona-latin-wght-italic.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 47533,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 357,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.elespanol.com/resultados/elecciones/generales/modules/v2/2026/29n/",
+          "host": "www.elespanol.com",
+          "bytes": 3943,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 411,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://widget.spreaker.com/player",
+          "host": "widget.spreaker.com",
+          "bytes": 3132,
+          "domain": "spreaker.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 452,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/logos-stories/elcultural.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 51249,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 452,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/fondo_noticiaP_fake.png",
+          "host": "s3.elespanol.com",
+          "bytes": 484707,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 505,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/css/index-elecciones-generales.css",
+          "host": "s3.elespanol.com",
+          "bytes": 14753,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 505,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/elections_module.min.js",
+          "host": "s3.elespanol.com",
+          "bytes": 6471,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 514,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-2SXNGXWW.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2508,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 514,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-IC4VYIWJ.js",
+          "host": "s3.elespanol.com",
+          "bytes": 9644,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 516,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-ACMJTXIS.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1396,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 517,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-73T5UKXE.js",
+          "host": "s3.elespanol.com",
+          "bytes": 581,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 518,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-YEAPOUZB.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2163,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 520,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-DDKZUC2U.js",
+          "host": "s3.elespanol.com",
+          "bytes": 897,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 520,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-KG6TM5W6.js",
+          "host": "s3.elespanol.com",
+          "bytes": 4624,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 521,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-MMEUHTT6.js",
+          "host": "s3.elespanol.com",
+          "bytes": 627,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 522,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-YQJHARGI.js",
+          "host": "s3.elespanol.com",
+          "bytes": 20882,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 522,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-JIHZFNYO.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2018,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 523,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-HQE6DR5J.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1263,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 524,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-M6ATDESB.js",
+          "host": "s3.elespanol.com",
+          "bytes": 836,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 525,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-NET4YL6Z.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1474,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 525,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-TZPPAOTS.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1160,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 526,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-OQTGMQ7E.js",
+          "host": "s3.elespanol.com",
+          "bytes": 864,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 526,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-R5CCZ6FY.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2199,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 527,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-6YAXE45T.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1440,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 527,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-GJ22WQTS.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1417,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 528,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-DREJNCTO.js",
+          "host": "s3.elespanol.com",
+          "bytes": 3130,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 530,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-ALB4KAVO.js",
+          "host": "s3.elespanol.com",
+          "bytes": 807,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 531,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-356YTWWU.js",
+          "host": "s3.elespanol.com",
+          "bytes": 881,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 531,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-LICJQMUY.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1211,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 533,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-PBXD6GCX.js",
+          "host": "s3.elespanol.com",
+          "bytes": 6227,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 533,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://widget.spreaker.com/player-base-70044644c50bccbe24b2.js",
+          "host": "widget.spreaker.com",
+          "bytes": 211653,
+          "domain": "spreaker.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 544,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/logos-stories/mascotario.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 14460,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 544,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/bg-suscription-1.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 491,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 545,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/playfair-display/playfair-display-latin-wght-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 38893,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 573,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-PGZ23SI7.js",
+          "host": "s3.elespanol.com",
+          "bytes": 695,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 574,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-3IJU2XUU.js",
+          "host": "s3.elespanol.com",
+          "bytes": 4149,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 649,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://widget.spreaker.com/3fc945b8060c503f649871b37b67cfc2.svg",
+          "host": "widget.spreaker.com",
+          "bytes": 700,
+          "domain": "spreaker.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 650,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://widget.spreaker.com/dfa4bfcc0c136469540b2d50b8437224.svg",
+          "host": "widget.spreaker.com",
+          "bytes": 4436,
+          "domain": "spreaker.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 655,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://d3770qakewhkht.cloudfront.net/episode_69098857.gz.json",
+          "host": "d3770qakewhkht.cloudfront.net",
+          "bytes": 4741,
+          "domain": "cloudfront.net",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 661,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://d3wo5wojvuv7l.cloudfront.net/t_square_limited_720/images.spreaker.com/original/32cce5e54e84bd9956fdf4af7f56d4c0.jpg",
+          "host": "d3wo5wojvuv7l.cloudfront.net",
+          "bytes": 51840,
+          "domain": "cloudfront.net",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 754,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/ddf34e44-5386-4edd-8cfd-41b236983182/loader.js",
+          "host": "s3.elespanol.com",
+          "bytes": 72474,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 755,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/VideoSliderManager-SDA5463E.js",
+          "host": "s3.elespanol.com",
+          "bytes": 166051,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 769,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpParticipation-7LHICJHP.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1149,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 770,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpElectionsDoublePieChart-UTZDWZFY.js",
+          "host": "s3.elespanol.com",
+          "bytes": 3399,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 770,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpResults-F3N66GLI.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2265,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 771,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpSearcher-6NOWGA7Y.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1676,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 771,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpAutonomicMap-GWXF7HOL.js",
+          "host": "s3.elespanol.com",
+          "bytes": 7957,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 781,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414317.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 9729,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 781,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414668.png",
+          "host": "s3.elespanol.com",
+          "bytes": 15266,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 782,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414600.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 48329,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 782,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414175.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 122478,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 783,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415371.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 70718,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 784,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415444.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 10291,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 784,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11390793.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 45507,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 785,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10509212.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 45954,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 786,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415219.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 91601,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 787,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11223593.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 32099,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 787,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415231.png",
+          "host": "s3.elespanol.com",
+          "bytes": 40270,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 788,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415117.png",
+          "host": "s3.elespanol.com",
+          "bytes": 21102,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 803,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11404628.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 127279,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 818,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-XR6QFLZW.js",
+          "host": "s3.elespanol.com",
+          "bytes": 38115,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 819,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-ID3KL4MF.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1521,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 819,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-SEZPRMEZ.js",
+          "host": "s3.elespanol.com",
+          "bytes": 969,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 820,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-TXOGLJ5O.js",
+          "host": "s3.elespanol.com",
+          "bytes": 586,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 821,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/sdk.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "s3.elespanol.com",
+          "bytes": 150701,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 821,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2026/29n/modules/congress/search/",
+          "host": "www.elespanol.com",
+          "bytes": 119920,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 884,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://s1.eestatic.com/assets/js/elections/v1/vendors/elections/topojson_ee_prov.json",
+          "host": "s1.eestatic.com",
+          "bytes": 25570,
+          "domain": "eestatic.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 884,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2026/29n/pages/congress/",
+          "host": "www.elespanol.com",
+          "bytes": 8492,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 885,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2026/29n/pages/senate/",
+          "host": "www.elespanol.com",
+          "bytes": 1902,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 940,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_gcm_gcm_js.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1790,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 941,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/gpp-library.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "s3.elespanol.com",
+          "bytes": 20455,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 944,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/ui-web-es-web.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "s3.elespanol.com",
+          "bytes": 61198,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 997,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2023/23j/pages/congress/",
+          "host": "www.elespanol.com",
+          "bytes": 7500,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 997,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2023/23j/pages/senate/",
+          "host": "www.elespanol.com",
+          "bytes": 1947,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1060,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://utiqcontent.com/website/logos/utiq-com.svg",
+          "host": "utiqcontent.com",
+          "bytes": 1987,
+          "domain": "utiqcontent.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1061,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://es-config.sensic.net/s2s-web.js",
+          "host": "es-config.sensic.net",
+          "blocked_by_list": true,
+          "domain": "sensic.net",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1064,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sb.scorecardresearch.com/cs/19999699/beacon.js",
+          "host": "sb.scorecardresearch.com",
+          "blocked_by_list": true,
+          "domain": "scorecardresearch.com",
+          "party": "third",
+          "tracker": {
+            "service": "scorecardresearch.com",
+            "entity": "Comscore",
+            "category": "audience_measurement"
+          }
+        },
+        {
+          "t_ms": 1066,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.mrf.io/statics/marfeel-sdk.js",
+          "host": "sdk.mrf.io",
+          "bytes": 74822,
+          "domain": "mrf.io",
+          "party": "third",
+          "tracker": {
+            "service": "mrf.io",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1070,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://scripts.ssm.codes/d/elespanolcom.js",
+          "host": "scripts.ssm.codes",
+          "bytes": 118778,
+          "domain": "ssm.codes",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1073,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.cxense.com/ari.js",
+          "host": "cdn.cxense.com",
+          "blocked_by_list": true,
+          "domain": "cxense.com",
+          "party": "third",
+          "tracker": {
+            "service": "cxense.com",
+            "entity": "Piano (Cxense)",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1079,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images//elections/generales-2026/PP-g2026.png",
+          "host": "s3.elespanol.com",
+          "bytes": 7082,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1080,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images//elections/generales-2026/PSOE-g2026.png",
+          "host": "s3.elespanol.com",
+          "bytes": 6649,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1080,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images//elections/generales-2026/VOX-g2026.png",
+          "host": "s3.elespanol.com",
+          "bytes": 7004,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1081,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images//elections/generales-2026/ERC-2026.png",
+          "host": "s3.elespanol.com",
+          "bytes": 7063,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1081,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2026/29n/modules/congress/provinces/",
+          "host": "www.elespanol.com",
+          "bytes": 8492,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1090,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 41910,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1092,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://config.aps.amazon-adsystem.com/configs/3753",
+          "host": "config.aps.amazon-adsystem.com",
+          "bytes": 1086,
+          "domain": "amazon-adsystem.com",
+          "party": "third",
+          "tracker": {
+            "service": "amazon-adsystem.com",
+            "entity": "Amazon",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1093,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2//vendors/prebid/prebid.js",
+          "host": "s3.elespanol.com",
+          "bytes": 108659,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1199,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://client.aps.amazon-adsystem.com/publisher.js",
+          "host": "client.aps.amazon-adsystem.com",
+          "bytes": 87097,
+          "domain": "amazon-adsystem.com",
+          "party": "third",
+          "tracker": {
+            "service": "amazon-adsystem.com",
+            "entity": "Amazon",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1220,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 41419,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1236,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 230409,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1282,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js",
+          "host": "c.amazon-adsystem.com",
+          "bytes": 3152,
+          "domain": "amazon-adsystem.com",
+          "party": "third",
+          "tracker": {
+            "service": "amazon-adsystem.com",
+            "entity": "Amazon",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1316,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/i/22486451388",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 72885,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1321,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612010101/gpt",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 24173,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1903,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWIbOxuqqarTglv_YLOG8JQDSLRaQzr4gPkxuPdXiNfBWfbLuvNPT0SScglGEByKXodGAhdKE5E2Ijnf5FWg1M8aYhsKmrMZmVkufFqML0ofamEDma0WnZrxBfk1A_rdS4YkEa5zg==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1904,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWIbOxuqqarTglv_YLOG8JQDSLRaQzr4gPkxuPdXiNfBWfbLuvNPT0SScglGEByKXodGAhdKE5E2Ijnf5FWg1M8aYhsKmrMZmVkufFqML0ofamEDma0WnZrxBfk1A_rdS4YkEa5zg==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1912,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/f/AGSKWxU92yiCThkOyrp5idYjLC4ujcMcXte4Ry92rweEHyCclCk1dX-ret0W0USelpPWFxcRZbl3GkYIiwUXR3UzzMEIOHW-TJKNnYyiZcRWczBLRXO4o5U9CUrMN53f2-A8ow-51OV5Zg==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 1652,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 6143,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://events.newsroom.bi/ingest.php",
+          "host": "events.newsroom.bi",
+          "blocked_by_list": true,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 6147,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/ingest.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 586,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 6471,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://experiences.newsroom.bi/json/experiences",
+          "host": "experiences.newsroom.bi",
+          "bytes": 808,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 11475,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/recirculation/recirculation.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 484,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 11476,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/recirculation/recirculation.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 484,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "didomi_token",
+          "domain": "elespanol.com",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 366
+        },
+        {
+          "name": "FCCDCF",
+          "domain": "elespanol.com",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 390
+        }
+      ],
+      "storage_items": {
+        "local": 1,
+        "session": 5
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "elespanol.com",
+          "party": "first"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "mrf.io",
+          "party": "third"
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.elespanol.com/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": true,
+        "content_security_policy": "header"
+      },
+      "tls_protocol": "TLS 1.3",
+      "requests": [
+        {
+          "t_ms": 27,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.elespanol.com/",
+          "host": "www.elespanol.com",
+          "bytes": 122572,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 122,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/css/index.css",
+          "host": "s3.elespanol.com",
+          "bytes": 50157,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 144,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/portada_module.min.js",
+          "host": "s3.elespanol.com",
+          "bytes": 42682,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 155,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/outside-helper.min.js",
+          "host": "s3.elespanol.com",
+          "bytes": 4553,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 156,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414958.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 77529,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 156,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415104.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 101221,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 219,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414633.png",
+          "host": "s3.elespanol.com",
+          "bytes": 106350,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 220,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415248.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 69225,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 220,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414963.png",
+          "host": "s3.elespanol.com",
+          "bytes": 14615,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 221,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415396.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 85116,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 222,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414787.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 40502,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 223,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414990.png",
+          "host": "s3.elespanol.com",
+          "bytes": 89873,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 223,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415116.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 125510,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 224,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11107737.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 22193,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 224,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11306096.png",
+          "host": "s3.elespanol.com",
+          "bytes": 4894,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 225,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11126302.png",
+          "host": "s3.elespanol.com",
+          "bytes": 8803,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 225,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11373529.png",
+          "host": "s3.elespanol.com",
+          "bytes": 5058,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 226,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10800767.png",
+          "host": "s3.elespanol.com",
+          "bytes": 5306,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 226,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s2.elespanol.com/upload/bc/eventos/2026/foro-valencia-html-libre.svg",
+          "host": "s2.elespanol.com",
+          "bytes": 53006,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 227,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11410974.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 7506,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 227,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11410975.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 10184,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 228,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11410977.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5332,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 229,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11410978.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5582,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 229,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411011.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 7689,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 230,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411012.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4501,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 230,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411014.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4632,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 231,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411016.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4479,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 232,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411017.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4766,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 232,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411019.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 3263,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 233,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411020.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 7454,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 233,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411022.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 13815,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 234,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415090.png",
+          "host": "s3.elespanol.com",
+          "bytes": 9209,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 234,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411023.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 7287,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 235,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411025.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4475,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 236,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411026.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 8902,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 236,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411028.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5550,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 237,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411029.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5314,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 237,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411030.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 3943,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 238,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411031.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5237,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 239,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411032.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 5492,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 240,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411033.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4653,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 240,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411034.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 6028,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 241,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411035.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 6156,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 241,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411036.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 6750,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 242,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411037.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 4651,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 242,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411038.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 6448,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 243,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11411040.avif",
+          "host": "s3.elespanol.com",
+          "bytes": 14833,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 243,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943186.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 3297,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 244,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11309257.png",
+          "host": "s3.elespanol.com",
+          "bytes": 10169,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 244,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11314313.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 59379,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 244,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11151463.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 4031,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 246,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943212.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 7443,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 247,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11247146.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 9347,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 247,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11360418.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 8338,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 248,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414747.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 7662,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 248,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943200.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 51715,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 249,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414748.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 7662,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 249,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11321955.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 13616,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 250,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11126599.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 14546,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 250,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943202.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 117134,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 251,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943203.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 39152,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 252,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943207.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 2399,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 252,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943204.png",
+          "host": "s3.elespanol.com",
+          "bytes": 3034,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 253,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11362415.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 8042,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 253,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943217.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 7963,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 253,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10943220.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 6826,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 254,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/coveredicion/lastcoverhome_v4.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 17212,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 279,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10921783.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 14023,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 280,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/logo_edition.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 14895,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 280,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/link-plus.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 556,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 281,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/open-sans/open-sans-latin-wght-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 48773,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 281,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/IconosElEspanol/IconosElEspanol.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 17135,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 282,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs/roboto/roboto-latin-400-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 21044,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 282,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/noto-serif/noto-serif-latin-wght-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 37195,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 283,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs/roboto/roboto-latin-700-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 21427,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 283,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/petrona/petrona-latin-wght-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 44465,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 284,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/petrona/petrona-latin-wght-italic.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 47533,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 285,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.elespanol.com/resultados/elecciones/generales/modules/v2/2026/29n/",
+          "host": "www.elespanol.com",
+          "bytes": 3943,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 308,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/logos-stories/elcultural.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 51249,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 326,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://widget.spreaker.com/player",
+          "host": "widget.spreaker.com",
+          "bytes": 3132,
+          "domain": "spreaker.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 362,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/fondo_noticiaP_fake.png",
+          "host": "s3.elespanol.com",
+          "bytes": 484707,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 362,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/logos-stories/mascotario.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 14460,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 447,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-2SXNGXWW.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2508,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 447,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-IC4VYIWJ.js",
+          "host": "s3.elespanol.com",
+          "bytes": 9644,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 450,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-ACMJTXIS.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1396,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 451,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-73T5UKXE.js",
+          "host": "s3.elespanol.com",
+          "bytes": 581,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 451,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-YEAPOUZB.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2163,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 452,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-DDKZUC2U.js",
+          "host": "s3.elespanol.com",
+          "bytes": 897,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 452,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-KG6TM5W6.js",
+          "host": "s3.elespanol.com",
+          "bytes": 4624,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 453,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-MMEUHTT6.js",
+          "host": "s3.elespanol.com",
+          "bytes": 627,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 453,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-YQJHARGI.js",
+          "host": "s3.elespanol.com",
+          "bytes": 20882,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 454,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-JIHZFNYO.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2018,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 454,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-HQE6DR5J.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1263,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 455,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-M6ATDESB.js",
+          "host": "s3.elespanol.com",
+          "bytes": 836,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 456,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-NET4YL6Z.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1474,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 456,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-TZPPAOTS.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1160,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 457,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-OQTGMQ7E.js",
+          "host": "s3.elespanol.com",
+          "bytes": 864,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 457,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-R5CCZ6FY.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2199,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 458,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-6YAXE45T.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1440,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 458,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-GJ22WQTS.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1417,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 459,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-DREJNCTO.js",
+          "host": "s3.elespanol.com",
+          "bytes": 3130,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 459,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-ALB4KAVO.js",
+          "host": "s3.elespanol.com",
+          "bytes": 807,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 460,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-356YTWWU.js",
+          "host": "s3.elespanol.com",
+          "bytes": 881,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 461,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-LICJQMUY.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1211,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 461,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-PBXD6GCX.js",
+          "host": "s3.elespanol.com",
+          "bytes": 6227,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 462,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/css/index-elecciones-generales.css",
+          "host": "s3.elespanol.com",
+          "bytes": 14753,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 463,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/elections_module.min.js",
+          "host": "s3.elespanol.com",
+          "bytes": 6471,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 464,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://widget.spreaker.com/player-base-70044644c50bccbe24b2.js",
+          "host": "widget.spreaker.com",
+          "bytes": 211651,
+          "domain": "spreaker.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 483,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images/bg-suscription-1.svg",
+          "host": "s3.elespanol.com",
+          "bytes": 491,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 483,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/fonts/fs-variable/playfair-display/playfair-display-latin-wght-normal.woff2",
+          "host": "s3.elespanol.com",
+          "bytes": 38893,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 574,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://widget.spreaker.com/3fc945b8060c503f649871b37b67cfc2.svg",
+          "host": "widget.spreaker.com",
+          "bytes": 702,
+          "domain": "spreaker.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 574,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://widget.spreaker.com/dfa4bfcc0c136469540b2d50b8437224.svg",
+          "host": "widget.spreaker.com",
+          "bytes": 4439,
+          "domain": "spreaker.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 576,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://d3770qakewhkht.cloudfront.net/episode_69098857.gz.json",
+          "host": "d3770qakewhkht.cloudfront.net",
+          "bytes": 4744,
+          "domain": "cloudfront.net",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 576,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://d3wo5wojvuv7l.cloudfront.net/t_square_limited_720/images.spreaker.com/original/32cce5e54e84bd9956fdf4af7f56d4c0.jpg",
+          "host": "d3wo5wojvuv7l.cloudfront.net",
+          "bytes": 51838,
+          "domain": "cloudfront.net",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 604,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-PGZ23SI7.js",
+          "host": "s3.elespanol.com",
+          "bytes": 695,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 605,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-3IJU2XUU.js",
+          "host": "s3.elespanol.com",
+          "bytes": 4149,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 690,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/ddf34e44-5386-4edd-8cfd-41b236983182/loader.js",
+          "host": "s3.elespanol.com",
+          "bytes": 72474,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 690,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/VideoSliderManager-SDA5463E.js",
+          "host": "s3.elespanol.com",
+          "bytes": 166051,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 710,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414317.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 9729,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 710,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414668.png",
+          "host": "s3.elespanol.com",
+          "bytes": 15266,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 711,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414600.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 48329,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 713,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414175.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 122478,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 713,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415371.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 70718,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 714,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415444.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 10291,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 714,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11390793.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 45507,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 715,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/10509212.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 45954,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 715,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415219.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 91601,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 716,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11223593.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 32099,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 716,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415231.png",
+          "host": "s3.elespanol.com",
+          "bytes": 40270,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 717,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11415117.png",
+          "host": "s3.elespanol.com",
+          "bytes": 21102,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 723,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpParticipation-7LHICJHP.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1149,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 723,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpElectionsDoublePieChart-UTZDWZFY.js",
+          "host": "s3.elespanol.com",
+          "bytes": 3399,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 724,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpResults-F3N66GLI.js",
+          "host": "s3.elespanol.com",
+          "bytes": 2265,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 724,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpSearcher-6NOWGA7Y.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1676,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 726,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/nhfpAutonomicMap-GWXF7HOL.js",
+          "host": "s3.elespanol.com",
+          "bytes": 7957,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 736,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/k/imgp/cms/elespanol/11404628.jpg",
+          "host": "s3.elespanol.com",
+          "bytes": 127279,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 745,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2/chunk-ID3KL4MF.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1521,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 745,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/sdk.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "s3.elespanol.com",
+          "bytes": 150701,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 764,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-XR6QFLZW.js",
+          "host": "s3.elespanol.com",
+          "bytes": 38115,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 767,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-SEZPRMEZ.js",
+          "host": "s3.elespanol.com",
+          "bytes": 969,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 767,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets/js/elections/v1/esp/chunk-TXOGLJ5O.js",
+          "host": "s3.elespanol.com",
+          "bytes": 586,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 771,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2026/29n/modules/congress/search/",
+          "host": "www.elespanol.com",
+          "bytes": 119920,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 863,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_gcm_gcm_js.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "s3.elespanol.com",
+          "bytes": 1790,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 864,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/gpp-library.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "s3.elespanol.com",
+          "bytes": 20455,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 867,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/eprivacy/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/ui-web-es-web.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "s3.elespanol.com",
+          "bytes": 61198,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 890,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2026/29n/pages/senate/",
+          "host": "www.elespanol.com",
+          "bytes": 1902,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 891,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://s1.eestatic.com/assets/js/elections/v1/vendors/elections/topojson_ee_prov.json",
+          "host": "s1.eestatic.com",
+          "bytes": 25570,
+          "domain": "eestatic.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 891,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2026/29n/pages/congress/",
+          "host": "www.elespanol.com",
+          "bytes": 8492,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 963,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://utiqcontent.com/website/logos/utiq-com.svg",
+          "host": "utiqcontent.com",
+          "bytes": 1987,
+          "domain": "utiqcontent.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 963,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://es-config.sensic.net/s2s-web.js",
+          "host": "es-config.sensic.net",
+          "blocked_by_list": true,
+          "domain": "sensic.net",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 964,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sb.scorecardresearch.com/cs/19999699/beacon.js",
+          "host": "sb.scorecardresearch.com",
+          "blocked_by_list": true,
+          "domain": "scorecardresearch.com",
+          "party": "third",
+          "tracker": {
+            "service": "scorecardresearch.com",
+            "entity": "Comscore",
+            "category": "audience_measurement"
+          }
+        },
+        {
+          "t_ms": 964,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.mrf.io/statics/marfeel-sdk.js",
+          "host": "sdk.mrf.io",
+          "bytes": 74822,
+          "domain": "mrf.io",
+          "party": "third",
+          "tracker": {
+            "service": "mrf.io",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 965,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://scripts.ssm.codes/d/elespanolcom.js",
+          "host": "scripts.ssm.codes",
+          "bytes": 118686,
+          "domain": "ssm.codes",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 966,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.cxense.com/ari.js",
+          "host": "cdn.cxense.com",
+          "blocked_by_list": true,
+          "domain": "cxense.com",
+          "party": "third",
+          "tracker": {
+            "service": "cxense.com",
+            "entity": "Piano (Cxense)",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 971,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2023/23j/pages/senate/",
+          "host": "www.elespanol.com",
+          "bytes": 1947,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 972,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2023/23j/pages/congress/",
+          "host": "www.elespanol.com",
+          "bytes": 7500,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1068,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images//elections/generales-2026/PP-g2026.png",
+          "host": "s3.elespanol.com",
+          "bytes": 7082,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1069,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images//elections/generales-2026/PSOE-g2026.png",
+          "host": "s3.elespanol.com",
+          "bytes": 6649,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1069,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images//elections/generales-2026/VOX-g2026.png",
+          "host": "s3.elespanol.com",
+          "bytes": 7004,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1070,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://s3.elespanol.com/assets/frontpage/v5/static/images//elections/generales-2026/ERC-2026.png",
+          "host": "s3.elespanol.com",
+          "bytes": 7063,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1071,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.elespanol.com/resultados/elecciones/generals/data/v2/2026/29n/modules/congress/provinces/",
+          "host": "www.elespanol.com",
+          "bytes": 8492,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1081,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 42275,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1082,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://config.aps.amazon-adsystem.com/configs/3753",
+          "host": "config.aps.amazon-adsystem.com",
+          "bytes": 1086,
+          "domain": "amazon-adsystem.com",
+          "party": "third",
+          "tracker": {
+            "service": "amazon-adsystem.com",
+            "entity": "Amazon",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1083,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://s3.elespanol.com/assets_js/web/v2//vendors/prebid/prebid.js",
+          "host": "s3.elespanol.com",
+          "bytes": 108659,
+          "domain": "elespanol.com",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1103,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 42272,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1156,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://client.aps.amazon-adsystem.com/publisher.js",
+          "host": "client.aps.amazon-adsystem.com",
+          "bytes": 87098,
+          "domain": "amazon-adsystem.com",
+          "party": "third",
+          "tracker": {
+            "service": "amazon-adsystem.com",
+            "entity": "Amazon",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1173,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202612010301/pubads_impl.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 233650,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1176,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612010101/gpt",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 24379,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1222,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://c.amazon-adsystem.com/bao-csm/aps-comm/aps_csm.js",
+          "host": "c.amazon-adsystem.com",
+          "bytes": 3152,
+          "domain": "amazon-adsystem.com",
+          "party": "third",
+          "tracker": {
+            "service": "amazon-adsystem.com",
+            "entity": "Amazon",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1259,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/i/22486451388",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 72891,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1836,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWuDa-lZ_WDwbFS7Tc4W809QzZiG3MBm2XOcECxpuWnPe1FbnV1E0rYEP15B38pY4H4weEOB2faPqPgZ6xkVdGxK6ObO-DF1WBnPywptSTjDsF--4eILZroFrMS1khjtPUhaWUBwQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1836,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWuDa-lZ_WDwbFS7Tc4W809QzZiG3MBm2XOcECxpuWnPe1FbnV1E0rYEP15B38pY4H4weEOB2faPqPgZ6xkVdGxK6ObO-DF1WBnPywptSTjDsF--4eILZroFrMS1khjtPUhaWUBwQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1846,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/f/AGSKWxXRl1MfTTccI2vxas3bCQ3nXnEpGpBdvDcGpviif8S0qnXa6YAPOWUQRQv-HbaZVWFO7SCP6J_8lgXYSOaUhtUxpK0GOi9Ei4mGm_i2KURrVrNt-r_4C1lhBupIYTWpqK0Itd-FmQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 1215,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 6046,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://events.newsroom.bi/ingest.php",
+          "host": "events.newsroom.bi",
+          "blocked_by_list": true,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 6049,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/ingest.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 586,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 6373,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://experiences.newsroom.bi/json/experiences",
+          "host": "experiences.newsroom.bi",
+          "bytes": 809,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 11377,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/recirculation/recirculation.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 484,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 11377,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/recirculation/recirculation.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 484,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "didomi_token",
+          "domain": "elespanol.com",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 366
+        },
+        {
+          "name": "FCCDCF",
+          "domain": "elespanol.com",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 390
+        }
+      ],
+      "storage_items": {
+        "local": 1,
+        "session": 5
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "elespanol.com",
+          "party": "first"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "mrf.io",
+          "party": "third"
+        }
+      ]
+    }
+  ]
+}

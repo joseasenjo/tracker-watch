@@ -1,0 +1,1604 @@
+{
+  "schema_version": "0.2",
+  "tool": {
+    "name": "traceguard",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-12-01T22:41:04+00:00",
+  "site": {
+    "name": "Stern",
+    "url": "https://www.stern.de",
+    "first_party_domains": [
+      "stern.de"
+    ]
+  },
+  "measurement": {
+    "vantage": "github-actions-us",
+    "locale": "en-US",
+    "timezone": "UTC",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36 TraceGuard/0.1.0",
+    "browser": "chromium 153.0.8010.12",
+    "playwright": "1.63.0",
+    "passes": 2,
+    "observe_seconds": 12.0,
+    "min_requests": 5,
+    "pause_seconds": 3.0,
+    "interaction": "none",
+    "tracker_list": "trackers.seed.json",
+    "blocklist": {
+      "name": "EasyPrivacy",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "sha256": "161c2f86cc60ffdf807327479d9e175cb5e8c09e7f9ed0ba75e01b5b5450f096",
+      "rules_total": 56868,
+      "rules_applied": 47539,
+      "rules_skipped": 9329,
+      "subset": "domain rules (||host^) with party and resource-type options only"
+    }
+  },
+  "summary": {
+    "passes_total": 2,
+    "passes_ok": 2,
+    "status": "ok",
+    "confidence": "high",
+    "failed_passes": {},
+    "http_status": 200,
+    "final_url": "https://www.stern.de/",
+    "navigation_redirects": [],
+    "security_headers": {
+      "strict_transport_security": true,
+      "content_security_policy": "header"
+    },
+    "tls_protocol": "TLS 1.3",
+    "metrics": {
+      "third_party_requests": 5,
+      "third_party_domains": 2,
+      "tracking_requests": 0,
+      "total_bytes": 1932112,
+      "third_party_bytes": 36227,
+      "tracking_bytes": 0,
+      "tracking_services": 0,
+      "third_party_cookies": 0,
+      "cookies_total": 5,
+      "storage_items": 6
+    },
+    "third_party_domains": [
+      {
+        "domain": "kameleoon.io",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "tisoomi.com",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "services": [],
+    "observations": [
+      {
+        "kind": "canvas_read",
+        "script_domain": "stern.de",
+        "party": "first",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "kameleoon.io",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "stern.de",
+        "party": "first",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "internal_requests_blocked": 0,
+    "protection": {
+      "blocked_requests": 7,
+      "blocked_domains": [
+        "cleverpush.com",
+        "googletagmanager.com",
+        "nmrodam.com",
+        "permutive.app",
+        "technical-service.net",
+        "upscore.com"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "THIRD_PARTY_REQUESTS",
+      "severity": "info",
+      "text": "During a 12-second window with no user interaction, the page made 5 requests to 2 third-party domains (median of 2 passes).",
+      "evidence": {
+        "requests": 5,
+        "domains": 2
+      }
+    },
+    {
+      "code": "THIRD_PARTY_WEIGHT",
+      "severity": "info",
+      "text": "Of 1.9 MB transferred in that window (compressed responses that finished loading), 36 kB (2%) came from third-party domains, 0 B of it from services classified as tracking (0 requests).",
+      "evidence": {
+        "total_bytes": 1932112,
+        "third_party_bytes": 36227,
+        "tracking_bytes": 0,
+        "tracking_requests": 0
+      }
+    },
+    {
+      "code": "PROTECTION_LIST_APPLIED",
+      "severity": "info",
+      "text": "With the EasyPrivacy filter list applied (domain rules only, 47539 rules), 7 requests were blocked. The page still made 5 requests to 2 third-party domains, including 0 tracking services in our list.",
+      "evidence": {
+        "blocked_requests": 7,
+        "blocked_domains": [
+          "cleverpush.com",
+          "googletagmanager.com",
+          "nmrodam.com",
+          "permutive.app",
+          "technical-service.net",
+          "upscore.com"
+        ]
+      }
+    }
+  ],
+  "runs": [
+    {
+      "pass": 1,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.stern.de/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": true,
+        "content_security_policy": "header"
+      },
+      "tls_protocol": "TLS 1.3",
+      "requests": [
+        {
+          "t_ms": 46,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.stern.de/",
+          "host": "www.stern.de",
+          "bytes": 64143,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 351,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://jpi6gyfn8p.kameleoon.io/engine.js",
+          "host": "jpi6gyfn8p.kameleoon.io",
+          "bytes": 36227,
+          "domain": "kameleoon.io",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 352,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.stern.de/public/SternVariable-4OGB3BYX.woff2",
+          "host": "www.stern.de",
+          "bytes": 73827,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 352,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.stern.de/public/iconfont-ETIJXFPC.woff2",
+          "host": "www.stern.de",
+          "bytes": 9206,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 361,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://baseendpoint.stern.de/unified/wrapperMessagingWithoutDetection.js",
+          "host": "baseendpoint.stern.de",
+          "bytes": 47513,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 362,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.stern.de/public/main-J326GD5V.css",
+          "host": "www.stern.de",
+          "bytes": 36717,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 363,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.stern.de/resource/crblob/37651232/abae2108085647bb605e8cd9bb98996d/stern-plus-banner-image-data.png",
+          "host": "www.stern.de",
+          "bytes": 37391,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 370,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/35476278/t/xx/v3/w1440/r1.7778/-/michael-caine-beim-schlagabtausch--1965.jpg",
+          "host": "image.stern.de",
+          "bytes": 153450,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 371,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38366106/t/3g/v3/w1440/r1.7778/-/picture-1364044449-accessid-175332907.jpg",
+          "host": "image.stern.de",
+          "bytes": 211423,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 371,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/public/head-ODCG6BIS.js",
+          "host": "www.stern.de",
+          "bytes": 27325,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 372,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/public/body-K2ZU4UVU.js",
+          "host": "www.stern.de",
+          "bytes": 136447,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 373,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/pfandtoanchor.js",
+          "host": "www.stern.de",
+          "bytes": 45707,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 373,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/audev/public/identity-snippet/v1.1.0/snippet.DGauO8Lg.js",
+          "host": "www.stern.de",
+          "bytes": 1443,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 374,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/audev/public/widget/v1.14.0/teaser-widget.CmvVTl56.js",
+          "host": "www.stern.de",
+          "bytes": 13675,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 374,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/sjkyyvg-xsOk-J3pQdtK/V87iwDai/Vl0cAg/U0x/YQx5eaVR5AQ",
+          "host": "www.stern.de",
+          "bytes": 184192,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 541,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://te-static.technical-service.net/netid/sternde.min.js",
+          "host": "te-static.technical-service.net",
+          "blocked_by_list": true,
+          "domain": "technical-service.net",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 543,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.stern.de/public/SternItalicVariable-TZUDG6NG.woff2",
+          "host": "www.stern.de",
+          "bytes": 81773,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 546,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtm.js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 559,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38631928/t/8S/v4/w480/r0.75/-/selbstzweifel-im-job-aufmacher-neu.jpg",
+          "host": "image.stern.de",
+          "bytes": 32836,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 560,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38596674/t/ds/v2/w480/r0.75/-/familie-dynamisch.jpg",
+          "host": "image.stern.de",
+          "bytes": 47143,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 561,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/37228460/t/J2/v2/w480/r0.75/-/rente-und-steuern.jpg",
+          "host": "image.stern.de",
+          "bytes": 78182,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 562,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38601042/t/x3/v5/w480/r0.75/-/fliegende-hantel.jpg",
+          "host": "image.stern.de",
+          "bytes": 13088,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 563,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38583926/t/w0/v5/w480/r0.75/-/schlechter-sex.jpg",
+          "host": "image.stern.de",
+          "bytes": 38993,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 563,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38636346/t/OI/v1/w480/r1.5/-/spd-legt-111-thesen-vor.jpg",
+          "host": "image.stern.de",
+          "bytes": 18378,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 564,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38637950/t/WZ/v4/w480/r1.5/-/ford.jpg",
+          "host": "image.stern.de",
+          "bytes": 29905,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 565,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/34236138/t/OE/v5/w480/r1.5/-/6-kennedy.jpg",
+          "host": "image.stern.de",
+          "bytes": 29574,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 565,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38615764/t/Jz/v2/w480/r1.5/-/luftballons-dina-1.jpg",
+          "host": "image.stern.de",
+          "bytes": 16949,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 566,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38637580/t/f5/v5/w480/r1.5/-/prinz-harry-2.jpg",
+          "host": "image.stern.de",
+          "bytes": 14498,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 566,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38310286/t/Cl/v5/w480/r1.5/-/stress-frau-9.jpg",
+          "host": "image.stern.de",
+          "bytes": 12926,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 646,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/stern.de/MoltenBundle.top.js",
+          "host": "www.stern.de",
+          "bytes": 45745,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 647,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/stern.de/MoltenBundle.bottom.js",
+          "host": "www.stern.de",
+          "bytes": 82342,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 647,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.stern.de/xhr/breaking-news/",
+          "host": "www.stern.de",
+          "bytes": 1125,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 666,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn-gl.nmrodam.com/conf/P1E8673EE-4260-43FD-8787-365EDCEE462D.js",
+          "host": "cdn-gl.nmrodam.com",
+          "blocked_by_list": true,
+          "domain": "nmrodam.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 670,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://files.upscore.com/async/upScore.js",
+          "host": "files.upscore.com",
+          "blocked_by_list": true,
+          "domain": "upscore.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 679,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://hl.upscore.com/config/stern.de.js",
+          "host": "hl.upscore.com",
+          "blocked_by_list": true,
+          "domain": "upscore.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 779,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://baseendpoint.stern.de/unified/4.42.0/gdpr-tcf.e7290277d588e0de9bb9.bundle.js",
+          "host": "baseendpoint.stern.de",
+          "bytes": 25394,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 779,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://baseendpoint.stern.de/mms/v2/get_site_data",
+          "host": "baseendpoint.stern.de",
+          "bytes": 690,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 840,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://api.permutive.app/ctx/v1/segment",
+          "host": "api.permutive.app",
+          "blocked_by_list": true,
+          "domain": "permutive.app",
+          "party": "third",
+          "tracker": {
+            "service": "permutive.app",
+            "entity": "Permutive",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 842,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://baseendpoint.stern.de/wrapper/v2/meta-data",
+          "host": "baseendpoint.stern.de",
+          "bytes": 866,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 853,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://baseendpoint.stern.de/wrapper/v2/messages",
+          "host": "baseendpoint.stern.de",
+          "bytes": 11279,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 872,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://www.stern.de/audev/renderer/benjamin/standard-s-fw-1x",
+          "host": "www.stern.de",
+          "bytes": 8510,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 876,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://baseendpoint.stern.de/index.html",
+          "host": "baseendpoint.stern.de",
+          "bytes": 2414,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 883,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://baseendpoint.stern.de/Notice.9cce2.css",
+          "host": "baseendpoint.stern.de",
+          "bytes": 7055,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 884,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://baseendpoint.stern.de/polyfills.01516.js",
+          "host": "baseendpoint.stern.de",
+          "bytes": 2475,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 884,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://baseendpoint.stern.de/Notice.4a464.js",
+          "host": "baseendpoint.stern.de",
+          "bytes": 97783,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 941,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://baseendpoint.stern.de/consent/tcfv2/vendor-list/categories",
+          "host": "baseendpoint.stern.de",
+          "bytes": 2471,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1122,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.stern.de/public/SternVariable-4OGB3BYX.woff2",
+          "host": "www.stern.de",
+          "bytes": 73827,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1380,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://tisoomi.com/dt.html",
+          "host": "tisoomi.com",
+          "domain": "tisoomi.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1381,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://tisoomi.com/dt.html",
+          "host": "tisoomi.com",
+          "domain": "tisoomi.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1640,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://www.stern.de/sjkyyvg-xsOk-J3pQdtK/V87iwDai/Vl0cAg/U0x/YQx5eaVR5AQ",
+          "host": "www.stern.de",
+          "bytes": 1260,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1697,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/rx7ZSF9m/60l/s/zdd/3l/-/dotter-kabeln-datei-duft-anchor.jpg",
+          "host": "image.stern.de",
+          "bytes": 271,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1733,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38618974/t/bX/v4/w1440/r1.7778/-/nach-abfindung-investieren.jpg",
+          "host": "image.stern.de",
+          "bytes": 72217,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1810,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://tisoomi.com/dt.html",
+          "host": "tisoomi.com",
+          "domain": "tisoomi.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1810,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://tisoomi.com/dt.html",
+          "host": "tisoomi.com",
+          "domain": "tisoomi.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 5435,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.stern.de/public/kameleoon-iframe_PROD.html",
+          "host": "www.stern.de",
+          "bytes": 3457,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 5630,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://static.cleverpush.com/channel/loader/5JfME9rKQ2JGtdjx5.js",
+          "host": "static.cleverpush.com",
+          "blocked_by_list": true,
+          "domain": "cleverpush.com",
+          "party": "third",
+          "tracker": null
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "bm_so",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 1
+        },
+        {
+          "name": "bm_lso",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 30
+        },
+        {
+          "name": "_sp_su",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 365
+        },
+        {
+          "name": "bm_s",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "Lax",
+          "lifetime_days": 31
+        },
+        {
+          "name": "ak_bmsc",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": true,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        }
+      ],
+      "storage_items": {
+        "local": 4,
+        "session": 2
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "kameleoon.io",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "stern.de",
+          "party": "first"
+        },
+        {
+          "kind": "canvas_read",
+          "script_domain": "stern.de",
+          "party": "first"
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.stern.de/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": true,
+        "content_security_policy": "header"
+      },
+      "tls_protocol": "TLS 1.3",
+      "requests": [
+        {
+          "t_ms": 30,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.stern.de/",
+          "host": "www.stern.de",
+          "bytes": 64227,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 111,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://jpi6gyfn8p.kameleoon.io/engine.js",
+          "host": "jpi6gyfn8p.kameleoon.io",
+          "bytes": 36227,
+          "domain": "kameleoon.io",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 112,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.stern.de/public/SternVariable-4OGB3BYX.woff2",
+          "host": "www.stern.de",
+          "bytes": 73846,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 112,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.stern.de/public/iconfont-ETIJXFPC.woff2",
+          "host": "www.stern.de",
+          "bytes": 9209,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 113,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://baseendpoint.stern.de/unified/wrapperMessagingWithoutDetection.js",
+          "host": "baseendpoint.stern.de",
+          "bytes": 47516,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 113,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.stern.de/public/main-J326GD5V.css",
+          "host": "www.stern.de",
+          "bytes": 36719,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 114,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.stern.de/resource/crblob/37651232/abae2108085647bb605e8cd9bb98996d/stern-plus-banner-image-data.png",
+          "host": "www.stern.de",
+          "bytes": 37437,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 114,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/35476278/t/xx/v3/w1440/r1.7778/-/michael-caine-beim-schlagabtausch--1965.jpg",
+          "host": "image.stern.de",
+          "bytes": 153450,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 115,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/public/head-ODCG6BIS.js",
+          "host": "www.stern.de",
+          "bytes": 27326,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 124,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38366106/t/3g/v3/w1440/r1.7778/-/picture-1364044449-accessid-175332907.jpg",
+          "host": "image.stern.de",
+          "bytes": 211423,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 125,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/public/body-K2ZU4UVU.js",
+          "host": "www.stern.de",
+          "bytes": 136430,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 126,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/harasondandelion.js",
+          "host": "www.stern.de",
+          "bytes": 45707,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 127,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/audev/public/identity-snippet/v1.1.0/snippet.DGauO8Lg.js",
+          "host": "www.stern.de",
+          "bytes": 1441,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 128,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/audev/public/widget/v1.14.0/teaser-widget.CmvVTl56.js",
+          "host": "www.stern.de",
+          "bytes": 13691,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 128,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/sjkyyvg-xsOk-J3pQdtK/V87iwDai/Vl0cAg/U0x/YQx5eaVR5AQ",
+          "host": "www.stern.de",
+          "bytes": 184202,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 244,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.stern.de/public/SternItalicVariable-TZUDG6NG.woff2",
+          "host": "www.stern.de",
+          "bytes": 81787,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 289,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://te-static.technical-service.net/netid/sternde.min.js",
+          "host": "te-static.technical-service.net",
+          "blocked_by_list": true,
+          "domain": "technical-service.net",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 290,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtm.js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 384,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/stern.de/MoltenBundle.top.js",
+          "host": "www.stern.de",
+          "bytes": 45745,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 384,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.stern.de/stern.de/MoltenBundle.bottom.js",
+          "host": "www.stern.de",
+          "bytes": 82360,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 385,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.stern.de/xhr/breaking-news/",
+          "host": "www.stern.de",
+          "bytes": 1118,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 385,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn-gl.nmrodam.com/conf/P1E8673EE-4260-43FD-8787-365EDCEE462D.js",
+          "host": "cdn-gl.nmrodam.com",
+          "blocked_by_list": true,
+          "domain": "nmrodam.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 386,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://files.upscore.com/async/upScore.js",
+          "host": "files.upscore.com",
+          "blocked_by_list": true,
+          "domain": "upscore.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 387,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://hl.upscore.com/config/stern.de.js",
+          "host": "hl.upscore.com",
+          "blocked_by_list": true,
+          "domain": "upscore.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 493,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.stern.de/xhr/gallery/panorama/wissen/dicaprio-schlange-oder-charles-frosch--diese-tiere-heissen-wie-promis_34716620-34715980.html",
+          "host": "www.stern.de",
+          "bytes": 1285,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 494,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.stern.de/xhr/gallery/bdt/bilder-des-tages--die-besten-fotos-aus-der-ganzen-welt_38633390-5849334.html",
+          "host": "www.stern.de",
+          "bytes": 1243,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 495,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38631928/t/8S/v4/w480/r0.75/-/selbstzweifel-im-job-aufmacher-neu.jpg",
+          "host": "image.stern.de",
+          "bytes": 32836,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 495,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38596674/t/ds/v2/w480/r0.75/-/familie-dynamisch.jpg",
+          "host": "image.stern.de",
+          "bytes": 47143,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 496,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/37228460/t/J2/v2/w480/r0.75/-/rente-und-steuern.jpg",
+          "host": "image.stern.de",
+          "bytes": 78182,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 496,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38601042/t/x3/v5/w480/r0.75/-/fliegende-hantel.jpg",
+          "host": "image.stern.de",
+          "bytes": 13088,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 497,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38583926/t/w0/v5/w480/r0.75/-/schlechter-sex.jpg",
+          "host": "image.stern.de",
+          "bytes": 38993,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 497,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38636346/t/OI/v1/w480/r1.5/-/spd-legt-111-thesen-vor.jpg",
+          "host": "image.stern.de",
+          "bytes": 18378,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 498,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38637950/t/WZ/v4/w480/r1.5/-/ford.jpg",
+          "host": "image.stern.de",
+          "bytes": 29896,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 498,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/34236138/t/OE/v5/w480/r1.5/-/6-kennedy.jpg",
+          "host": "image.stern.de",
+          "bytes": 29565,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 499,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38615764/t/Jz/v2/w480/r1.5/-/luftballons-dina-1.jpg",
+          "host": "image.stern.de",
+          "bytes": 16958,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 499,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38637580/t/f5/v5/w480/r1.5/-/prinz-harry-2.jpg",
+          "host": "image.stern.de",
+          "bytes": 14489,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 500,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38310286/t/Cl/v5/w480/r1.5/-/stress-frau-9.jpg",
+          "host": "image.stern.de",
+          "bytes": 12935,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 508,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://baseendpoint.stern.de/unified/4.42.0/gdpr-tcf.e7290277d588e0de9bb9.bundle.js",
+          "host": "baseendpoint.stern.de",
+          "bytes": 25395,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 510,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://baseendpoint.stern.de/mms/v2/get_site_data",
+          "host": "baseendpoint.stern.de",
+          "bytes": 700,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 619,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://api.permutive.app/ctx/v1/segment",
+          "host": "api.permutive.app",
+          "blocked_by_list": true,
+          "domain": "permutive.app",
+          "party": "third",
+          "tracker": {
+            "service": "permutive.app",
+            "entity": "Permutive",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 626,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://baseendpoint.stern.de/wrapper/v2/meta-data",
+          "host": "baseendpoint.stern.de",
+          "bytes": 866,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 641,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://baseendpoint.stern.de/wrapper/v2/messages",
+          "host": "baseendpoint.stern.de",
+          "bytes": 11279,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 658,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://www.stern.de/audev/renderer/benjamin/standard-s-fw-1x",
+          "host": "www.stern.de",
+          "bytes": 8417,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 662,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://baseendpoint.stern.de/index.html",
+          "host": "baseendpoint.stern.de",
+          "bytes": 2414,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 670,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://baseendpoint.stern.de/Notice.9cce2.css",
+          "host": "baseendpoint.stern.de",
+          "bytes": 7057,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 671,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://baseendpoint.stern.de/polyfills.01516.js",
+          "host": "baseendpoint.stern.de",
+          "bytes": 2474,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 671,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://baseendpoint.stern.de/Notice.4a464.js",
+          "host": "baseendpoint.stern.de",
+          "bytes": 97785,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 726,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://baseendpoint.stern.de/consent/tcfv2/vendor-list/categories",
+          "host": "baseendpoint.stern.de",
+          "bytes": 2471,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 887,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.stern.de/public/SternVariable-4OGB3BYX.woff2",
+          "host": "www.stern.de",
+          "bytes": 73846,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1118,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/38618974/t/bX/v4/w1440/r1.7778/-/nach-abfindung-investieren.jpg",
+          "host": "image.stern.de",
+          "bytes": 72217,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1162,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://tisoomi.com/dt.html",
+          "host": "tisoomi.com",
+          "domain": "tisoomi.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1162,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://tisoomi.com/dt.html",
+          "host": "tisoomi.com",
+          "domain": "tisoomi.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1389,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://www.stern.de/sjkyyvg-xsOk-J3pQdtK/V87iwDai/Vl0cAg/U0x/YQx5eaVR5AQ",
+          "host": "www.stern.de",
+          "bytes": 1253,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1479,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://image.stern.de/qQLWLy4R/60l/s/zdd/3l/-/dotter-kabeln-datei-duft-anchor.jpg",
+          "host": "image.stern.de",
+          "bytes": 271,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1662,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://tisoomi.com/dt.html",
+          "host": "tisoomi.com",
+          "domain": "tisoomi.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1663,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://tisoomi.com/dt.html",
+          "host": "tisoomi.com",
+          "domain": "tisoomi.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 2472,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://www.stern.de/sjkyyvg-xsOk-J3pQdtK/V87iwDai/Vl0cAg/U0x/YQx5eaVR5AQ",
+          "host": "www.stern.de",
+          "bytes": 824,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 5244,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.stern.de/public/kameleoon-iframe_PROD.html",
+          "host": "www.stern.de",
+          "bytes": 3473,
+          "domain": "stern.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 5361,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://static.cleverpush.com/channel/loader/5JfME9rKQ2JGtdjx5.js",
+          "host": "static.cleverpush.com",
+          "blocked_by_list": true,
+          "domain": "cleverpush.com",
+          "party": "third",
+          "tracker": null
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "bm_so",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 1
+        },
+        {
+          "name": "bm_lso",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 30
+        },
+        {
+          "name": "_sp_su",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 365
+        },
+        {
+          "name": "bm_s",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "Lax",
+          "lifetime_days": 31
+        },
+        {
+          "name": "ak_bmsc",
+          "domain": "stern.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": true,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        }
+      ],
+      "storage_items": {
+        "local": 4,
+        "session": 2
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "kameleoon.io",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "stern.de",
+          "party": "first"
+        },
+        {
+          "kind": "canvas_read",
+          "script_domain": "stern.de",
+          "party": "first"
+        }
+      ]
+    }
+  ]
+}
