@@ -1,0 +1,5295 @@
+{
+  "schema_version": "0.2",
+  "tool": {
+    "name": "traceguard",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-12-01T22:40:32+00:00",
+  "site": {
+    "name": "La Gazzetta dello Sport",
+    "url": "https://www.gazzetta.it",
+    "first_party_domains": [
+      "gazzetta.it"
+    ]
+  },
+  "measurement": {
+    "vantage": "github-actions-us",
+    "locale": "en-US",
+    "timezone": "UTC",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36 TraceGuard/0.1.0",
+    "browser": "chromium 153.0.8010.12",
+    "playwright": "1.63.0",
+    "passes": 2,
+    "observe_seconds": 12.0,
+    "min_requests": 5,
+    "pause_seconds": 3.0,
+    "interaction": "none",
+    "tracker_list": "trackers.seed.json",
+    "blocklist": {
+      "name": "EasyPrivacy",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "sha256": "161c2f86cc60ffdf807327479d9e175cb5e8c09e7f9ed0ba75e01b5b5450f096",
+      "rules_total": 56868,
+      "rules_applied": 47539,
+      "rules_skipped": 9329,
+      "subset": "domain rules (||host^) with party and resource-type options only"
+    }
+  },
+  "summary": {
+    "passes_total": 2,
+    "passes_ok": 2,
+    "status": "ok",
+    "confidence": "high",
+    "failed_passes": {},
+    "http_status": 200,
+    "final_url": "https://www.gazzetta.it/",
+    "navigation_redirects": [],
+    "security_headers": {
+      "strict_transport_security": false,
+      "content_security_policy": "absent"
+    },
+    "tls_protocol": "TLS 1.2",
+    "metrics": {
+      "third_party_requests": 175,
+      "third_party_domains": 10,
+      "tracking_requests": 7,
+      "total_bytes": 8177347,
+      "third_party_bytes": 7994844,
+      "tracking_bytes": 382682,
+      "tracking_services": 3,
+      "third_party_cookies": 0,
+      "cookies_total": 22,
+      "storage_items": 24
+    },
+    "third_party_domains": [
+      {
+        "domain": "cdn-apple.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "doubleclick.net",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "facebook.net",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "gazzettaobjects.it",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "google.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "googleapis.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "googlesyndication.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "ipify.org",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "rcsobjects.it",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "unidadeditorial.es",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "services": [
+      {
+        "service": "doubleclick.net",
+        "entity": "Google",
+        "category": "advertising",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "service": "facebook.net",
+        "entity": "Meta",
+        "category": "social",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "service": "googlesyndication.com",
+        "entity": "Google",
+        "category": "advertising",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "observations": [
+      {
+        "kind": "canvas_read",
+        "script_domain": "gazzettaobjects.it",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "unidadeditorial.es",
+        "party": "third",
+        "passes_seen": 1,
+        "stable": false
+      }
+    ],
+    "internal_requests_blocked": 0,
+    "protection": {
+      "blocked_requests": 13,
+      "blocked_domains": [
+        "anonymised.io",
+        "chartbeat.com",
+        "demdex.net",
+        "googletagmanager.com",
+        "imrworldwide.com",
+        "permutive.app",
+        "rcsmetrics.it",
+        "tncid.app"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "THIRD_PARTY_REQUESTS",
+      "severity": "info",
+      "text": "During a 12-second window with no user interaction, the page made 175 requests to 10 third-party domains (median of 2 passes).",
+      "evidence": {
+        "requests": 175,
+        "domains": 10
+      }
+    },
+    {
+      "code": "THIRD_PARTY_WEIGHT",
+      "severity": "info",
+      "text": "Of 8.2 MB transferred in that window (compressed responses that finished loading), 8.0 MB (98%) came from third-party domains, 383 kB of it from services classified as tracking (7 requests).",
+      "evidence": {
+        "total_bytes": 8177347,
+        "third_party_bytes": 7994844,
+        "tracking_bytes": 382682,
+        "tracking_requests": 7
+      }
+    },
+    {
+      "code": "TRACKING_SERVICES",
+      "severity": "notable",
+      "text": "3 third-party services classified as advertising, analytics, social or audience measurement were contacted before any interaction: doubleclick.net (Google, advertising), facebook.net (Meta, social), googlesyndication.com (Google, advertising).",
+      "evidence": {
+        "services": [
+          {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          },
+          {
+            "service": "facebook.net",
+            "entity": "Meta",
+            "category": "social",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          },
+          {
+            "service": "googlesyndication.com",
+            "entity": "Google",
+            "category": "advertising",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "SCRIPT_BEHAVIOUR",
+      "severity": "info",
+      "text": "A script served from gazzettaobjects.it read image data from a canvas element. This API is also used for legitimate purposes and does not by itself indicate tracking.",
+      "evidence": {
+        "kind": "canvas_read",
+        "script_domain": "gazzettaobjects.it",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      }
+    },
+    {
+      "code": "NO_HSTS",
+      "severity": "info",
+      "text": "The main document response did not include a Strict-Transport-Security header.",
+      "evidence": {}
+    },
+    {
+      "code": "NO_CSP",
+      "severity": "info",
+      "text": "The main document response did not include a Content-Security-Policy header or meta tag.",
+      "evidence": {}
+    },
+    {
+      "code": "PROTECTION_LIST_APPLIED",
+      "severity": "info",
+      "text": "With the EasyPrivacy filter list applied (domain rules only, 47539 rules), 13 requests were blocked. The page still made 175 requests to 10 third-party domains, including 3 tracking services in our list.",
+      "evidence": {
+        "blocked_requests": 13,
+        "blocked_domains": [
+          "anonymised.io",
+          "chartbeat.com",
+          "demdex.net",
+          "googletagmanager.com",
+          "imrworldwide.com",
+          "permutive.app",
+          "rcsmetrics.it",
+          "tncid.app"
+        ]
+      }
+    }
+  ],
+  "runs": [
+    {
+      "pass": 1,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.gazzetta.it/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": false,
+        "content_security_policy": "absent"
+      },
+      "tls_protocol": "TLS 1.2",
+      "requests": [
+        {
+          "t_ms": 46,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.gazzetta.it/",
+          "host": "www.gazzetta.it",
+          "bytes": 141539,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 110,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://components2.gazzettaobjects.it/rcs_adv/v1/distro/css/gazzetta/home/desktop.css",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2519,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 111,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/css/pages/gazzetta/home_desktop.css",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 95665,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 111,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/noto/NotoSans-Regular.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 178911,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 112,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/noto/NotoSans-Bold.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 177907,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 112,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/noto/NotoSans-SemiBold.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 184119,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 113,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/robotocondensed/v16/ieVi2ZhZI2eCN5jzbjEETS9weq8-32meGCQYb9lecyU.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11160,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 113,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/robotocondensed/v16/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7DQk6YvM.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11213,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 114,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/roboto/v18/KFOmCnqEu92Fr1Mu4mxKKTU1Kg.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11222,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 114,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fBBc4AMP6lQ.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11260,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 115,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/roboto/v18/KFOlCnqEu92Fr1MmWUlfBBc4AMP6lQ.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11238,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 115,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/lato/v14/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 14527,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 116,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/lato/v14/S6uyw4BMUTPHjx4wXiWtFCc.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 14390,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 116,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/gazzetta-icons.woff",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 21508,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 117,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/gazzetta-category-icons.woff",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 37743,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 117,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_orchestrator/v4/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 10875,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 118,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/img/ext/logos/logo-gazzetta-tutto-il-rosa-130anni_dsk.svg",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 12207,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 134,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/12/01/6b0f4af370696.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 386500,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 259,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/gregorio-spigno/gregorio_spigno_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 35726,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 260,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/05/19/6a0c69e593b57.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 222193,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 260,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/12/01/6b0ed7ae518eb.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 264467,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 261,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/11/30/6b0d8b037fd70.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 381052,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 264,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giovanni-albanese/giovanni-albanese_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 26233,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 266,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://storage.googleapis.com/workbox-cdn/releases/4.0.0/workbox-window.prod.mjs",
+          "host": "storage.googleapis.com",
+          "bytes": 1815,
+          "domain": "googleapis.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 275,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.gazzetta.it/apw.js",
+          "host": "www.gazzetta.it",
+          "bytes": 801,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 275,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.gazzetta.it/apw.js",
+          "host": "www.gazzetta.it",
+          "bytes": 6386,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 276,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tracking-service/v1/distro/gazzetta/TrackingService.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 1983,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 278,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_data-tracking/v1/distro/openx/gazzetta/openx_async.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 532,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 279,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/i/pub-1003797122955615",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 72859,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 281,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 40381,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 282,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giulio-di-feo/giulio_di_feo_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27591,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 283,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/mario-salvini/mario-salvini_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 31240,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 284,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/assets/img/ext/overlays/pagelle.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 322620,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 284,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/roberto-maida/roberto-maida-avatar-new.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 33051,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 285,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/gb-olivero/giovanni_battista_olivero_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 33811,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 285,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/andrea-ramazzotti/andrea_ramazzotti_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30298,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 286,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/luca-bianchin/luca_bianchin_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27872,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 287,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/marco-pasotto/marco_pasotto_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27179,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 288,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/collaboratori/elmar-bergonzini/elmar-bergonzini.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 32299,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 289,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/sebastiano-vernazza/sebastiano_vernazza_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30009,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 290,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/sergio-arcobelli/sergio-arcobelli-avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 26352,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 290,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/collaboratori/giorgio-burreddu/giorgio-burreddu_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27831,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 291,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/collaboratori/furio-zara/furio-zara_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 28574,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 291,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/guendalina-galdi/guendalina_galdi_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 28287,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 291,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/matteo-spaziante/matteo_spaziante_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 31057,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 292,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/collaboratori/alessandra-giardini/alessandra-giardini_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 7364,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 293,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/marco-guidi/marco_guidi_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27573,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 293,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/fabio-licari/fabio-licari_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30437,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 294,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/marco-iaria/marco_iaria_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 31894,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 296,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/riccardo-crivelli/riccardo_crivelli_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30291,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 297,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/10/30/6ae478878bc6e.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 44007,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 297,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/10/19/6ad5d2ea67ab1.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 51608,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 298,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/08/20/6a86c355c1ff7.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 55630,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 299,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giulio-di-feo/giulio_di_feo.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 26612,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 299,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/08/25/6a8d50794f27d.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 36900,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 300,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/07/05/6a4a90756147f.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 46588,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 300,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/04/30/69f38d5311850.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 45946,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 301,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2025/11/22/6921a91885261.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 51937,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 301,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2026/05/04/69f8654f12f52.r_d.960-512-1083.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 48826,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 302,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/massimo-oriani/massimo-oriani_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 29297,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 303,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2025/05/26/6834a9f6c7b3d.r_d.532-312.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 44434,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 303,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2025/04/18/680202a25c4cd.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 38846,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 305,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/09/13/6aa651020adbf.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 50242,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 306,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2026/08/08/6a774f9105341.r_d.2276-805-758.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 49653,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 306,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2023/04/06/642e91b88e2d4.r_d.523-200.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 44964,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 307,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2026/08/27/6a908d185b8dc.r_d.1500-874-693.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 36914,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 308,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2026/07/09/6a4ffb84ea2c3.r_d.667-455.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 30746,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 308,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2022/01/31/61f7e71903796.r_d.734-190-1924.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 36519,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 309,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/08/13/6a7e1c19e5aae.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 43610,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 310,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/assets/img/ext/author-highlight/spotlight-icons/sveglia.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 7336,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 310,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/assets/img/ext/author-highlight/authors/luigi_garlando_new.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 36417,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 311,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/pietro-scognamiglio/pietro-scognamiglio_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 29497,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 312,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/andrea-elefante/andrea_elefante_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30832,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 313,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/davide-chinellato/davide_chinellato_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 29584,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 313,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/filippo-maria-ricci/filippo_maria_ricci_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 34102,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 314,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/andrea-pugliese/andrea_pugliese_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 33139,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 315,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/alessandro-miglio/alessandro-miglio.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 162044,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 315,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giulia-toninelli/giulia-toninelli_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 32136,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 316,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giusto-ferronato/giusto-ferronato-avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30367,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 316,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giulia-arturi/giulia-arturi-avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 28838,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 318,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/sponsor/sky-sky_bar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 8228,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 318,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/davide-romani/davide_romani_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 31391,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 319,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/rebecca-saibene/rebecca-saibene-avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 32923,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 320,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/img/ext/image-placeholders/gazzetta-placeholder-vertical.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5867,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 321,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_orchestrator/v4/20261119103144428.extra/chunks/3.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 14483,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 321,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 16640,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 442,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.rcsobjects.it/rcs_adv/v1/distro/dfp/advtemplate/_assets/adv-placeholder.png",
+          "host": "components2.rcsobjects.it",
+          "bytes": 17732,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 443,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/img/ext/image-placeholders/gazzetta-placeholder-dsk.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 3035,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 456,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 230611,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 471,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Common-VisitorAPI-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 21064,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 471,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_iabtfc2/v6/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 217787,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 473,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtm.js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 474,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612010101/gpt",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 24173,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 566,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Datalayer-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 4154,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 631,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://static.chartbeat.com/js/subscriptions.js",
+          "host": "static.chartbeat.com",
+          "blocked_by_list": true,
+          "domain": "chartbeat.com",
+          "party": "third",
+          "tracker": {
+            "service": "chartbeat.com",
+            "entity": "Chartbeat",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 632,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://components2.rcsobjects.it/rcs_tracking-service/v1/distro/HTML/trservice.shtml",
+          "host": "components2.rcsobjects.it",
+          "bytes": 729,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 633,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_features/v2/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5948,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 633,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_my-gazzetta/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5723,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 642,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-CMP-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 40810,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 642,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/1396.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 17453,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 643,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/4629.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 17317,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 644,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Adobe-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 32144,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 644,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.rcsobjects.it/rcs_adv/v1/distro/common/script/jquery-1.10.2.min.js",
+          "host": "components2.rcsobjects.it",
+          "bytes": 33288,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 647,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.rcsobjects.it/rcs_tracking-service/v1/distro/HTML/functions.js",
+          "host": "components2.rcsobjects.it",
+          "bytes": 973,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 647,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.rcsobjects.it/rcs_tracking-service/v1/distro/HTML/tr.js",
+          "host": "components2.rcsobjects.it",
+          "bytes": 1668,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 648,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_features/v2/20261130101208605.extra/chunks/2848.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 6082,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 649,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_features/v2/20261130101208605.extra/chunks/6685.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 10441,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 650,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_my-gazzetta/v1/20230407134955312.extra/chunks/3.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5927,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 721,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://api.ipify.org/",
+          "host": "api.ipify.org",
+          "bytes": 143,
+          "domain": "ipify.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 724,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://dpm.demdex.net/id",
+          "host": "dpm.demdex.net",
+          "blocked_by_list": true,
+          "domain": "demdex.net",
+          "party": "third",
+          "tracker": {
+            "service": "demdex.net",
+            "entity": "Adobe",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 724,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Permutive-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5385,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 731,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://dpm.demdex.net/id",
+          "host": "dpm.demdex.net",
+          "blocked_by_list": true,
+          "domain": "demdex.net",
+          "party": "third",
+          "tracker": {
+            "service": "demdex.net",
+            "entity": "Adobe",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 860,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://json2.gazzettaobjects.it/gazzaquiz/json/content.json",
+          "host": "json2.gazzettaobjects.it",
+          "bytes": 1066,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 860,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/12/01/6b0ed94400fec.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 394411,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 861,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_features/v2/20261130101208605.extra/chunks/3625.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5863,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 861,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 24614,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 862,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_video-manager/v3/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 75702,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 862,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gallery-manager/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 7435,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 933,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.tncid.app/route.js",
+          "host": "js.tncid.app",
+          "blocked_by_list": true,
+          "domain": "tncid.app",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 934,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.permutive.app/6ccc4e64-d4bc-4642-97b6-db50a75d8a5d-web.js",
+          "host": "cdn.permutive.app",
+          "blocked_by_list": true,
+          "domain": "permutive.app",
+          "party": "third",
+          "tracker": {
+            "service": "permutive.app",
+            "entity": "Permutive",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 936,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://api.permutive.app/ctx/v1/segment",
+          "host": "api.permutive.app",
+          "blocked_by_list": true,
+          "domain": "permutive.app",
+          "party": "third",
+          "tracker": {
+            "service": "permutive.app",
+            "entity": "Permutive",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1032,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://adtcdn2.unidadeditorial.es/gexp/rcs/_gam_kv_.js",
+          "host": "adtcdn2.unidadeditorial.es",
+          "bytes": 119663,
+          "domain": "unidadeditorial.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1033,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://dpm.demdex.net/id",
+          "host": "dpm.demdex.net",
+          "blocked_by_list": true,
+          "domain": "demdex.net",
+          "party": "third",
+          "tracker": {
+            "service": "demdex.net",
+            "entity": "Adobe",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1034,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/gazzaquiz/images/2026/12/01/img0_1.jpeg",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 1498267,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1037,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxV6bEqRlZpe6T9aejYnWxRHa2jQbpCA6TU65Kqc-bL1Z0QpiuPBiodXiCgcCa5hz5ECOFpjKJipxXhIB8pc1QsYxKuBHg74qI7JcdFbB87BPEUxxcB9EZ23WbUTxvspCH1cya_suQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1038,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxV6bEqRlZpe6T9aejYnWxRHa2jQbpCA6TU65Kqc-bL1Z0QpiuPBiodXiCgcCa5hz5ECOFpjKJipxXhIB8pc1QsYxKuBHg74qI7JcdFbB87BPEUxxcB9EZ23WbUTxvspCH1cya_suQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1038,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/f/AGSKWxXrMErjqw6-qPQFGczg5HXIy0r9Jr44oVxS814EFfPcSDD2D4xpDxRdvkSnxqBaaT44CT0WF7zAsx5oEld_u0nVW_RBcTitctWCMeR1g6nWYqZo5gNSq0lOuImZkKMXgv0jC2hUFQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 3950,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1039,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/20.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2327,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1052,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn-gl.imrworldwide.com/conf/P17185872-CF5C-46BF-A832-994AEFB71F93.js",
+          "host": "cdn-gl.imrworldwide.com",
+          "blocked_by_list": true,
+          "domain": "imrworldwide.com",
+          "party": "third",
+          "tracker": {
+            "service": "imrworldwide.com",
+            "entity": "Nielsen",
+            "category": "audience_measurement"
+          }
+        },
+        {
+          "t_ms": 1052,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_menu/v2/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 7986,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1054,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.gazzetta.it/precog",
+          "host": "www.gazzetta.it",
+          "bytes": 190,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1193,
+          "method": "POST",
+          "resource_type": "ping",
+          "url": "https://smetrics.rcsmetrics.it/b/ss/rcsgazzettaproddef/1/JS-2.27.0/s16682666814407",
+          "host": "smetrics.rcsmetrics.it",
+          "blocked_by_list": true,
+          "domain": "rcsmetrics.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1194,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/15.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2709,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1195,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/10.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2289,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1196,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://adtcdn2.unidadeditorial.es/gexp/CDN/getConfig-gazzetta-ES-d.php",
+          "host": "adtcdn2.unidadeditorial.es",
+          "bytes": 2112,
+          "domain": "unidadeditorial.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1197,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/6385.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 17897,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1197,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-GPT-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 18665,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1413,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/today/info",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 642,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1414,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_ux-scripts-loader/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 15442,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1417,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/21.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2708,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1419,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/7.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 4339,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1421,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://static.anonymised.io/light/loader.js",
+          "host": "static.anonymised.io",
+          "blocked_by_list": true,
+          "domain": "anonymised.io",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1422,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Nielsen-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2322,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1422,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Revive-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2638,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1433,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://connect.facebook.net/en_US/sdk.js",
+          "host": "connect.facebook.net",
+          "bytes": 6999,
+          "domain": "facebook.net",
+          "party": "third",
+          "tracker": {
+            "service": "facebook.net",
+            "entity": "Meta",
+            "category": "social"
+          }
+        },
+        {
+          "t_ms": 1435,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://accounts.google.com/gsi/client",
+          "host": "accounts.google.com",
+          "bytes": 103783,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1444,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/it_IT/appleid.auth.js",
+          "host": "appleid.cdn-apple.com",
+          "bytes": 18154,
+          "domain": "cdn-apple.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1460,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://static2.abbonamenti.gazzetta.it/wp-content/uploads/json/topBarOfferteGazzetta.json",
+          "host": "static2.abbonamenti.gazzetta.it",
+          "bytes": 656,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1462,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn-gl.imrworldwide.com/conf/P7AB574B4-32D6-4AB0-B1CE-30CBC5E34A85.js",
+          "host": "cdn-gl.imrworldwide.com",
+          "blocked_by_list": true,
+          "domain": "imrworldwide.com",
+          "party": "third",
+          "tracker": {
+            "service": "imrworldwide.com",
+            "entity": "Nielsen",
+            "category": "audience_measurement"
+          }
+        },
+        {
+          "t_ms": 1463,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 1465,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://connect.facebook.net/en_US/bundle/sdk.js/",
+          "host": "connect.facebook.net",
+          "bytes": 80092,
+          "domain": "facebook.net",
+          "party": "third",
+          "tracker": {
+            "service": "facebook.net",
+            "entity": "Meta",
+            "category": "social"
+          }
+        },
+        {
+          "t_ms": 1466,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Common-Gtag-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 1842,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1500,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://accounts.google.com/gsi/style",
+          "host": "accounts.google.com",
+          "bytes": 642,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1523,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://connect.facebook.net/app_config/json/2377733179168767/",
+          "host": "connect.facebook.net",
+          "bytes": 171,
+          "domain": "facebook.net",
+          "party": "third",
+          "tracker": {
+            "service": "facebook.net",
+            "entity": "Meta",
+            "category": "social"
+          }
+        },
+        {
+          "t_ms": 1537,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 4490,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1546,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/29.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 7586,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1547,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/22.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 9937,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1547,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_prospect-retarget/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11020,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1560,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/9.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 6746,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1561,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/18.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 6033,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1561,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/20.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2925,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1563,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_most-viewed/v2/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 19753,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1566,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/live/event",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 2330,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1568,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/live/event",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 2329,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1570,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/calendar",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 11607,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1571,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/standing/teams",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 4516,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1581,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/127.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 16411,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1581,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/990.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 5598,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1585,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/137.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 1994,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1586,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/123.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 10207,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1587,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/2037.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 20828,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1588,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/131.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 12118,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1589,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/135.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 11773,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1589,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/129.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 14878,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1590,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/127.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 16173,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1590,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/990.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 5556,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1591,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/136.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 21797,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1591,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/125.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 8073,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1592,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/2182.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 26808,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1592,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/459.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 13695,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1594,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/121.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 23263,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1594,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/742.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 17212,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1594,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/1065.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 20227,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1595,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/128.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 2325,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1595,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/130.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 9744,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1596,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/456.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 24762,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1597,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/124.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 24750,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1597,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/120.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 6861,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1701,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/f/AGSKWxVJJxLjk4n5ltlmzwJAjCKytg5rU4GJ3Ipg85VU1dRRDFyYVzVUQAyTsRVbniDd-gE8or08PU9przCYM_SPlR3lATHJbR10kFV8xMYt2uMHKKLPjBayb8Q8RxpM0CzPMvqGk2q2wKQ43sO59b_yUQmWCJiEXwMSS9pcal2fm54-lUvcalo3km5IqkoE/_/rsads.js/panelad./ads300x250..online/ads//advertising2.",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 110,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1702,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://pagead2.googlesyndication.com/pagead/js/google_top_exp.js",
+          "host": "pagead2.googlesyndication.com",
+          "bytes": 256,
+          "domain": "googlesyndication.com",
+          "party": "third",
+          "tracker": {
+            "service": "googlesyndication.com",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1703,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxV6bEqRlZpe6T9aejYnWxRHa2jQbpCA6TU65Kqc-bL1Z0QpiuPBiodXiCgcCa5hz5ECOFpjKJipxXhIB8pc1QsYxKuBHg74qI7JcdFbB87BPEUxxcB9EZ23WbUTxvspCH1cya_suQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1710,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxV6bEqRlZpe6T9aejYnWxRHa2jQbpCA6TU65Kqc-bL1Z0QpiuPBiodXiCgcCa5hz5ECOFpjKJipxXhIB8pc1QsYxKuBHg74qI7JcdFbB87BPEUxxcB9EZ23WbUTxvspCH1cya_suQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1740,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxV6bEqRlZpe6T9aejYnWxRHa2jQbpCA6TU65Kqc-bL1Z0QpiuPBiodXiCgcCa5hz5ECOFpjKJipxXhIB8pc1QsYxKuBHg74qI7JcdFbB87BPEUxxcB9EZ23WbUTxvspCH1cya_suQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1740,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxV6bEqRlZpe6T9aejYnWxRHa2jQbpCA6TU65Kqc-bL1Z0QpiuPBiodXiCgcCa5hz5ECOFpjKJipxXhIB8pc1QsYxKuBHg74qI7JcdFbB87BPEUxxcB9EZ23WbUTxvspCH1cya_suQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1741,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/f/AGSKWxVD3rnxwLlEvTq-WOK328e4jzm2GHGgI5VUEiJ1k8IVVMwwdPAW_TFqiFTDNWFQsWcag2uT_3ZG-dVFA1xvZ7kCVP6veJqWRToSpa2Hhp2DYwxpbvjE3ZN80-svU1TBbbwEeUjzmA==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 1322,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1807,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXXs9oo-nU84wSN8lz_-hf4VE5dsj8SxcRnkO0R8RULKwgLtsIIjDdjVuJybA0mwHK5pRykmz_X1XF1w7ye2TI33yr-PzAkCUq1Kv9A8ORXeH-3Bt9kGWscfNbn7RAGe2H6HGfg5Q==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1807,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxV6bEqRlZpe6T9aejYnWxRHa2jQbpCA6TU65Kqc-bL1Z0QpiuPBiodXiCgcCa5hz5ECOFpjKJipxXhIB8pc1QsYxKuBHg74qI7JcdFbB87BPEUxxcB9EZ23WbUTxvspCH1cya_suQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1808,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxV6bEqRlZpe6T9aejYnWxRHa2jQbpCA6TU65Kqc-bL1Z0QpiuPBiodXiCgcCa5hz5ECOFpjKJipxXhIB8pc1QsYxKuBHg74qI7JcdFbB87BPEUxxcB9EZ23WbUTxvspCH1cya_suQ==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 11585,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/calendar",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 11605,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "apw_cache",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 365
+        },
+        {
+          "name": "uuidv4",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 365
+        },
+        {
+          "name": "__ABTgazzetta_ct",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "__chkVLST",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "__GDPRgazzetta_ct",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "__CPgazzetta_ct",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "_pc_cpwall",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "TSstop",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        },
+        {
+          "name": "AMCVS_AA5673AE52E15B730A490D4C%40AdobeOrg",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": true,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "AMCV_AA5673AE52E15B730A490D4C%40AdobeOrg",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 400
+        },
+        {
+          "name": "PermutiveRandomInt",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        },
+        {
+          "name": "IpTech",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        },
+        {
+          "name": "FCCDCF",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 390
+        },
+        {
+          "name": "s_fid",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": true,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "s_fid_old",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": true,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "s_fbsr",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        },
+        {
+          "name": "s_nr",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 30
+        },
+        {
+          "name": "gpv_page",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        },
+        {
+          "name": "s_cc",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": true,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "g_state",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        },
+        {
+          "name": "FCNEC",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        },
+        {
+          "name": "googleAdBlock",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 1
+        }
+      ],
+      "storage_items": {
+        "local": 23,
+        "session": 1
+      },
+      "observations": [
+        {
+          "kind": "canvas_read",
+          "script_domain": "gazzettaobjects.it",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "unidadeditorial.es",
+          "party": "third"
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.gazzetta.it/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": false,
+        "content_security_policy": "absent"
+      },
+      "tls_protocol": "TLS 1.2",
+      "requests": [
+        {
+          "t_ms": 29,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.gazzetta.it/",
+          "host": "www.gazzetta.it",
+          "bytes": 141449,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 75,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://components2.gazzettaobjects.it/rcs_adv/v1/distro/css/gazzetta/home/desktop.css",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2516,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 76,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/css/pages/gazzetta/home_desktop.css",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 95662,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 77,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/noto/NotoSans-Regular.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 178909,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 77,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/noto/NotoSans-Bold.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 177904,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 78,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/noto/NotoSans-SemiBold.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 184118,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 79,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/robotocondensed/v16/ieVi2ZhZI2eCN5jzbjEETS9weq8-32meGCQYb9lecyU.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11159,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 79,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/robotocondensed/v16/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7DQk6YvM.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11211,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 80,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/roboto/v18/KFOmCnqEu92Fr1Mu4mxKKTU1Kg.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11220,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 80,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/roboto/v18/KFOlCnqEu92Fr1MmEU9fBBc4AMP6lQ.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11260,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 81,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/roboto/v18/KFOlCnqEu92Fr1MmWUlfBBc4AMP6lQ.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11237,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 82,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/lato/v14/S6u9w4BMUTPHh6UVSwiPGQ3q5d0.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 14525,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 82,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/s/lato/v14/S6uyw4BMUTPHjx4wXiWtFCc.woff2",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 14389,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 83,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/gazzetta-icons.woff",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 21508,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 83,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/fonts/gazzetta-category-icons.woff",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 37742,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 84,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_orchestrator/v4/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 10874,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 84,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/img/ext/logos/logo-gazzetta-tutto-il-rosa-130anni_dsk.svg",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 12206,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 85,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/12/01/6b0f4af370696.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 386400,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 85,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/gregorio-spigno/gregorio_spigno_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 35726,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 87,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/05/19/6a0c69e593b57.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 222191,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 88,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/12/01/6b0ed7ae518eb.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 264467,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 88,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/11/30/6b0d8b037fd70.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 381050,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 109,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giovanni-albanese/giovanni-albanese_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 26233,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 110,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.gazzetta.it/apw.js",
+          "host": "www.gazzetta.it",
+          "bytes": 801,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 130,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://storage.googleapis.com/workbox-cdn/releases/4.0.0/workbox-window.prod.mjs",
+          "host": "storage.googleapis.com",
+          "bytes": 1819,
+          "domain": "googleapis.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 135,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.gazzetta.it/apw.js",
+          "host": "www.gazzetta.it",
+          "bytes": 6363,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 145,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tracking-service/v1/distro/gazzetta/TrackingService.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 1983,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 152,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_data-tracking/v1/distro/openx/gazzetta/openx_async.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 531,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 152,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/i/pub-1003797122955615",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 72862,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 153,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 40381,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 153,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giulio-di-feo/giulio_di_feo_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27591,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 154,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/mario-salvini/mario-salvini_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 31238,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 154,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/assets/img/ext/overlays/pagelle.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 322622,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 156,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/roberto-maida/roberto-maida-avatar-new.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 33050,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 160,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/gb-olivero/giovanni_battista_olivero_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 33811,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 161,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/andrea-ramazzotti/andrea_ramazzotti_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30297,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 161,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/luca-bianchin/luca_bianchin_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27872,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 162,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/marco-pasotto/marco_pasotto_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27178,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 162,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/collaboratori/elmar-bergonzini/elmar-bergonzini.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 32299,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 165,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/sebastiano-vernazza/sebastiano_vernazza_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30007,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 165,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/sergio-arcobelli/sergio-arcobelli-avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 26351,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 166,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/collaboratori/giorgio-burreddu/giorgio-burreddu_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27831,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 167,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/collaboratori/furio-zara/furio-zara_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 28576,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 168,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/guendalina-galdi/guendalina_galdi_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 28287,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 168,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/matteo-spaziante/matteo_spaziante_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 31056,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 169,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/collaboratori/alessandra-giardini/alessandra-giardini_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 7365,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 169,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/marco-guidi/marco_guidi_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 27575,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 170,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/fabio-licari/fabio-licari_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30437,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 170,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/marco-iaria/marco_iaria_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 31894,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 171,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/riccardo-crivelli/riccardo_crivelli_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30292,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 171,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/10/30/6ae478878bc6e.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 44008,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 172,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/10/19/6ad5d2ea67ab1.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 51608,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 172,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/08/20/6a86c355c1ff7.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 55629,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 173,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giulio-di-feo/giulio_di_feo.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 26612,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 173,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/08/25/6a8d50794f27d.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 36901,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 174,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/07/05/6a4a90756147f.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 46587,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 174,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/04/30/69f38d5311850.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 45947,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 175,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2025/11/22/6921a91885261.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 51938,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 175,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2026/05/04/69f8654f12f52.r_d.960-512-1083.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 48824,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 176,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_orchestrator/v4/20261119103144428.extra/chunks/3.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 14480,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 176,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 16637,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 177,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/massimo-oriani/massimo-oriani_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 29297,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 179,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2025/05/26/6834a9f6c7b3d.r_d.532-312.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 44436,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 180,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2025/04/18/680202a25c4cd.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 38848,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 180,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/09/13/6aa651020adbf.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 50242,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 181,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2026/08/08/6a774f9105341.r_d.2276-805-758.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 49653,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 182,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2023/04/06/642e91b88e2d4.r_d.523-200.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 44954,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 182,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2026/08/27/6a908d185b8dc.r_d.1500-874-693.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 36914,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 183,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2026/07/09/6a4ffb84ea2c3.r_d.667-455.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 30747,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 183,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/files/fp/uploads/2022/01/31/61f7e71903796.r_d.734-190-1924.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 36518,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 184,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_208_120/uploads/2026/08/13/6a7e1c19e5aae.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 43612,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 184,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/assets/img/ext/author-highlight/spotlight-icons/sveglia.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 7337,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 185,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/assets/img/ext/author-highlight/authors/luigi_garlando_new.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 36417,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 185,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/pietro-scognamiglio/pietro-scognamiglio_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 29495,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 186,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/andrea-elefante/andrea_elefante_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30835,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 187,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/davide-chinellato/davide_chinellato_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 29583,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 187,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/filippo-maria-ricci/filippo_maria_ricci_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 34101,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 188,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/andrea-pugliese/andrea_pugliese_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 33139,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 188,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/alessandro-miglio/alessandro-miglio.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 162044,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 189,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giulia-toninelli/giulia-toninelli_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 32136,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 189,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giusto-ferronato/giusto-ferronato-avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 30368,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 190,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/giulia-arturi/giulia-arturi-avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 28838,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 190,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/sponsor/sky-sky_bar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 8229,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 191,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/davide-romani/davide_romani_avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 31392,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 191,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/firme-fragments-new/redazione/rebecca-saibene/rebecca-saibene-avatar.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 32923,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 192,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/img/ext/image-placeholders/gazzetta-placeholder-vertical.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5868,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 217,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.rcsobjects.it/rcs_adv/v1/distro/dfp/advtemplate/_assets/adv-placeholder.png",
+          "host": "components2.rcsobjects.it",
+          "bytes": 17732,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 258,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_gazzetta-layout/v2/gazzetta-common/assets/img/ext/image-placeholders/gazzetta-placeholder-dsk.png",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 3036,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 305,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Common-VisitorAPI-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 21062,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 305,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_iabtfc2/v6/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 217786,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 306,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtm.js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 327,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 230611,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 418,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Datalayer-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 4154,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 469,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://static.chartbeat.com/js/subscriptions.js",
+          "host": "static.chartbeat.com",
+          "blocked_by_list": true,
+          "domain": "chartbeat.com",
+          "party": "third",
+          "tracker": {
+            "service": "chartbeat.com",
+            "entity": "Chartbeat",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 471,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://components2.rcsobjects.it/rcs_tracking-service/v1/distro/HTML/trservice.shtml",
+          "host": "components2.rcsobjects.it",
+          "bytes": 728,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 477,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_features/v2/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5950,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 477,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_my-gazzetta/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5721,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 481,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.rcsobjects.it/rcs_adv/v1/distro/common/script/jquery-1.10.2.min.js",
+          "host": "components2.rcsobjects.it",
+          "bytes": 33287,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 482,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.rcsobjects.it/rcs_tracking-service/v1/distro/HTML/functions.js",
+          "host": "components2.rcsobjects.it",
+          "bytes": 972,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 482,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.rcsobjects.it/rcs_tracking-service/v1/distro/HTML/tr.js",
+          "host": "components2.rcsobjects.it",
+          "bytes": 1669,
+          "domain": "rcsobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 504,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-CMP-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 40810,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 504,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/1396.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 17453,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 505,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/4629.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 17317,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 505,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Adobe-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 32142,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 506,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_features/v2/20261130101208605.extra/chunks/2848.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 6081,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 507,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_features/v2/20261130101208605.extra/chunks/6685.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 10441,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 508,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_my-gazzetta/v1/20230407134955312.extra/chunks/3.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5926,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 509,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612010101/gpt",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 24173,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 552,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://api.ipify.org/",
+          "host": "api.ipify.org",
+          "bytes": 143,
+          "domain": "ipify.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 552,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://dpm.demdex.net/id",
+          "host": "dpm.demdex.net",
+          "blocked_by_list": true,
+          "domain": "demdex.net",
+          "party": "third",
+          "tracker": {
+            "service": "demdex.net",
+            "entity": "Adobe",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 562,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://dpm.demdex.net/id",
+          "host": "dpm.demdex.net",
+          "blocked_by_list": true,
+          "domain": "demdex.net",
+          "party": "third",
+          "tracker": {
+            "service": "demdex.net",
+            "entity": "Adobe",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 571,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Permutive-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5385,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 599,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://json2.gazzettaobjects.it/gazzaquiz/json/content.json",
+          "host": "json2.gazzettaobjects.it",
+          "bytes": 1063,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 601,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_features/v2/20261130101208605.extra/chunks/3625.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 5859,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 602,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 24612,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 602,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://dimages2.gazzettaobjects.it/files/image_712_401/uploads/2026/12/01/6b0ed94400fec.jpeg",
+          "host": "dimages2.gazzettaobjects.it",
+          "bytes": 394410,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 603,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_video-manager/v3/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 75701,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 604,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gallery-manager/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 7433,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 606,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.tncid.app/route.js",
+          "host": "js.tncid.app",
+          "blocked_by_list": true,
+          "domain": "tncid.app",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 607,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.permutive.app/6ccc4e64-d4bc-4642-97b6-db50a75d8a5d-web.js",
+          "host": "cdn.permutive.app",
+          "blocked_by_list": true,
+          "domain": "permutive.app",
+          "party": "third",
+          "tracker": {
+            "service": "permutive.app",
+            "entity": "Permutive",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 610,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://api.permutive.app/ctx/v1/segment",
+          "host": "api.permutive.app",
+          "blocked_by_list": true,
+          "domain": "permutive.app",
+          "party": "third",
+          "tracker": {
+            "service": "permutive.app",
+            "entity": "Permutive",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 613,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://adtcdn2.unidadeditorial.es/gexp/rcs/_gam_kv_.js",
+          "host": "adtcdn2.unidadeditorial.es",
+          "bytes": 119661,
+          "domain": "unidadeditorial.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 625,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/gazzaquiz/images/2026/12/01/img0_1.jpeg",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 1498222,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 652,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/20.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2327,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 672,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://dpm.demdex.net/id",
+          "host": "dpm.demdex.net",
+          "blocked_by_list": true,
+          "domain": "demdex.net",
+          "party": "third",
+          "tracker": {
+            "service": "demdex.net",
+            "entity": "Adobe",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 684,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn-gl.imrworldwide.com/conf/P17185872-CF5C-46BF-A832-994AEFB71F93.js",
+          "host": "cdn-gl.imrworldwide.com",
+          "blocked_by_list": true,
+          "domain": "imrworldwide.com",
+          "party": "third",
+          "tracker": {
+            "service": "imrworldwide.com",
+            "entity": "Nielsen",
+            "category": "audience_measurement"
+          }
+        },
+        {
+          "t_ms": 684,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_menu/v2/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 7985,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 687,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.gazzetta.it/precog",
+          "host": "www.gazzetta.it",
+          "bytes": 189,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 691,
+          "method": "POST",
+          "resource_type": "ping",
+          "url": "https://smetrics.rcsmetrics.it/b/ss/rcsgazzettaproddef/1/JS-2.27.0/s14158851488476",
+          "host": "smetrics.rcsmetrics.it",
+          "blocked_by_list": true,
+          "domain": "rcsmetrics.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 705,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://adtcdn2.unidadeditorial.es/gexp/CDN/getConfig-gazzetta-ES-d.php",
+          "host": "adtcdn2.unidadeditorial.es",
+          "bytes": 2102,
+          "domain": "unidadeditorial.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 705,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/6385.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 17897,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 706,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-GPT-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 18663,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 706,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/15.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2709,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 707,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/10.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2289,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 714,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/today/info",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 642,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 715,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_ux-scripts-loader/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 15441,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 729,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/21.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2706,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 729,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_userauth/v5/20261125083333641.extra/chunks/7.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 4338,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 736,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://static.anonymised.io/light/loader.js",
+          "host": "static.anonymised.io",
+          "blocked_by_list": true,
+          "domain": "anonymised.io",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 737,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Nielsen-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2321,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 739,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Gazzetta-Revive-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2639,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 749,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://connect.facebook.net/en_US/sdk.js",
+          "host": "connect.facebook.net",
+          "bytes": 6999,
+          "domain": "facebook.net",
+          "party": "third",
+          "tracker": {
+            "service": "facebook.net",
+            "entity": "Meta",
+            "category": "social"
+          }
+        },
+        {
+          "t_ms": 750,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://accounts.google.com/gsi/client",
+          "host": "accounts.google.com",
+          "bytes": 103783,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 750,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://appleid.cdn-apple.com/appleauth/static/jsapi/appleid/1/it_IT/appleid.auth.js",
+          "host": "appleid.cdn-apple.com",
+          "bytes": 18154,
+          "domain": "cdn-apple.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 751,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://static2.abbonamenti.gazzetta.it/wp-content/uploads/json/topBarOfferteGazzetta.json",
+          "host": "static2.abbonamenti.gazzetta.it",
+          "bytes": 645,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 758,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn-gl.imrworldwide.com/conf/P7AB574B4-32D6-4AB0-B1CE-30CBC5E34A85.js",
+          "host": "cdn-gl.imrworldwide.com",
+          "blocked_by_list": true,
+          "domain": "imrworldwide.com",
+          "party": "third",
+          "tracker": {
+            "service": "imrworldwide.com",
+            "entity": "Nielsen",
+            "category": "audience_measurement"
+          }
+        },
+        {
+          "t_ms": 759,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 763,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_tag-manager/v1/20261201141842786.extra/chunks/Common-Gtag-feature.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 1839,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 773,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://connect.facebook.net/en_US/bundle/sdk.js/",
+          "host": "connect.facebook.net",
+          "bytes": 80092,
+          "domain": "facebook.net",
+          "party": "third",
+          "tracker": {
+            "service": "facebook.net",
+            "entity": "Meta",
+            "category": "social"
+          }
+        },
+        {
+          "t_ms": 815,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://connect.facebook.net/app_config/json/2377733179168767/",
+          "host": "connect.facebook.net",
+          "bytes": 171,
+          "domain": "facebook.net",
+          "party": "third",
+          "tracker": {
+            "service": "facebook.net",
+            "entity": "Meta",
+            "category": "social"
+          }
+        },
+        {
+          "t_ms": 835,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://accounts.google.com/gsi/style",
+          "host": "accounts.google.com",
+          "bytes": 643,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 851,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxVnDR0CskQMdWURx8Dctf5qPyRBar0rzfWLZ2AF-bFSZ5Rl3pbB1xVXGIBX9mtozyzKY8b4ZCVt_JK7MCd4y-KeE9RWGyaPXeDxvwYCFTgpTj9POU5xsciTRixuBOR03r0D33enOw==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 852,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxVnDR0CskQMdWURx8Dctf5qPyRBar0rzfWLZ2AF-bFSZ5Rl3pbB1xVXGIBX9mtozyzKY8b4ZCVt_JK7MCd4y-KeE9RWGyaPXeDxvwYCFTgpTj9POU5xsciTRixuBOR03r0D33enOw==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 859,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/f/AGSKWxUclAa4gHSO9fyBfxbXajJGBKbeZ0R5sWRPbV0fBD2aG0vLm_OqgiYFu7-IKYJBVgrOdzawMBQElnD20QMJjLddd0KSjx1296xE3LOClORmfLpfz60elc_w8PGiw3Z0hIhpFTrmFA==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 3946,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 974,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 4489,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 983,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/29.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 7585,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 984,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/22.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 9936,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 984,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_gaz_prospect-retarget/v1/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 11018,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 995,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/9.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 6746,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 995,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/18.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 6030,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 996,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_mcsport_mc-component-widgets_FE/v4/20261201093915791.extra/chunks/20.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 2933,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 998,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://components2.gazzettaobjects.it/rcs_most-viewed/v2/index.min.js",
+          "host": "components2.gazzettaobjects.it",
+          "bytes": 19754,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1010,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/live/event",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 2340,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1010,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/live/event",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 2341,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1011,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/standing/teams",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 4517,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1011,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/calendar",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 11608,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1033,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/127.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 16400,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1034,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/990.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 5596,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1035,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/129.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 14878,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1035,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/121.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 23265,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1036,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/127.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 16174,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1036,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/120.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 6860,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1037,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/1065.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 20227,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1038,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/2037.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 20829,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1039,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/128.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 2324,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1039,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/459.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 13695,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1040,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/123.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 10207,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1041,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/456.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 24753,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1041,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/990.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 5555,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1042,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/124.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 24749,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1042,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/135.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 11775,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1043,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/742.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 17212,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1044,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/130.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 9744,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1044,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/125.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 8074,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1045,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/136.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 21786,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1046,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/2182.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 26808,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1046,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/131.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 12108,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1047,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://images2.gazzettaobjects.it/assets-mc/calcio/squadre/med/137.png",
+          "host": "images2.gazzettaobjects.it",
+          "bytes": 1994,
+          "domain": "gazzettaobjects.it",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1570,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/f/AGSKWxXdhSRTKno5xgvoQzteUAsjqRxNgjTzL6s54UigyeyxkwwEc4Th3rw9lsAONg35uH6hLoCs4vr7RhygyzwdJBDSqTReW2wx8-aJHMIOxR8556lm8LXSlUX1okhw8cZaTXp-iF3-wbfgasm4xKTTnXFoKAZv5bA407MHch8h3-Rb88A-PF8dEglY0pzl/_/brand-ad-/ad_image2./ad/integral-/adpatch./ad300x145.",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 110,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1571,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://pagead2.googlesyndication.com/pagead/js/google_top_exp.js",
+          "host": "pagead2.googlesyndication.com",
+          "bytes": 255,
+          "domain": "googlesyndication.com",
+          "party": "third",
+          "tracker": {
+            "service": "googlesyndication.com",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1571,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxVnDR0CskQMdWURx8Dctf5qPyRBar0rzfWLZ2AF-bFSZ5Rl3pbB1xVXGIBX9mtozyzKY8b4ZCVt_JK7MCd4y-KeE9RWGyaPXeDxvwYCFTgpTj9POU5xsciTRixuBOR03r0D33enOw==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1589,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxVnDR0CskQMdWURx8Dctf5qPyRBar0rzfWLZ2AF-bFSZ5Rl3pbB1xVXGIBX9mtozyzKY8b4ZCVt_JK7MCd4y-KeE9RWGyaPXeDxvwYCFTgpTj9POU5xsciTRixuBOR03r0D33enOw==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1606,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://pagead2.googlesyndication.com/pagead/ping",
+          "host": "pagead2.googlesyndication.com",
+          "domain": "googlesyndication.com",
+          "party": "third",
+          "tracker": {
+            "service": "googlesyndication.com",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1610,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxVnDR0CskQMdWURx8Dctf5qPyRBar0rzfWLZ2AF-bFSZ5Rl3pbB1xVXGIBX9mtozyzKY8b4ZCVt_JK7MCd4y-KeE9RWGyaPXeDxvwYCFTgpTj9POU5xsciTRixuBOR03r0D33enOw==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1611,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxVnDR0CskQMdWURx8Dctf5qPyRBar0rzfWLZ2AF-bFSZ5Rl3pbB1xVXGIBX9mtozyzKY8b4ZCVt_JK7MCd4y-KeE9RWGyaPXeDxvwYCFTgpTj9POU5xsciTRixuBOR03r0D33enOw==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1611,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://fundingchoicesmessages.google.com/f/AGSKWxVipFDAh-UzRaX669IuzOsQeo56ZsRIUd-pjnX3ex9bbgN7qEWKiRJpp80_neZfHjG2bi0nyBwkccU2BXK3Aa1wlhI5fjzCQEWEJq93SD2CATRwYpeArKYSUORBy7t1AWdGXo71gg==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 1321,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1652,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXBjOA117mQWszekIyZeB2b-6kTYjlag909zs2oQp30_7DAWP_5irjsX6USs_Kd1wlgIi400NeGmd_VBExUgQn83uVDVq3qc9TsbwThTlrgyRBK2BA0FckGdNtiT7vCBfKHE6s5dg==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1653,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxVnDR0CskQMdWURx8Dctf5qPyRBar0rzfWLZ2AF-bFSZ5Rl3pbB1xVXGIBX9mtozyzKY8b4ZCVt_JK7MCd4y-KeE9RWGyaPXeDxvwYCFTgpTj9POU5xsciTRixuBOR03r0D33enOw==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1653,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://fundingchoicesmessages.google.com/el/AGSKWxVnDR0CskQMdWURx8Dctf5qPyRBar0rzfWLZ2AF-bFSZ5Rl3pbB1xVXGIBX9mtozyzKY8b4ZCVt_JK7MCd4y-KeE9RWGyaPXeDxvwYCFTgpTj9POU5xsciTRixuBOR03r0D33enOw==",
+          "host": "fundingchoicesmessages.google.com",
+          "bytes": 29,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 11038,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://mc-public-api.gazzetta.it/api/sports/v1/calendar",
+          "host": "mc-public-api.gazzetta.it",
+          "bytes": 11608,
+          "domain": "gazzetta.it",
+          "party": "first",
+          "tracker": null
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "apw_cache",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 365
+        },
+        {
+          "name": "uuidv4",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 365
+        },
+        {
+          "name": "TSstop",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        },
+        {
+          "name": "__ABTgazzetta_ct",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "__chkVLST",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "__GDPRgazzetta_ct",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "__CPgazzetta_ct",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "_pc_cpwall",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 360
+        },
+        {
+          "name": "AMCVS_AA5673AE52E15B730A490D4C%40AdobeOrg",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": true,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "AMCV_AA5673AE52E15B730A490D4C%40AdobeOrg",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 400
+        },
+        {
+          "name": "IpTech",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        },
+        {
+          "name": "PermutiveRandomInt",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        },
+        {
+          "name": "s_fid",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": true,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "s_fid_old",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": true,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "s_fbsr",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        },
+        {
+          "name": "s_nr",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 30
+        },
+        {
+          "name": "gpv_page",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        },
+        {
+          "name": "s_cc",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": true,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "g_state",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        },
+        {
+          "name": "FCCDCF",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 390
+        },
+        {
+          "name": "FCNEC",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        },
+        {
+          "name": "googleAdBlock",
+          "domain": "gazzetta.it",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 1
+        }
+      ],
+      "storage_items": {
+        "local": 23,
+        "session": 1
+      },
+      "observations": [
+        {
+          "kind": "canvas_read",
+          "script_domain": "gazzettaobjects.it",
+          "party": "third"
+        }
+      ]
+    }
+  ]
+}

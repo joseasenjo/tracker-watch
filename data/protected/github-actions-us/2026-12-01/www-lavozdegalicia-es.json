@@ -1,0 +1,2187 @@
+{
+  "schema_version": "0.2",
+  "tool": {
+    "name": "traceguard",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-12-01T22:29:52+00:00",
+  "site": {
+    "name": "La Voz de Galicia",
+    "url": "https://www.lavozdegalicia.es",
+    "first_party_domains": [
+      "lavozdegalicia.es"
+    ]
+  },
+  "measurement": {
+    "vantage": "github-actions-us",
+    "locale": "en-US",
+    "timezone": "UTC",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36 TraceGuard/0.1.0",
+    "browser": "chromium 153.0.8010.12",
+    "playwright": "1.63.0",
+    "passes": 2,
+    "observe_seconds": 12.0,
+    "min_requests": 5,
+    "pause_seconds": 3.0,
+    "interaction": "none",
+    "tracker_list": "trackers.seed.json",
+    "blocklist": {
+      "name": "EasyPrivacy",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "sha256": "161c2f86cc60ffdf807327479d9e175cb5e8c09e7f9ed0ba75e01b5b5450f096",
+      "rules_total": 56868,
+      "rules_applied": 47539,
+      "rules_skipped": 9329,
+      "subset": "domain rules (||host^) with party and resource-type options only"
+    }
+  },
+  "summary": {
+    "passes_total": 2,
+    "passes_ok": 2,
+    "status": "ok",
+    "confidence": "high",
+    "failed_passes": {},
+    "http_status": 200,
+    "final_url": "https://www.lavozdegalicia.es/",
+    "navigation_redirects": [],
+    "security_headers": {
+      "strict_transport_security": false,
+      "content_security_policy": "header"
+    },
+    "tls_protocol": "TLS 1.3",
+    "metrics": {
+      "third_party_requests": 72,
+      "third_party_domains": 11,
+      "tracking_requests": 3,
+      "total_bytes": 2133899,
+      "third_party_bytes": 2033191,
+      "tracking_bytes": 295475,
+      "tracking_services": 1,
+      "third_party_cookies": 0,
+      "cookies_total": 4,
+      "storage_items": 6
+    },
+    "third_party_domains": [
+      {
+        "domain": "avoz.es",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "doubleclick.net",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "google.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "googleapis.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "gstatic.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "jwpcdn.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "jwplayer.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "jwpltx.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "lavdg.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "privacy-center.org",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "wemass.com",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "services": [
+      {
+        "service": "doubleclick.net",
+        "entity": "Google",
+        "category": "advertising",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "observations": [
+      {
+        "kind": "key_listener",
+        "script_domain": "jwpcdn.com",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "jwplayer.com",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "lavdg.com",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "privacy-center.org",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "internal_requests_blocked": 0,
+    "protection": {
+      "blocked_requests": 2,
+      "blocked_domains": [
+        "connatix.com",
+        "googletagmanager.com"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "THIRD_PARTY_REQUESTS",
+      "severity": "info",
+      "text": "During a 12-second window with no user interaction, the page made 72 requests to 11 third-party domains (median of 2 passes).",
+      "evidence": {
+        "requests": 72,
+        "domains": 11
+      }
+    },
+    {
+      "code": "THIRD_PARTY_WEIGHT",
+      "severity": "info",
+      "text": "Of 2.1 MB transferred in that window (compressed responses that finished loading), 2.0 MB (95%) came from third-party domains, 295 kB of it from services classified as tracking (3 requests).",
+      "evidence": {
+        "total_bytes": 2133899,
+        "third_party_bytes": 2033191,
+        "tracking_bytes": 295475,
+        "tracking_requests": 3
+      }
+    },
+    {
+      "code": "TRACKING_SERVICES",
+      "severity": "notable",
+      "text": "1 third-party services classified as advertising, analytics, social or audience measurement were contacted before any interaction: doubleclick.net (Google, advertising).",
+      "evidence": {
+        "services": [
+          {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "NO_HSTS",
+      "severity": "info",
+      "text": "The main document response did not include a Strict-Transport-Security header.",
+      "evidence": {}
+    },
+    {
+      "code": "PROTECTION_LIST_APPLIED",
+      "severity": "info",
+      "text": "With the EasyPrivacy filter list applied (domain rules only, 47539 rules), 2 requests were blocked. The page still made 72 requests to 11 third-party domains, including 1 tracking services in our list.",
+      "evidence": {
+        "blocked_requests": 2,
+        "blocked_domains": [
+          "connatix.com",
+          "googletagmanager.com"
+        ]
+      }
+    }
+  ],
+  "runs": [
+    {
+      "pass": 1,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.lavozdegalicia.es/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": false,
+        "content_security_policy": "header"
+      },
+      "tls_protocol": "TLS 1.3",
+      "requests": [
+        {
+          "t_ms": 54,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.lavozdegalicia.es/",
+          "host": "www.lavozdegalicia.es",
+          "bytes": 89858,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 278,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://service.wemass.com/dmp/68c26b8f637e71a514d87e22f4e512ca.js",
+          "host": "service.wemass.com",
+          "bytes": 2380,
+          "domain": "wemass.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 288,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://css.lavdg.com/assets/themes/lvdg/css/hm_edition_desktop.grv-b8fff3a82cc84a51e9328db53a5193b0.css",
+          "host": "css.lavdg.com",
+          "bytes": 2597,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 289,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://css.lavdg.com/assets/themes/lvdg/css/hm_edition_noncritical.grv-59b2cd8d7ba1d5aa6ade38b8d98ed1c6.css",
+          "host": "css.lavdg.com",
+          "bytes": 48429,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 301,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtm.js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 304,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://fonts.googleapis.com/css2",
+          "host": "fonts.googleapis.com",
+          "bytes": 2323,
+          "domain": "googleapis.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 349,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cflvdg.avoz.es/assets/themes/lvdg/js/tabeditions_v2.grv-202207111137.js",
+          "host": "cflvdg.avoz.es",
+          "bytes": 1292,
+          "domain": "avoz.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 355,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.jwplayer.com/v2/sites/Jacj0TiD/placements/embed.js",
+          "host": "cdn.jwplayer.com",
+          "bytes": 38156,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 355,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.jwplayer.com/libraries/0i21HluS.js",
+          "host": "cdn.jwplayer.com",
+          "bytes": 61143,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 356,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cflvdg.avoz.es/assets/themes/lvdg/img/patrocinios/patrocinioSantander2025.gif",
+          "host": "cflvdg.avoz.es",
+          "bytes": 11238,
+          "domain": "avoz.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 367,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/braze/braze_bootstrap.grv-85b7a78b172ea89c9d126c75de8a9e83.js",
+          "host": "js.lavdg.com",
+          "bytes": 1374,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 368,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/master.min.grv-bd5e4fc3445f8de0a3e5a2a042aadfde.js",
+          "host": "js.lavdg.com",
+          "bytes": 71103,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 369,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.lavozdegalicia.es/apw.js",
+          "host": "www.lavozdegalicia.es",
+          "bytes": 6452,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 370,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/video_vertical.js",
+          "host": "js.lavdg.com",
+          "bytes": 1400,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 370,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/consentads.min.grv-305c960cb1b4f83d46591da0307c1368.js",
+          "host": "js.lavdg.com",
+          "bytes": 1706,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 371,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/dt_news.grv-21652c873a0e2b64ebe31dffc3ff4560.js",
+          "host": "js.lavdg.com",
+          "bytes": 39289,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 373,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://accounts.google.com/gsi/client",
+          "host": "accounts.google.com",
+          "bytes": 103800,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 374,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://css.lavdg.com/assets/themes/lvdg/css/hm_edition_mobile.grv-4c393e522fe5227ce61261b90b2460e5.css",
+          "host": "css.lavdg.com",
+          "bytes": 2400,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 374,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.lavozdegalicia.es/assets/themes/lvdg/img/icons-related/related-04.svg",
+          "host": "www.lavozdegalicia.es",
+          "bytes": 1245,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 386,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/assets/themes/lvdg/img/cliches/logo_29N.png",
+          "host": "img.lavdg.com",
+          "bytes": 9792,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 387,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/YlLg3yqbaxioMTNmpLFC1lEIEkE=/768x/2026/12/01/00121796128082520549866/Foto/efe_20261201_120444171.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 36360,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 388,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/zLrddhNS_MHbqkg5WwOzpRcQOaE=/768x/2026/12/01/00121796143861864426983/Foto/v_20231206_170052000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 87462,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 389,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/rQUbOg1ffYAlDXZjTV7XNTEAjaY=/768x/2015/05/20/00121432134301574986570/Foto/efe_20150520_101214061.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 24465,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 390,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/Qx6izaMnYA_UFwo5Nt1zinOSxBo=/768x/2026/12/01/00121796125501411637938/Foto/s_20251024_140916000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 43486,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 391,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/SjrPsb1pmvraYkbaznWSnYGQxHM=/768x/2026/12/01/00121796141341692847479/Foto/f_20261201_165742000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 68079,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 393,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/IzakRo-VbSuiQKENPHS0TqjyJ-0=/480x/2026/12/01/00121796162222095346347/Foto/efe_20261201_195612242.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 21494,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 394,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/m0oqO_yH2n4pm51fVJQeGiHeNxs=/480x/2026/11/24/00121795535522423926242/Foto/SMN29P12F1_16510.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 26984,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 406,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/services/ab-config/v/1/config.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 452,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 407,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cdn.jwplayer.com/v2/geo.json",
+          "host": "cdn.jwplayer.com",
+          "bytes": 301,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 407,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/services/jwpsrv/v/4/index.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 20535,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 487,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/NiX3C6HUN458sx-BY302czgbSak=/330x/2026/12/01/00121796143562012119236/Foto/efe_20261130_220810963.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 8794,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 487,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/BOeMK6ACRCciph5R0iFjGvgQz9U=/330x/2026/12/01/00121796136843480384532/Foto/i_20261130_211543000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 14997,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 488,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/GWIcuBWbxVTNmLSfSg5pVyTAswo=/330x/2026/12/01/00121796135462378275639/Foto/v_20261125_165807000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 20069,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 488,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/eL3UMaNxDJ38QgJMlJQ9SXqRwxM=/330x/2026/12/01/00121796137562789110615/Foto/efe_20261201_141845628.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 9273,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 489,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/WetxzUgNIlXv0LnBQRe-_iYUlFc=/660x/2026/12/01/00121796145423527448835/Foto/a_20261201_180720000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 45326,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 491,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/7lF3D-9JhK2TYpuxeuM-bZlSLvY=/330x/2026/12/01/00121796126522025367882/Foto/reu_20260919_090325848.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 18534,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 492,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cflvdg.avoz.es/sc/nL_ET5moQxjKgzdCCn2MaU_Anc0=/330x/2026/11/26/00121795711370568108171/Foto/mariadelluc1.png",
+          "host": "cflvdg.avoz.es",
+          "bytes": 12538,
+          "domain": "avoz.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 492,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/BEWi9hzjCPCIUeGeEoPRPvRItsY=/330x/2026/11/25/00121795622455465690437/Foto/vaqueroguia.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 17460,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 496,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/braze/preload-helper.js",
+          "host": "js.lavdg.com",
+          "bytes": 1213,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 496,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cdn.jwplayer.com/v2/sites/Jacj0TiD/placements",
+          "host": "cdn.jwplayer.com",
+          "bytes": 954,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 502,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://www.lavozdegalicia.es/coruna/fp/index.htm",
+          "host": "www.lavozdegalicia.es",
+          "bytes": 2227,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 518,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/82e7e898-c2e7-4243-85e1-e06c7d95fb75/loader.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 54038,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 532,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/services/vertical-video/v/0/index.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 80415,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 541,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/sdk.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 134981,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 568,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://miperfil.lavozdegalicia.es/includes/listenerSSO.html",
+          "host": "miperfil.lavozdegalicia.es",
+          "bytes": 708,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 569,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://miperfil.lavozdegalicia.es/getTicket",
+          "host": "miperfil.lavozdegalicia.es",
+          "bytes": 218,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 594,
+          "method": "POST",
+          "resource_type": "ping",
+          "url": "https://pl.connatix.com/",
+          "host": "pl.connatix.com",
+          "blocked_by_list": true,
+          "domain": "connatix.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 595,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://fonts.googleapis.com/css",
+          "host": "fonts.googleapis.com",
+          "bytes": 1657,
+          "domain": "googleapis.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 595,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.jwplayer.com/v2/sites/Jacj0TiD/player.js",
+          "host": "cdn.jwplayer.com",
+          "bytes": 368125,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 650,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_google_google_js.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 1222,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 651,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_gcm_gcm_js.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 1506,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 654,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/ui-web-en-web.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 55888,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 678,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/g__bnaBQDlIoYA3_vm-7_47xIIw=/480x/2025/11/18/00121763486702330906398/Foto/H_20241206_130536000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 40312,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 683,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVI.woff2",
+          "host": "fonts.gstatic.com",
+          "bytes": 19181,
+          "domain": "gstatic.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 683,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://service.wemass.com/dmp/chunks/runtime-C12rXVai.js",
+          "host": "service.wemass.com",
+          "bytes": 31434,
+          "domain": "wemass.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 763,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cdn.jwplayer.com/v2/playlists/ZFMXyczC",
+          "host": "cdn.jwplayer.com",
+          "bytes": 3433,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 800,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://accounts.google.com/gsi/style",
+          "host": "accounts.google.com",
+          "bytes": 665,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 800,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://accounts.google.com/gsi/status",
+          "host": "accounts.google.com",
+          "bytes": 562,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 831,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://entitlements.jwplayer.com/mAs+sO99Ee+6ODLwcGHB1w.json",
+          "host": "entitlements.jwplayer.com",
+          "bytes": 446,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 831,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://ssl.p.jwpcdn.com/player/v/8.51.19/translations/es.json",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 1701,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 832,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/v/8.51.19/jwplayer.core.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 44968,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 832,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/v/8.51.19/provider.html5.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 18976,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 833,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/T5zBs3Bn/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 834,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/7mUUH19Z/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 834,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/UFWnPuBR/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 835,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/XOfJDr4z/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 836,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/qiT8TeTe/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 837,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/zpNIZcde/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 837,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/T2GCMAmI/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 838,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/2Sfg2tlH/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 839,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/8Gvut8vH/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 840,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/6wevGsiM/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 921,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 40691,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 974,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 230611,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 988,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612010101/gpt",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 24173,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1088,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://placement-prd.jwpltx.com/v1/placement/ping.gif",
+          "host": "placement-prd.jwpltx.com",
+          "bytes": 200,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1088,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://placement-prd.jwpltx.com/v1/placement/ping.gif",
+          "host": "placement-prd.jwpltx.com",
+          "bytes": 202,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1089,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://placement-prd.jwpltx.com/v1/placement/ping.gif",
+          "host": "placement-prd.jwpltx.com",
+          "bytes": 202,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1090,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://placement-prd.jwpltx.com/v1/placement/ping.gif",
+          "host": "placement-prd.jwpltx.com",
+          "bytes": 201,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1101,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://prd.jwpltx.com/v1/jwplayer6/ping.gif",
+          "host": "prd.jwpltx.com",
+          "bytes": 203,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "usrlvdgprefs",
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        },
+        {
+          "name": "idiomaActivo",
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "session": true,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "didomi_token",
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 366
+        },
+        {
+          "name": "g_state",
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        }
+      ],
+      "storage_items": {
+        "local": 4,
+        "session": 2
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "lavdg.com",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "jwplayer.com",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "privacy-center.org",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "jwpcdn.com",
+          "party": "third"
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.lavozdegalicia.es/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": false,
+        "content_security_policy": "header"
+      },
+      "tls_protocol": "TLS 1.3",
+      "requests": [
+        {
+          "t_ms": 30,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.lavozdegalicia.es/",
+          "host": "www.lavozdegalicia.es",
+          "bytes": 89858,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 252,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://service.wemass.com/dmp/68c26b8f637e71a514d87e22f4e512ca.js",
+          "host": "service.wemass.com",
+          "bytes": 2380,
+          "domain": "wemass.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 253,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://css.lavdg.com/assets/themes/lvdg/css/hm_edition_desktop.grv-b8fff3a82cc84a51e9328db53a5193b0.css",
+          "host": "css.lavdg.com",
+          "bytes": 2595,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 254,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://css.lavdg.com/assets/themes/lvdg/css/hm_edition_noncritical.grv-59b2cd8d7ba1d5aa6ade38b8d98ed1c6.css",
+          "host": "css.lavdg.com",
+          "bytes": 48429,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 267,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://fonts.googleapis.com/css2",
+          "host": "fonts.googleapis.com",
+          "bytes": 2401,
+          "domain": "googleapis.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 297,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.lavozdegalicia.es/apw.js",
+          "host": "www.lavozdegalicia.es",
+          "bytes": 6452,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 298,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtm.js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 298,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://css.lavdg.com/assets/themes/lvdg/css/hm_edition_mobile.grv-4c393e522fe5227ce61261b90b2460e5.css",
+          "host": "css.lavdg.com",
+          "bytes": 2401,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 310,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cflvdg.avoz.es/assets/themes/lvdg/js/tabeditions_v2.grv-202207111137.js",
+          "host": "cflvdg.avoz.es",
+          "bytes": 1291,
+          "domain": "avoz.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 311,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.jwplayer.com/v2/sites/Jacj0TiD/placements/embed.js",
+          "host": "cdn.jwplayer.com",
+          "bytes": 38155,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 311,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.jwplayer.com/libraries/0i21HluS.js",
+          "host": "cdn.jwplayer.com",
+          "bytes": 61142,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 313,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/video_vertical.js",
+          "host": "js.lavdg.com",
+          "bytes": 1401,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 314,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cflvdg.avoz.es/assets/themes/lvdg/img/patrocinios/patrocinioSantander2025.gif",
+          "host": "cflvdg.avoz.es",
+          "bytes": 11248,
+          "domain": "avoz.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 314,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/braze/braze_bootstrap.grv-85b7a78b172ea89c9d126c75de8a9e83.js",
+          "host": "js.lavdg.com",
+          "bytes": 1376,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 315,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/master.min.grv-bd5e4fc3445f8de0a3e5a2a042aadfde.js",
+          "host": "js.lavdg.com",
+          "bytes": 71102,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 315,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/consentads.min.grv-305c960cb1b4f83d46591da0307c1368.js",
+          "host": "js.lavdg.com",
+          "bytes": 1705,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 316,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/dt_news.grv-21652c873a0e2b64ebe31dffc3ff4560.js",
+          "host": "js.lavdg.com",
+          "bytes": 40283,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 317,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://accounts.google.com/gsi/client",
+          "host": "accounts.google.com",
+          "bytes": 103783,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 350,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.lavozdegalicia.es/assets/themes/lvdg/img/icons-related/related-04.svg",
+          "host": "www.lavozdegalicia.es",
+          "bytes": 1245,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 351,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/assets/themes/lvdg/img/cliches/logo_29N.png",
+          "host": "img.lavdg.com",
+          "bytes": 9784,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 351,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/YlLg3yqbaxioMTNmpLFC1lEIEkE=/768x/2026/12/01/00121796128082520549866/Foto/efe_20261201_120444171.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 36360,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 352,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/zLrddhNS_MHbqkg5WwOzpRcQOaE=/768x/2026/12/01/00121796143861864426983/Foto/v_20231206_170052000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 87463,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 352,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/rQUbOg1ffYAlDXZjTV7XNTEAjaY=/768x/2015/05/20/00121432134301574986570/Foto/efe_20150520_101214061.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 24466,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 354,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/Qx6izaMnYA_UFwo5Nt1zinOSxBo=/768x/2026/12/01/00121796125501411637938/Foto/s_20251024_140916000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 43486,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 354,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/SjrPsb1pmvraYkbaznWSnYGQxHM=/768x/2026/12/01/00121796141341692847479/Foto/f_20261201_165742000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 68079,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 373,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/services/ab-config/v/1/config.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 371,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 374,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cdn.jwplayer.com/v2/geo.json",
+          "host": "cdn.jwplayer.com",
+          "bytes": 302,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 374,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/services/jwpsrv/v/4/index.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 20700,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 382,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/IzakRo-VbSuiQKENPHS0TqjyJ-0=/480x/2026/12/01/00121796162222095346347/Foto/efe_20261201_195612242.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 21495,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 383,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/m0oqO_yH2n4pm51fVJQeGiHeNxs=/480x/2026/11/24/00121795535522423926242/Foto/SMN29P12F1_16510.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 26976,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 434,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/NiX3C6HUN458sx-BY302czgbSak=/330x/2026/12/01/00121796143562012119236/Foto/efe_20261130_220810963.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 8795,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 434,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/BOeMK6ACRCciph5R0iFjGvgQz9U=/330x/2026/12/01/00121796136843480384532/Foto/i_20261130_211543000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 14995,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 435,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/GWIcuBWbxVTNmLSfSg5pVyTAswo=/330x/2026/12/01/00121796135462378275639/Foto/v_20261125_165807000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 20067,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 435,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/eL3UMaNxDJ38QgJMlJQ9SXqRwxM=/330x/2026/12/01/00121796137562789110615/Foto/efe_20261201_141845628.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 9273,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 436,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/WetxzUgNIlXv0LnBQRe-_iYUlFc=/660x/2026/12/01/00121796145423527448835/Foto/a_20261201_180720000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 45324,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 436,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/7lF3D-9JhK2TYpuxeuM-bZlSLvY=/330x/2026/12/01/00121796126522025367882/Foto/reu_20260919_090325848.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 18535,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 437,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cflvdg.avoz.es/sc/nL_ET5moQxjKgzdCCn2MaU_Anc0=/330x/2026/11/26/00121795711370568108171/Foto/mariadelluc1.png",
+          "host": "cflvdg.avoz.es",
+          "bytes": 12533,
+          "domain": "avoz.es",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 439,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/BEWi9hzjCPCIUeGeEoPRPvRItsY=/330x/2026/11/25/00121795622455465690437/Foto/vaqueroguia.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 17460,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 440,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://js.lavdg.com/assets/themes/lvdg/js/braze/preload-helper.js",
+          "host": "js.lavdg.com",
+          "bytes": 1213,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 441,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cdn.jwplayer.com/v2/sites/Jacj0TiD/placements",
+          "host": "cdn.jwplayer.com",
+          "bytes": 954,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 447,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://www.lavozdegalicia.es/coruna/fp/index.htm",
+          "host": "www.lavozdegalicia.es",
+          "bytes": 2227,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 457,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/services/vertical-video/v/0/index.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 80460,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 460,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/82e7e898-c2e7-4243-85e1-e06c7d95fb75/loader.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 54037,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 486,
+          "method": "POST",
+          "resource_type": "ping",
+          "url": "https://pl.connatix.com/",
+          "host": "pl.connatix.com",
+          "blocked_by_list": true,
+          "domain": "connatix.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 487,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://fonts.googleapis.com/css",
+          "host": "fonts.googleapis.com",
+          "bytes": 1657,
+          "domain": "googleapis.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 487,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.jwplayer.com/v2/sites/Jacj0TiD/player.js",
+          "host": "cdn.jwplayer.com",
+          "bytes": 368117,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 491,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/sdk.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 134982,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 513,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://miperfil.lavozdegalicia.es/includes/listenerSSO.html",
+          "host": "miperfil.lavozdegalicia.es",
+          "bytes": 709,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 517,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://miperfil.lavozdegalicia.es/getTicket",
+          "host": "miperfil.lavozdegalicia.es",
+          "bytes": 217,
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 534,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVI.woff2",
+          "host": "fonts.gstatic.com",
+          "bytes": 19181,
+          "domain": "gstatic.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 548,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://img.lavdg.com/sc/g__bnaBQDlIoYA3_vm-7_47xIIw=/480x/2025/11/18/00121763486702330906398/Foto/H_20241206_130536000.jpg",
+          "host": "img.lavdg.com",
+          "bytes": 40313,
+          "domain": "lavdg.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 606,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_google_google_js.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 1224,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 606,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_gcm_gcm_js.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 1506,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 610,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/ui-web-en-web.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 55888,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 706,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cdn.jwplayer.com/v2/playlists/ZFMXyczC",
+          "host": "cdn.jwplayer.com",
+          "bytes": 3433,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 708,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://service.wemass.com/dmp/chunks/runtime-C12rXVai.js",
+          "host": "service.wemass.com",
+          "bytes": 31434,
+          "domain": "wemass.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 739,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://accounts.google.com/gsi/style",
+          "host": "accounts.google.com",
+          "bytes": 641,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 739,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://accounts.google.com/gsi/status",
+          "host": "accounts.google.com",
+          "bytes": 562,
+          "domain": "google.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 763,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://entitlements.jwplayer.com/mAs+sO99Ee+6ODLwcGHB1w.json",
+          "host": "entitlements.jwplayer.com",
+          "bytes": 445,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 764,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://ssl.p.jwpcdn.com/player/v/8.51.19/translations/es.json",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 1737,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 765,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/v/8.51.19/jwplayer.core.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 45003,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 765,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://ssl.p.jwpcdn.com/player/v/8.51.19/provider.html5.js",
+          "host": "ssl.p.jwpcdn.com",
+          "bytes": 19072,
+          "domain": "jwpcdn.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 766,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/T5zBs3Bn/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 767,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/7mUUH19Z/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 767,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/UFWnPuBR/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 771,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/XOfJDr4z/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 771,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/qiT8TeTe/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 772,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/zpNIZcde/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 773,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/T2GCMAmI/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 774,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/2Sfg2tlH/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 774,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/8Gvut8vH/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 775,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://cdn.jwplayer.com/v2/media/6wevGsiM/poster.jpg",
+          "host": "cdn.jwplayer.com",
+          "bytes": 0,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 854,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 40693,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 911,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 230610,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 925,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202612010101/gpt",
+          "host": "securepubads.g.doubleclick.net",
+          "bytes": 24173,
+          "domain": "doubleclick.net",
+          "party": "third",
+          "tracker": {
+            "service": "doubleclick.net",
+            "entity": "Google",
+            "category": "advertising"
+          }
+        },
+        {
+          "t_ms": 1013,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://placement-prd.jwpltx.com/v1/placement/ping.gif",
+          "host": "placement-prd.jwpltx.com",
+          "bytes": 202,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1014,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://placement-prd.jwpltx.com/v1/placement/ping.gif",
+          "host": "placement-prd.jwpltx.com",
+          "bytes": 201,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1015,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://placement-prd.jwpltx.com/v1/placement/ping.gif",
+          "host": "placement-prd.jwpltx.com",
+          "bytes": 202,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1015,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://placement-prd.jwpltx.com/v1/placement/ping.gif",
+          "host": "placement-prd.jwpltx.com",
+          "bytes": 203,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1016,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://prd.jwpltx.com/v1/jwplayer6/ping.gif",
+          "host": "prd.jwpltx.com",
+          "bytes": 204,
+          "domain": "jwpltx.com",
+          "party": "third",
+          "tracker": null
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "usrlvdgprefs",
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        },
+        {
+          "name": "idiomaActivo",
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "session": true,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax"
+        },
+        {
+          "name": "didomi_token",
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 366
+        },
+        {
+          "name": "g_state",
+          "domain": "lavozdegalicia.es",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        }
+      ],
+      "storage_items": {
+        "local": 4,
+        "session": 2
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "lavdg.com",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "jwplayer.com",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "privacy-center.org",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "jwpcdn.com",
+          "party": "third"
+        }
+      ]
+    }
+  ]
+}

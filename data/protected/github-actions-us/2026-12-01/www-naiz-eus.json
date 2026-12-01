@@ -1,0 +1,2208 @@
+{
+  "schema_version": "0.2",
+  "tool": {
+    "name": "traceguard",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-12-01T22:22:52+00:00",
+  "site": {
+    "name": "Naiz",
+    "url": "https://www.naiz.eus",
+    "first_party_domains": [
+      "naiz.eus"
+    ]
+  },
+  "measurement": {
+    "vantage": "github-actions-us",
+    "locale": "en-US",
+    "timezone": "UTC",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36 TraceGuard/0.1.0",
+    "browser": "chromium 153.0.8010.12",
+    "playwright": "1.63.0",
+    "passes": 2,
+    "observe_seconds": 12.0,
+    "min_requests": 5,
+    "pause_seconds": 3.0,
+    "interaction": "none",
+    "tracker_list": "trackers.seed.json",
+    "blocklist": {
+      "name": "EasyPrivacy",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "sha256": "161c2f86cc60ffdf807327479d9e175cb5e8c09e7f9ed0ba75e01b5b5450f096",
+      "rules_total": 56868,
+      "rules_applied": 47539,
+      "rules_skipped": 9329,
+      "subset": "domain rules (||host^) with party and resource-type options only"
+    }
+  },
+  "summary": {
+    "passes_total": 2,
+    "passes_ok": 2,
+    "status": "ok",
+    "confidence": "high",
+    "failed_passes": {},
+    "http_status": 200,
+    "final_url": "https://www.naiz.eus/",
+    "navigation_redirects": [],
+    "security_headers": {
+      "strict_transport_security": false,
+      "content_security_policy": "absent"
+    },
+    "tls_protocol": "TLS 1.2",
+    "metrics": {
+      "third_party_requests": 12,
+      "third_party_domains": 5,
+      "tracking_requests": 5,
+      "total_bytes": 2511962,
+      "third_party_bytes": 474877,
+      "tracking_bytes": 101797,
+      "tracking_services": 2,
+      "third_party_cookies": 4,
+      "cookies_total": 10,
+      "storage_items": 4
+    },
+    "third_party_domains": [
+      {
+        "domain": "cloudflare.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "jwplayer.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "mrf.io",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "newsroom.bi",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "privacy-center.org",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "services": [
+      {
+        "service": "mrf.io",
+        "entity": "Marfeel",
+        "category": "analytics",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "service": "newsroom.bi",
+        "entity": "Marfeel",
+        "category": "analytics",
+        "tracking": true,
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "observations": [
+      {
+        "kind": "key_listener",
+        "script_domain": "mrf.io",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "naiz.eus",
+        "party": "first",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "privacy-center.org",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "internal_requests_blocked": 0,
+    "protection": {
+      "blocked_requests": 4,
+      "blocked_domains": [
+        "googletagmanager.com",
+        "newsroom.bi"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "THIRD_PARTY_REQUESTS",
+      "severity": "info",
+      "text": "During a 12-second window with no user interaction, the page made 12 requests to 5 third-party domains (median of 2 passes).",
+      "evidence": {
+        "requests": 12,
+        "domains": 5
+      }
+    },
+    {
+      "code": "THIRD_PARTY_WEIGHT",
+      "severity": "info",
+      "text": "Of 2.5 MB transferred in that window (compressed responses that finished loading), 475 kB (19%) came from third-party domains, 102 kB of it from services classified as tracking (5 requests).",
+      "evidence": {
+        "total_bytes": 2511962,
+        "third_party_bytes": 474877,
+        "tracking_bytes": 101797,
+        "tracking_requests": 5
+      }
+    },
+    {
+      "code": "TRACKING_SERVICES",
+      "severity": "notable",
+      "text": "2 third-party services classified as advertising, analytics, social or audience measurement were contacted before any interaction: mrf.io (Marfeel, analytics), newsroom.bi (Marfeel, analytics).",
+      "evidence": {
+        "services": [
+          {
+            "service": "mrf.io",
+            "entity": "Marfeel",
+            "category": "analytics",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          },
+          {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics",
+            "tracking": true,
+            "passes_seen": 2,
+            "stable": true
+          }
+        ]
+      }
+    },
+    {
+      "code": "THIRD_PARTY_COOKIES",
+      "severity": "notable",
+      "text": "4 cookies were set by third-party domains (10 cookies in total).",
+      "evidence": {
+        "third_party": 4,
+        "total": 10
+      }
+    },
+    {
+      "code": "NO_HSTS",
+      "severity": "info",
+      "text": "The main document response did not include a Strict-Transport-Security header.",
+      "evidence": {}
+    },
+    {
+      "code": "NO_CSP",
+      "severity": "info",
+      "text": "The main document response did not include a Content-Security-Policy header or meta tag.",
+      "evidence": {}
+    },
+    {
+      "code": "PROTECTION_LIST_APPLIED",
+      "severity": "info",
+      "text": "With the EasyPrivacy filter list applied (domain rules only, 47539 rules), 4 requests were blocked. The page still made 12 requests to 5 third-party domains, including 2 tracking services in our list.",
+      "evidence": {
+        "blocked_requests": 4,
+        "blocked_domains": [
+          "googletagmanager.com",
+          "newsroom.bi"
+        ]
+      }
+    }
+  ],
+  "runs": [
+    {
+      "pass": 1,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.naiz.eus/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": false,
+        "content_security_policy": "absent"
+      },
+      "tls_protocol": "TLS 1.2",
+      "requests": [
+        {
+          "t_ms": 44,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.naiz.eus/",
+          "host": "www.naiz.eus",
+          "bytes": 60944,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 432,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.naiz.eus/assets/naiz/fonts-7fc50902adf4e146b66e0aeb4ae45ac90e8b8b029d3a6a6cdc0ae13965d91936.css",
+          "host": "www.naiz.eus",
+          "bytes": 3414,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 433,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.naiz.eus/assets/naiz/naiz-01681d3c4db388f86fc9f6ae0b1e3bf9e9627bc92bb229788a7846957a04d242.css",
+          "host": "www.naiz.eus",
+          "bytes": 72999,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 433,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.naiz.eus/assets/naiz/plugin-flatpickr-acf35c379e13b9ff9100685b28d78bad1ff9b6f3d2997c06824b75b45e9d5c9d.css",
+          "host": "www.naiz.eus",
+          "bytes": 4053,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 433,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.naiz.eus/assets/naiz/root-images-21e9a85c3d3cdbab973df306f1d43cbb2bb3d799df9a7bde527df1e814eb50e5.css",
+          "host": "www.naiz.eus",
+          "bytes": 20529,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 434,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/assets/naiz/naiz-40bfc616fa2bd367824e7fd1e7d75dc4f22a4f0245f391dabb24e0deabf9c613.js",
+          "host": "www.naiz.eus",
+          "bytes": 293978,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 436,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.jwplayer.com/libraries/UfpFngbk.js",
+          "host": "cdn.jwplayer.com",
+          "bytes": 57583,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 437,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/assets/naiz/jwplayer-custom-d5215d181da797a22e4a2d602b0be1970ce9cb0307e25b47f9b352c6e23c46d0.js",
+          "host": "www.naiz.eus",
+          "bytes": 1620,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 437,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/assets/weather_icons/night/116-6657e5f60c90fd5e7bbe99b6c9236e219a24d2954135a3e129d5c4eceae790e2.svg",
+          "host": "www.naiz.eus",
+          "bytes": 2324,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 438,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/assets/weather_icons/night/113-c028efbc07870a33e420782ec6a047477e94b4f9028a428590d26bc878306c00.svg",
+          "host": "www.naiz.eus",
+          "bytes": 1501,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 710,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/assets/weather_icons/night/119-f36a52581bf2bd8a04b54818b8c23dee5ee59f7f82c7884d1cc1df0efdd07ae9.svg",
+          "host": "www.naiz.eus",
+          "bytes": 2274,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 795,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/highcharts/7.0.3/highcharts.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 69760,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 805,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/selectize.js/0.15.2/js/selectize.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 16217,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 828,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/datuak/orokorra/portzentaiak.js",
+          "host": "www.naiz.eus",
+          "bytes": 1172,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 831,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/datuak/orokorra/barra_orokorra_eh_2026.js",
+          "host": "www.naiz.eus",
+          "bytes": 4538,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 924,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/datuak/orokorra/barra_orokorra_eh_2023.js",
+          "host": "www.naiz.eus",
+          "bytes": 4568,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 926,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/datuak/orokorra/grafika_orokorra_eh.js",
+          "host": "www.naiz.eus",
+          "bytes": 9193,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1025,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/assets/naiz/application-04024382391bb910584145d8113cf35ef376b55d125bb4516cebeb14ce788597.js",
+          "host": "www.naiz.eus",
+          "bytes": 323,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1143,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://pub2.naiz.eus/www/delivery/asyncjs.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 2632,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1166,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/391/848/original/Banner_Hautesk_Animazioa180_2026.gif",
+          "host": "www.naiz.eus",
+          "bytes": 41008,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1252,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/391/849/original/Banner_Mugikorrak_animatua_2026.gif",
+          "host": "www.naiz.eus",
+          "bytes": 20387,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1252,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/274/original/gaurko_gara_261201.png",
+          "host": "www.naiz.eus",
+          "bytes": 110781,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1255,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 1289,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/naiz-icons-81d7fddc9b25320a9b83525c73c3b939adb466462d1a001050f615a10753b002.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 4485,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1290,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/Graphik-Regular-Web-7843d0ef42136789b9a6c8cc4aa63e1c3a79cc3837182d6306fa1deba61d0dee.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 36843,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1290,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/Graphik-Bold-Web-ee282e43ff54b0bba0397d3a8d1e5822272d51da335540330f2be31543442a9b.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 38131,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1291,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/Graphik-Semibold-Web-6043657382aba2e31e2665a6903b202ec8f4ee9d842c8c05404e2371a060d1e0.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 41159,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1328,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/481/article_outstanding_md/1202_Otegi_Gernika.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 95067,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1328,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/479/article_outstanding_sm/PP.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 60634,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1328,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/513/article_outstanding_sm/tolosa.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 69655,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1329,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/491/article_outstanding_sm/EuropaPress_7775010_neumatica_interceptada_salvamento_maritimo.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 25852,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1331,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/315/article_outstanding_sm/Basurtuko_Osakintza_Ikastola__2_.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 13692,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1380,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.mrf.io/statics/marfeel-sdk.js",
+          "host": "sdk.mrf.io",
+          "bytes": 73331,
+          "domain": "mrf.io",
+          "party": "third",
+          "tracker": {
+            "service": "mrf.io",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1416,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/Graphik-Medium-Web-5fe537d23e9060230c615ec44992789d01384130d5e4ef0387c9ed3e71010e13.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 35807,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1417,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/GT-Sectra-Medium-Italic-432274038dec24f454ce94c61d8994d921f6906021d754d586b27600ec74e35d.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 69227,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1417,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/GT-Sectra-Bold-19640559b0eddf4d53aa803ef3fd2343a8fbe7d891893fc71999a7145982b3c8.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 69995,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1418,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/284/article_thumb_lg/chivite.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 53832,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1419,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/161/article_thumb_lg/bb_20261130244500.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 61896,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1420,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/102/article_thumb_xl/AFP__20260713__B9ZZ73R__v1__HighRes__SpainWildfireClimateEmergency.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 26038,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1421,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/275/article_thumb_md/pnv-evolucion.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 26160,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1421,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/000/754/881/original/mikel_ibarguren_TB.png.webp",
+          "host": "www.naiz.eus",
+          "bytes": 3522,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1422,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/304/article_thumb_xl/PRADALES.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 74591,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1422,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/172/article_thumb_md/1201_eg_EHBildu.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 60186,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1423,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/277/article_thumb_md/PNV.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 41322,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1427,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.naiz.eus/eu/radios/1/radio_listing_items",
+          "host": "www.naiz.eus",
+          "bytes": 916,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1466,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/user/info",
+          "host": "www.naiz.eus",
+          "bytes": 843,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1538,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://events.newsroom.bi/ingest.php",
+          "host": "events.newsroom.bi",
+          "blocked_by_list": true,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1542,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/ingest.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 1116,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1633,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/000/866/884/original/mushikaria.jpeg",
+          "host": "www.naiz.eus",
+          "bytes": 59002,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1634,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/000/866/885/original/mh-h.png",
+          "host": "www.naiz.eus",
+          "bytes": 75873,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1819,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/68eb0656-c134-49f3-9317-8a3143ea06b4/loader.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 36065,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1838,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/sdk.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 134982,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1906,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_gcm_gcm_js.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 1506,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1909,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/ui-web-es-web.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 56952,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1922,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://events.newsroom.bi/data/rfv.php",
+          "host": "events.newsroom.bi",
+          "blocked_by_list": true,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1923,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://events.newsroom.bi/data/rfv.php",
+          "host": "events.newsroom.bi",
+          "blocked_by_list": true,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1924,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.mrf.io/statics/chunks/977bde6882587063824b.js",
+          "host": "sdk.mrf.io",
+          "bytes": 25924,
+          "domain": "mrf.io",
+          "party": "third",
+          "tracker": {
+            "service": "mrf.io",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1949,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/000/755/613/original/naiz_logo_333.png",
+          "host": "www.naiz.eus",
+          "bytes": 7008,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2023,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://experiences.newsroom.bi/json/experiences",
+          "host": "experiences.newsroom.bi",
+          "bytes": 445,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 2046,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://pub2.naiz.eus/www/delivery/asyncspc.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 2191,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2152,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://pub2.naiz.eus/www/images/52a388c2c427cd4eaa900572bda99cac/index.html",
+          "host": "pub2.naiz.eus",
+          "bytes": 1654,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2153,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/81d1e007a0c89a10e9efbfd508379402.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 96461,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2154,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 532,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2154,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/eed09966e5d9f97b870fa0ba1563dff8.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 61351,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2154,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 532,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2155,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/0a9101cc1a461738d94826f49e118506.jpg",
+          "host": "pub2.naiz.eus",
+          "bytes": 49631,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2155,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 532,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2156,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/f735d02846ab891dffbeb039c97b7528.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 65025,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2156,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 531,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2157,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/c8a3638dbb0f149cdf728bc8403782e1.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 28114,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2157,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 531,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2290,
+          "method": "GET",
+          "resource_type": "media",
+          "url": "https://media.naiz.eus/revive-bideoak/2026/09/15/b13c61b4fc1d29d4-jazzon-fest-300x600-1.mp4",
+          "host": "media.naiz.eus",
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2310,
+          "method": "GET",
+          "resource_type": "media",
+          "url": "https://media.naiz.eus/revive-bideoak/2026/09/15/b13c61b4fc1d29d4-jazzon-fest-300x600-1.mp4",
+          "host": "media.naiz.eus",
+          "bytes": 19488,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2317,
+          "method": "GET",
+          "resource_type": "media",
+          "url": "https://media.naiz.eus/revive-bideoak/2026/09/15/b13c61b4fc1d29d4-jazzon-fest-300x600-1.mp4",
+          "host": "media.naiz.eus",
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2320,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 531,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 6919,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/ingest.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 1003,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "OAGEO",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "___nrbic",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        },
+        {
+          "name": "___nrbi",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        },
+        {
+          "name": "compass_uid",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        },
+        {
+          "name": "7085_u",
+          "domain": "newsroom.bi",
+          "party": "third",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 180
+        },
+        {
+          "name": "7085_s",
+          "domain": "newsroom.bi",
+          "party": "third",
+          "session": true,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None"
+        },
+        {
+          "name": "7085_lv",
+          "domain": "newsroom.bi",
+          "party": "third",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "7085_ut",
+          "domain": "newsroom.bi",
+          "party": "third",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "didomi_token",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 366
+        },
+        {
+          "name": "OAID",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 365
+        }
+      ],
+      "storage_items": {
+        "local": 2,
+        "session": 2
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "naiz.eus",
+          "party": "first"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "mrf.io",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "privacy-center.org",
+          "party": "third"
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.naiz.eus/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": false,
+        "content_security_policy": "absent"
+      },
+      "tls_protocol": "TLS 1.2",
+      "requests": [
+        {
+          "t_ms": 31,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.naiz.eus/",
+          "host": "www.naiz.eus",
+          "bytes": 60944,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 401,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.naiz.eus/assets/naiz/fonts-7fc50902adf4e146b66e0aeb4ae45ac90e8b8b029d3a6a6cdc0ae13965d91936.css",
+          "host": "www.naiz.eus",
+          "bytes": 3414,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 401,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.naiz.eus/assets/naiz/naiz-01681d3c4db388f86fc9f6ae0b1e3bf9e9627bc92bb229788a7846957a04d242.css",
+          "host": "www.naiz.eus",
+          "bytes": 72999,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 402,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.naiz.eus/assets/naiz/plugin-flatpickr-acf35c379e13b9ff9100685b28d78bad1ff9b6f3d2997c06824b75b45e9d5c9d.css",
+          "host": "www.naiz.eus",
+          "bytes": 4053,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 403,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.naiz.eus/assets/naiz/root-images-21e9a85c3d3cdbab973df306f1d43cbb2bb3d799df9a7bde527df1e814eb50e5.css",
+          "host": "www.naiz.eus",
+          "bytes": 20529,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 403,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/assets/naiz/naiz-40bfc616fa2bd367824e7fd1e7d75dc4f22a4f0245f391dabb24e0deabf9c613.js",
+          "host": "www.naiz.eus",
+          "bytes": 293978,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 403,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.jwplayer.com/libraries/UfpFngbk.js",
+          "host": "cdn.jwplayer.com",
+          "bytes": 57592,
+          "domain": "jwplayer.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 404,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/assets/naiz/jwplayer-custom-d5215d181da797a22e4a2d602b0be1970ce9cb0307e25b47f9b352c6e23c46d0.js",
+          "host": "www.naiz.eus",
+          "bytes": 1620,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 404,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/assets/weather_icons/night/116-6657e5f60c90fd5e7bbe99b6c9236e219a24d2954135a3e129d5c4eceae790e2.svg",
+          "host": "www.naiz.eus",
+          "bytes": 2324,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 405,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/assets/weather_icons/night/113-c028efbc07870a33e420782ec6a047477e94b4f9028a428590d26bc878306c00.svg",
+          "host": "www.naiz.eus",
+          "bytes": 1501,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 687,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/assets/weather_icons/night/119-f36a52581bf2bd8a04b54818b8c23dee5ee59f7f82c7884d1cc1df0efdd07ae9.svg",
+          "host": "www.naiz.eus",
+          "bytes": 2274,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 780,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/highcharts/7.0.3/highcharts.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 69760,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 784,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/selectize.js/0.15.2/js/selectize.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 16224,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 808,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/datuak/orokorra/portzentaiak.js",
+          "host": "www.naiz.eus",
+          "bytes": 1172,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 809,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/datuak/orokorra/barra_orokorra_eh_2026.js",
+          "host": "www.naiz.eus",
+          "bytes": 4538,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 904,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/datuak/orokorra/barra_orokorra_eh_2023.js",
+          "host": "www.naiz.eus",
+          "bytes": 4568,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 905,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/datuak/orokorra/grafika_orokorra_eh.js",
+          "host": "www.naiz.eus",
+          "bytes": 9193,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1001,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/assets/naiz/application-04024382391bb910584145d8113cf35ef376b55d125bb4516cebeb14ce788597.js",
+          "host": "www.naiz.eus",
+          "bytes": 323,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1097,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://pub2.naiz.eus/www/delivery/asyncjs.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 2632,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1137,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/391/848/original/Banner_Hautesk_Animazioa180_2026.gif",
+          "host": "www.naiz.eus",
+          "bytes": 41008,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1220,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/391/849/original/Banner_Mugikorrak_animatua_2026.gif",
+          "host": "www.naiz.eus",
+          "bytes": 20387,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1221,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/274/original/gaurko_gara_261201.png",
+          "host": "www.naiz.eus",
+          "bytes": 110781,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1221,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtag/js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 1251,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/naiz-icons-81d7fddc9b25320a9b83525c73c3b939adb466462d1a001050f615a10753b002.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 4485,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1251,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/Graphik-Regular-Web-7843d0ef42136789b9a6c8cc4aa63e1c3a79cc3837182d6306fa1deba61d0dee.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 36843,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1252,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/Graphik-Bold-Web-ee282e43ff54b0bba0397d3a8d1e5822272d51da335540330f2be31543442a9b.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 38131,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1252,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/Graphik-Semibold-Web-6043657382aba2e31e2665a6903b202ec8f4ee9d842c8c05404e2371a060d1e0.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 41159,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1288,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/481/article_outstanding_md/1202_Otegi_Gernika.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 95067,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1289,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/479/article_outstanding_sm/PP.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 60634,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1289,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/513/article_outstanding_sm/tolosa.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 69655,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1290,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/491/article_outstanding_sm/EuropaPress_7775010_neumatica_interceptada_salvamento_maritimo.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 25852,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1291,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/315/article_outstanding_sm/Basurtuko_Osakintza_Ikastola__2_.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 13692,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1336,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.mrf.io/statics/marfeel-sdk.js",
+          "host": "sdk.mrf.io",
+          "bytes": 73326,
+          "domain": "mrf.io",
+          "party": "third",
+          "tracker": {
+            "service": "mrf.io",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1370,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/Graphik-Medium-Web-5fe537d23e9060230c615ec44992789d01384130d5e4ef0387c9ed3e71010e13.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 35807,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1371,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/GT-Sectra-Medium-Italic-432274038dec24f454ce94c61d8994d921f6906021d754d586b27600ec74e35d.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 69227,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1371,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://www.naiz.eus/assets/GT-Sectra-Bold-19640559b0eddf4d53aa803ef3fd2343a8fbe7d891893fc71999a7145982b3c8.woff2",
+          "host": "www.naiz.eus",
+          "bytes": 69995,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1372,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/284/article_thumb_lg/chivite.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 53832,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1373,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/161/article_thumb_lg/bb_20261130244500.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 61896,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1373,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/102/article_thumb_xl/AFP__20260713__B9ZZ73R__v1__HighRes__SpainWildfireClimateEmergency.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 26038,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1374,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/275/article_thumb_md/pnv-evolucion.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 26160,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1374,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/000/754/881/original/mikel_ibarguren_TB.png.webp",
+          "host": "www.naiz.eus",
+          "bytes": 3522,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1375,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/304/article_thumb_xl/PRADALES.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 74591,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1376,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/172/article_thumb_md/1201_eg_EHBildu.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 60186,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1376,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/001/392/277/article_thumb_md/PNV.jpg.webp",
+          "host": "www.naiz.eus",
+          "bytes": 41322,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1381,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.naiz.eus/eu/radios/1/radio_listing_items",
+          "host": "www.naiz.eus",
+          "bytes": 916,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1421,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.naiz.eus/user/info",
+          "host": "www.naiz.eus",
+          "bytes": 844,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1456,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://events.newsroom.bi/ingest.php",
+          "host": "events.newsroom.bi",
+          "blocked_by_list": true,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1479,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/ingest.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 1116,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1603,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/000/866/884/original/mushikaria.jpeg",
+          "host": "www.naiz.eus",
+          "bytes": 59002,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1604,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/000/866/885/original/mh-h.png",
+          "host": "www.naiz.eus",
+          "bytes": 75873,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1796,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://events.newsroom.bi/data/rfv.php",
+          "host": "events.newsroom.bi",
+          "blocked_by_list": true,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1797,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://events.newsroom.bi/data/rfv.php",
+          "host": "events.newsroom.bi",
+          "blocked_by_list": true,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1798,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.mrf.io/statics/chunks/977bde6882587063824b.js",
+          "host": "sdk.mrf.io",
+          "bytes": 25906,
+          "domain": "mrf.io",
+          "party": "third",
+          "tracker": {
+            "service": "mrf.io",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1803,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/68eb0656-c134-49f3-9317-8a3143ea06b4/loader.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 36066,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1824,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/sdk.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 134981,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1890,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/src_sdk_core_modules_integrations_sdk-integrations_providers_gcm_gcm_js.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 1505,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1893,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://sdk.privacy-center.org/sdk/e18f31cc4d7a598ce75651d6a9c34eff80448509/modern/ui-web-es-web.e18f31cc4d7a598ce75651d6a9c34eff80448509.js",
+          "host": "sdk.privacy-center.org",
+          "bytes": 56952,
+          "domain": "privacy-center.org",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1899,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://experiences.newsroom.bi/json/experiences",
+          "host": "experiences.newsroom.bi",
+          "bytes": 446,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        },
+        {
+          "t_ms": 1925,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.naiz.eus/media/asset_publics/resources/000/755/613/original/naiz_logo_333.png",
+          "host": "www.naiz.eus",
+          "bytes": 7008,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2026,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://pub2.naiz.eus/www/delivery/asyncspc.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 1904,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2139,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/81d1e007a0c89a10e9efbfd508379402.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 96461,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2139,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 532,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2140,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/4b95df8f25c046f8f3fdf0929939a2fd.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 123304,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2140,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 532,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2141,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/42e91bddd393861d99103a957281bf1d.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 97698,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2142,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 532,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2142,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/6911a8f8c9628cdbb12fa46eebece856.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 113608,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2143,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 531,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2143,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/bc66efd791a2735923b237a1d063b842.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 15283,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2144,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 531,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2144,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/images/8dc219265650700155d39f833e08e1b2.gif",
+          "host": "pub2.naiz.eus",
+          "bytes": 32668,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 2145,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://pub2.naiz.eus/www/delivery/lg.php",
+          "host": "pub2.naiz.eus",
+          "bytes": 531,
+          "domain": "naiz.eus",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 6794,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://icu.newsroom.bi/ingest.php",
+          "host": "icu.newsroom.bi",
+          "bytes": 1003,
+          "domain": "newsroom.bi",
+          "party": "third",
+          "tracker": {
+            "service": "newsroom.bi",
+            "entity": "Marfeel",
+            "category": "analytics"
+          }
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "OAGEO",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "___nrbic",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        },
+        {
+          "name": "___nrbi",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        },
+        {
+          "name": "compass_uid",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 180
+        },
+        {
+          "name": "7085_u",
+          "domain": "newsroom.bi",
+          "party": "third",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 180
+        },
+        {
+          "name": "7085_s",
+          "domain": "newsroom.bi",
+          "party": "third",
+          "session": true,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None"
+        },
+        {
+          "name": "7085_lv",
+          "domain": "newsroom.bi",
+          "party": "third",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "7085_ut",
+          "domain": "newsroom.bi",
+          "party": "third",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "didomi_token",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 366
+        },
+        {
+          "name": "OAID",
+          "domain": "naiz.eus",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 365
+        }
+      ],
+      "storage_items": {
+        "local": 2,
+        "session": 2
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "naiz.eus",
+          "party": "first"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "mrf.io",
+          "party": "third"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "privacy-center.org",
+          "party": "third"
+        }
+      ]
+    }
+  ]
+}

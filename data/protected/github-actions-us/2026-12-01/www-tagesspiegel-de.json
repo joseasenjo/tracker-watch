@@ -1,0 +1,3634 @@
+{
+  "schema_version": "0.2",
+  "tool": {
+    "name": "traceguard",
+    "version": "0.1.0"
+  },
+  "generated_at": "2026-12-01T22:42:38+00:00",
+  "site": {
+    "name": "Der Tagesspiegel",
+    "url": "https://www.tagesspiegel.de",
+    "first_party_domains": [
+      "tagesspiegel.de"
+    ]
+  },
+  "measurement": {
+    "vantage": "github-actions-us",
+    "locale": "en-US",
+    "timezone": "UTC",
+    "user_agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36 TraceGuard/0.1.0",
+    "browser": "chromium 153.0.8010.12",
+    "playwright": "1.63.0",
+    "passes": 2,
+    "observe_seconds": 12.0,
+    "min_requests": 5,
+    "pause_seconds": 3.0,
+    "interaction": "none",
+    "tracker_list": "trackers.seed.json",
+    "blocklist": {
+      "name": "EasyPrivacy",
+      "url": "https://easylist.to/easylist/easyprivacy.txt",
+      "sha256": "161c2f86cc60ffdf807327479d9e175cb5e8c09e7f9ed0ba75e01b5b5450f096",
+      "rules_total": 56868,
+      "rules_applied": 47539,
+      "rules_skipped": 9329,
+      "subset": "domain rules (||host^) with party and resource-type options only"
+    }
+  },
+  "summary": {
+    "passes_total": 2,
+    "passes_ok": 2,
+    "status": "ok",
+    "confidence": "high",
+    "failed_passes": {},
+    "http_status": 200,
+    "final_url": "https://www.tagesspiegel.de/",
+    "navigation_redirects": [],
+    "security_headers": {
+      "strict_transport_security": false,
+      "content_security_policy": "absent"
+    },
+    "tls_protocol": "TLS 1.3",
+    "metrics": {
+      "third_party_requests": 13,
+      "third_party_domains": 4,
+      "tracking_requests": 0,
+      "total_bytes": 2066297,
+      "third_party_bytes": 310225,
+      "tracking_bytes": 0,
+      "tracking_services": 0,
+      "third_party_cookies": 1,
+      "cookies_total": 20,
+      "storage_items": 4
+    },
+    "third_party_domains": [
+      {
+        "domain": "benelph.de",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "cloudflare.com",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "piano.io",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "domain": "privacy-mgmt.com",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "services": [
+      {
+        "service": "piano.io",
+        "entity": "Piano",
+        "category": "paywall",
+        "tracking": false,
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "service": "privacy-mgmt.com",
+        "entity": "Sourcepoint",
+        "category": "consent_management",
+        "tracking": false,
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "observations": [
+      {
+        "kind": "key_listener",
+        "script_domain": "piano.io",
+        "party": "third",
+        "passes_seen": 2,
+        "stable": true
+      },
+      {
+        "kind": "key_listener",
+        "script_domain": "tagesspiegel.de",
+        "party": "first",
+        "passes_seen": 2,
+        "stable": true
+      }
+    ],
+    "internal_requests_blocked": 0,
+    "protection": {
+      "blocked_requests": 1,
+      "blocked_domains": [
+        "googletagmanager.com"
+      ]
+    }
+  },
+  "findings": [
+    {
+      "code": "THIRD_PARTY_REQUESTS",
+      "severity": "info",
+      "text": "During a 12-second window with no user interaction, the page made 13 requests to 4 third-party domains (median of 2 passes).",
+      "evidence": {
+        "requests": 13,
+        "domains": 4
+      }
+    },
+    {
+      "code": "THIRD_PARTY_WEIGHT",
+      "severity": "info",
+      "text": "Of 2.1 MB transferred in that window (compressed responses that finished loading), 310 kB (15%) came from third-party domains, 0 B of it from services classified as tracking (0 requests).",
+      "evidence": {
+        "total_bytes": 2066297,
+        "third_party_bytes": 310225,
+        "tracking_bytes": 0,
+        "tracking_requests": 0
+      }
+    },
+    {
+      "code": "THIRD_PARTY_COOKIES",
+      "severity": "notable",
+      "text": "1 cookies were set by third-party domains (20 cookies in total).",
+      "evidence": {
+        "third_party": 1,
+        "total": 20
+      }
+    },
+    {
+      "code": "NO_HSTS",
+      "severity": "info",
+      "text": "The main document response did not include a Strict-Transport-Security header.",
+      "evidence": {}
+    },
+    {
+      "code": "NO_CSP",
+      "severity": "info",
+      "text": "The main document response did not include a Content-Security-Policy header or meta tag.",
+      "evidence": {}
+    },
+    {
+      "code": "PROTECTION_LIST_APPLIED",
+      "severity": "info",
+      "text": "With the EasyPrivacy filter list applied (domain rules only, 47539 rules), 1 requests were blocked. The page still made 13 requests to 4 third-party domains, including 0 tracking services in our list.",
+      "evidence": {
+        "blocked_requests": 1,
+        "blocked_domains": [
+          "googletagmanager.com"
+        ]
+      }
+    }
+  ],
+  "runs": [
+    {
+      "pass": 1,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.tagesspiegel.de/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": false,
+        "content_security_policy": "absent"
+      },
+      "tls_protocol": "TLS 1.3",
+      "requests": [
+        {
+          "t_ms": 42,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.tagesspiegel.de/",
+          "host": "www.tagesspiegel.de",
+          "bytes": 156673,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 134,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/app.c3ad596d.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 200258,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 135,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/app.74b0e2fd.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11289,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 136,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/38.4081dd3c.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11823,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 136,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/1.1700b5d7.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1410,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 137,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/0.149e1e5f.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1798,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 138,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/4.074847e0.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1426,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 144,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-basic.c62561d04e5eb023ca3e2fde512605c0.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 12365,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 145,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Regular-basic.c371b6fb87298eb4990a97124a47e7e4.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 30971,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 145,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Bold-basic.ed72f8ea0597f63d7cc1a47ae7bb3acd.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 33065,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 171,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cp.tagesspiegel.de/now.js",
+          "host": "cp.tagesspiegel.de",
+          "bytes": 34833,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 172,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16052123/alternates/BASE_4_3_W1000/1789402518000/hasso-plattner-institut-widget.png",
+          "host": "www.tagesspiegel.de",
+          "bytes": 145568,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 174,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtm.js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 175,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/0.e886aeab.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 10762,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 175,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/1.05853f98.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 10872,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 176,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/10.0788d0b4.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 240,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 176,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/11.18d5d94f.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 331,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 178,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/12.efbb86bc.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11470,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 178,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/13.027435f1.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1450,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 179,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/14.9d06402a.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1449,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 179,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/15.1884b6e2.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1440,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 182,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/16.fd32ab8c.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1442,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 183,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/17.337dde4c.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1429,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 184,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/18.f7868568.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1453,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 185,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/19.81ec436d.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 8873,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 185,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/2.6fa7954d.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 12697,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 185,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/20.41561301.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4933,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 186,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/21.34c8c2c2.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 3272,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 188,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/22.b2c00095.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 272,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 189,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/23.eeb10fe3.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4868,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 190,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/24.1213a544.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11064,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 190,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/25.3cb2afca.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 7910,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 191,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/26.d3042814.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 19272,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 191,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/27.e786de74.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 342,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 195,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/28.0df02882.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 7378,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 195,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/29.876290ba.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 741,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 196,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/3.d7b89ab5.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 12768,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 197,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/30.3d9c0b20.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 56686,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 199,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/31.e7f737e4.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 513,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 200,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/4.f4547e6b.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 479,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 200,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/6.b1bf2584.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4813,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 201,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/7.83364363.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 272,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 201,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/8.275e2d07.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2397,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 202,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/9.c02fe9a4.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 270,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 202,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/19.0c43513d.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2495,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 203,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/2.8803f576.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 817,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 204,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/21.1d4055bb.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 499,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 204,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/22.dd27f4df.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 872,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 205,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/23.96aae000.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2375,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 206,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/24.23b4e82a.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 664,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 206,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/26.0b651b64.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1004,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 207,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/27.7d848b9e.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2231,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 209,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/28.0ec6d19b.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 638,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 211,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/29.251dbf47.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1005,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 212,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/3.55ac6653.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 7645,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 213,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/36.daf3b316.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1398,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 214,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/37.99ee8828.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1910,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 216,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/39.b99c96d4.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4236,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 216,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/40.af0da713.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 208,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 217,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/41.1926949b.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2972,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 218,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/42.be71c0b0.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 325,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 219,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/43.a63cae2c.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2983,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 219,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/45.e438f857.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1648,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 315,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-basic.c62561d04e5eb023ca3e2fde512605c0.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 12662,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 315,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Bold-basic.ed72f8ea0597f63d7cc1a47ae7bb3acd.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 33324,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 316,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Regular-basic.c371b6fb87298eb4990a97124a47e7e4.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 31197,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 317,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-med-basic.4262342c15da29dbdffaff795d31ad13.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 12335,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 319,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_BoldItalic-basic.1cd71e407d313b5db30f65b5a9bc639f.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 36874,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 319,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Italic-basic.6c5932e5019579d6c76d1822e5aacc4d.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 34659,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 320,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Regular-extended.413ee6f014cfa7c05f2979ccb6498cee.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 23578,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 320,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Bold-extended.7e1a83a609780222181670109982a7a2.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 25472,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 321,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-extended.b0f1fe099d20b0de899ed94f6292ba63.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 15489,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 322,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/15936961/alternates/BASE_21_9_W1000/1796115249000/people-wait-to-receive-bread-in-kabul.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 55382,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 322,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16354463/alternates/BASE_16_9_W768/1796154831000/afd-tino-chrupalla.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 21923,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 323,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16354509/alternates/BASE_4_3_W300/1796158693000/michael-caine.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 5890,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 323,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16056302/alternates/BASE_4_3_W1000/1789484244000/checkout-header-miriam-desktop.png",
+          "host": "www.tagesspiegel.de",
+          "bytes": 25573,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 325,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16354256/alternates/BASE_16_9_W768/1796144767000/eroffnung-estrel-tower-nur-fur-redaktionelle-zwecke-editorial-use-only-blick-in-die-lobby-d.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 85562,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 326,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16300805/alternates/BASE_4_3_W300/1796132779000/schusse-in-schoneberg-gemeldet.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 27498,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 326,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16345325/alternates/BASE_4_3_W300/1796035586000/2026-11-27-ber-04-beicha-dobeln-10025680.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 7340,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 327,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16353429/alternates/BASE_4_3_W300/1796135868000/berlins-linke-fraktionsvorsitzende-elif-eralp.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 9225,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 442,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.privacy-mgmt.com/wrapperMessagingWithoutDetection.js",
+          "host": "cdn.privacy-mgmt.com",
+          "bytes": 62423,
+          "domain": "privacy-mgmt.com",
+          "party": "third",
+          "tracker": {
+            "service": "privacy-mgmt.com",
+            "entity": "Sourcepoint",
+            "category": "consent_management"
+          }
+        },
+        {
+          "t_ms": 443,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.tagesspiegel.de/wpsafelink.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 218,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 443,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/23.02f5a706.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 262,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 444,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/23.eeb10fe3.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4929,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 445,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/24.e8f08f58.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 3640,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 445,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/24.1213a544.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11177,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 451,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://mein.tagesspiegel.de/assets/js/piano.js",
+          "host": "mein.tagesspiegel.de",
+          "bytes": 26253,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 486,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/jemand-improve-mache-paare-coup-termin-lane-delight-wanted-zombie-label-yoga-racer-chained-d6zbvhMw/17998616/4-format2.jpg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 284,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 517,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.tagesspiegel.de/community-comments/16346681,16352277,16354460,16354246,16352449,16160747,16354300,16352920,16345321,16333476,16321101,16342656,16351699,16342376,16352185,16344560,16214318,16353511,16327860,16352298,16206302,16351263,16349752,16181287,16203979,16277640,16333187,16303444,16348082,16304077,16296353,16352969,16354414,16268188,16344209,16302672,16246637",
+          "host": "www.tagesspiegel.de",
+          "bytes": 431,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 551,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://cmp-sp.tagesspiegel.de/mms/v2/get_site_data",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 845,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 591,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://cmp-sp.tagesspiegel.de/consent/tcfv2/vendor-list/latest-version",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 805,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 617,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cp.tagesspiegel.de/properties/a05edadd/config.json",
+          "host": "cp.tagesspiegel.de",
+          "bytes": 1992,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 621,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://cmp-sp.tagesspiegel.de/wrapper/tcfv2/v2/gdpr/native-message/new-user",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 19631,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 956,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://benelph.de/partner-taboola-api-media-video/7095160bd89d8e13290a.png",
+          "host": "benelph.de",
+          "bytes": 365,
+          "domain": "benelph.de",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 957,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cp.tagesspiegel.de/chunks/cp-chunk-cmp-sourcepoint.20261201132852-8d65bc8aa1.js",
+          "host": "cp.tagesspiegel.de",
+          "bytes": 4635,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 958,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://cmp-sp.tagesspiegel.de/consent/tcfv2/consent/v2/data-pipeline/pv-data",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 1355,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 962,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.piano.io/api/tinypass.min.js",
+          "host": "cdn.piano.io",
+          "bytes": 151978,
+          "domain": "piano.io",
+          "party": "third",
+          "tracker": {
+            "service": "piano.io",
+            "entity": "Piano",
+            "category": "paywall"
+          }
+        },
+        {
+          "t_ms": 962,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://cmp-sp.tagesspiegel.de/index.html",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 2162,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 963,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cp.tagesspiegel.de/chunks/cp-chunk-payload.20261201132852-8d65bc8aa1.js",
+          "host": "cp.tagesspiegel.de",
+          "bytes": 5613,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 987,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://cmp-sp.tagesspiegel.de/Notice.9cce2.css",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 7112,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 988,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cmp-sp.tagesspiegel.de/polyfills.01516.js",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 2236,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 988,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cmp-sp.tagesspiegel.de/Notice.4a464.js",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 84796,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1059,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://c2.tagesspiegel.de/xbuilder/experience/execute",
+          "host": "c2.tagesspiegel.de",
+          "bytes": 3622,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1062,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://mein.tagesspiegel.de/assets/svg/cross-white.svg",
+          "host": "mein.tagesspiegel.de",
+          "bytes": 546,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1107,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cmp-sp.tagesspiegel.de/consent/tcfv2/vendor-list/categories",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 1562,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1146,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cmp-sp.tagesspiegel.de/consent/tcfv2/vendor-list/categories",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 1498,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1161,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/abril_text_bold-webfont-subset-basic-de.52c0d810a473c222fde74b1323c16eff.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 29864,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1162,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/abril_text_regular-webfont-subset-basic-de.ccb628ca0988004cf76c77f935d95316.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 28826,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1163,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-med-webfont-subset-basic-de.92d281f2ff95c3834682ac684cc6f71f.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 17629,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1163,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-webfont-subset-basic-de.eee39720c7701db8ce51cb4436f4c594.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 17711,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1241,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://vx.tagesspiegel.de/api/v3/anon/template/loadTemplateContext",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 860,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1242,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://vx.tagesspiegel.de/checkout/template/cacheableShow.html",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 7001,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1370,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://vx.tagesspiegel.de/widget/dist/template/css/template.bundle.1.0.css",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 5231,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1371,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://assets.tagesspiegel.de/styles/fonts.10e41c9ffe8fb38763bf908f78f4f211.css",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 1562,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1371,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://assets.tagesspiegel.de/styles/colors.ca5414b5ee8f88138e41a12e2243b8cb.css",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 524,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1373,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 30687,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1374,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/1.4.1/jquery-migrate.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 4205,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1374,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 35408,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1375,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular-animate.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 4280,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1375,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular-cookies.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 713,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1376,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular-sanitize.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 2451,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1376,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular-dynamic-locale/0.1.27/tmhDynamicLocale.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 1596,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1377,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular-ui-utils/0.1.1/angular-ui-utils.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 7772,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1377,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular-ui/0.4.0/angular-ui-ieshiv.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 1213,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1378,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular-ui-router/0.2.10/angular-ui-router.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 7213,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1378,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://vx.tagesspiegel.de/showtemplate/general/loadTranslationMap",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 10485,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1379,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://vx.tagesspiegel.de/ng/common/i18n/platform-translation-map_en_US.js",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 14508,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1380,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://vx.tagesspiegel.de/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 45828,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1458,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://vx.tagesspiegel.de/widget/dist/template/css/img/fail-icon.png",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 1420,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1458,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Bold-basic.ed72f8ea0597f63d7cc1a47ae7bb3acd.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 33387,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1460,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-extended.b0f1fe099d20b0de899ed94f6292ba63.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 15519,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1460,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-basic.c62561d04e5eb023ca3e2fde512605c0.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 12500,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1463,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-med-basic.4262342c15da29dbdffaff795d31ad13.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 12325,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1485,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://c2.tagesspiegel.de/page/track/engagement",
+          "host": "c2.tagesspiegel.de",
+          "bytes": 637,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 4239,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://vx.tagesspiegel.de/api/v3/anon/assets/sdk-runtime-config.js",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 585,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 6114,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://cp.tagesspiegel.de/signal",
+          "host": "cp.tagesspiegel.de",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "__cf_bm",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "__adblocker",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        },
+        {
+          "name": "_sp_v1_ss",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "_sp_v1_p",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "_sp_v1_data",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "traffic_source",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 30
+        },
+        {
+          "name": "__cf_bm",
+          "domain": "piano.io",
+          "party": "third",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "_pprv",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 395
+        },
+        {
+          "name": "_pcid",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 395
+        },
+        {
+          "name": "__pnahc",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 90
+        },
+        {
+          "name": "__cf_bm",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "__tbc",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 400
+        },
+        {
+          "name": "__pat",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 30
+        },
+        {
+          "name": "__pvi",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 1
+        },
+        {
+          "name": "_pctx",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 395
+        },
+        {
+          "name": "xbc",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 400
+        },
+        {
+          "name": "_pcus",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 395
+        },
+        {
+          "name": "consentUUID",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 365
+        },
+        {
+          "name": "__cf_bm",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "_pcfe",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 90
+        }
+      ],
+      "storage_items": {
+        "local": 4,
+        "session": 0
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "tagesspiegel.de",
+          "party": "first"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "piano.io",
+          "party": "third"
+        }
+      ]
+    },
+    {
+      "pass": 2,
+      "status": "ok",
+      "http_status": 200,
+      "error": null,
+      "final_url": "https://www.tagesspiegel.de/",
+      "navigation_redirects": [],
+      "security_headers": {
+        "strict_transport_security": false,
+        "content_security_policy": "absent"
+      },
+      "tls_protocol": "TLS 1.3",
+      "requests": [
+        {
+          "t_ms": 27,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.tagesspiegel.de/",
+          "host": "www.tagesspiegel.de",
+          "bytes": 156770,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 163,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/app.c3ad596d.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 200439,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 164,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/app.74b0e2fd.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11200,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 165,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/38.4081dd3c.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11709,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 165,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/1.1700b5d7.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1446,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 166,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/0.149e1e5f.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1760,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 166,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/4.074847e0.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1541,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 167,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-basic.c62561d04e5eb023ca3e2fde512605c0.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 12273,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 167,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Regular-basic.c371b6fb87298eb4990a97124a47e7e4.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 30948,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 168,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Bold-basic.ed72f8ea0597f63d7cc1a47ae7bb3acd.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 33210,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 168,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cp.tagesspiegel.de/now.js",
+          "host": "cp.tagesspiegel.de",
+          "bytes": 34835,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 169,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16052123/alternates/BASE_4_3_W1000/1789402518000/hasso-plattner-institut-widget.png",
+          "host": "www.tagesspiegel.de",
+          "bytes": 145568,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 174,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.googletagmanager.com/gtm.js",
+          "host": "www.googletagmanager.com",
+          "blocked_by_list": true,
+          "domain": "googletagmanager.com",
+          "party": "third",
+          "tracker": {
+            "service": "googletagmanager.com",
+            "entity": "Google",
+            "category": "tag_manager"
+          }
+        },
+        {
+          "t_ms": 175,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/0.e886aeab.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 10697,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 180,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/1.05853f98.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 10802,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 181,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/10.0788d0b4.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 240,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 181,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/11.18d5d94f.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 274,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 182,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/12.efbb86bc.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11431,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 182,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/13.027435f1.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1450,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 183,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/14.9d06402a.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1441,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 184,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/15.1884b6e2.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1440,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 185,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/16.fd32ab8c.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1464,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 185,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/17.337dde4c.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1444,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 186,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/18.f7868568.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1480,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 186,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/19.81ec436d.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 8795,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 187,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/2.6fa7954d.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 12815,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 187,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/20.41561301.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4907,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 188,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/21.34c8c2c2.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 3203,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 188,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/22.b2c00095.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 272,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 189,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/23.eeb10fe3.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4867,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 189,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/24.1213a544.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11059,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 190,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/25.3cb2afca.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 7895,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 190,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/26.d3042814.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 19240,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 191,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/27.e786de74.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 356,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 192,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/28.0df02882.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 7326,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 192,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/29.876290ba.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 804,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 193,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/3.d7b89ab5.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 12821,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 194,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/30.3d9c0b20.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 56819,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 194,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/31.e7f737e4.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 513,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 195,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/4.f4547e6b.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 414,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 195,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/6.b1bf2584.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4791,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 197,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/7.83364363.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 334,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 197,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/8.275e2d07.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2385,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 198,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/9.c02fe9a4.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 289,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 198,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/19.0c43513d.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2497,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 199,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/2.8803f576.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 817,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 199,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/21.1d4055bb.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 523,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 200,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/22.dd27f4df.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 886,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 200,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/23.96aae000.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2348,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 201,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/24.23b4e82a.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 704,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 202,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/26.0b651b64.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 986,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 202,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/27.7d848b9e.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2261,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 203,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/28.0ec6d19b.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 596,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 204,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/29.251dbf47.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1003,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 204,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/3.55ac6653.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 7653,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 205,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/36.daf3b316.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1414,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 205,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/37.99ee8828.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1853,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 206,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/39.b99c96d4.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4266,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 206,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/40.af0da713.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 231,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 207,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/41.1926949b.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 3019,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 207,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/42.be71c0b0.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 341,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 208,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/43.a63cae2c.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 2957,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 209,
+          "method": "GET",
+          "resource_type": "other",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/45.e438f857.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 1607,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 218,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-basic.c62561d04e5eb023ca3e2fde512605c0.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 12665,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 287,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Bold-basic.ed72f8ea0597f63d7cc1a47ae7bb3acd.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 33299,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 287,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Regular-basic.c371b6fb87298eb4990a97124a47e7e4.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 31211,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 287,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-med-basic.4262342c15da29dbdffaff795d31ad13.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 12331,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 288,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_BoldItalic-basic.1cd71e407d313b5db30f65b5a9bc639f.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 36897,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 289,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Italic-basic.6c5932e5019579d6c76d1822e5aacc4d.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 34773,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 290,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Regular-extended.413ee6f014cfa7c05f2979ccb6498cee.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 23475,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 291,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Bold-extended.7e1a83a609780222181670109982a7a2.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 25461,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 291,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/15936961/alternates/BASE_21_9_W1000/1796115249000/people-wait-to-receive-bread-in-kabul.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 55400,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 292,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16354463/alternates/BASE_16_9_W768/1796154831000/afd-tino-chrupalla.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 21798,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 293,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16354509/alternates/BASE_4_3_W300/1796158693000/michael-caine.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 5988,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 294,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16056302/alternates/BASE_4_3_W1000/1789484244000/checkout-header-miriam-desktop.png",
+          "host": "www.tagesspiegel.de",
+          "bytes": 25527,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 295,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16354256/alternates/BASE_16_9_W768/1796144767000/eroffnung-estrel-tower-nur-fur-redaktionelle-zwecke-editorial-use-only-blick-in-die-lobby-d.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 85581,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 296,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16300805/alternates/BASE_4_3_W300/1796132779000/schusse-in-schoneberg-gemeldet.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 27529,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 298,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16345325/alternates/BASE_4_3_W300/1796035586000/2026-11-27-ber-04-beicha-dobeln-10025680.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 7308,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 298,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/16353429/alternates/BASE_4_3_W300/1796135868000/berlins-linke-fraktionsvorsitzende-elif-eralp.jpeg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 9262,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 359,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-extended.b0f1fe099d20b0de899ed94f6292ba63.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 15492,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 496,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.privacy-mgmt.com/wrapperMessagingWithoutDetection.js",
+          "host": "cdn.privacy-mgmt.com",
+          "bytes": 62304,
+          "domain": "privacy-mgmt.com",
+          "party": "third",
+          "tracker": {
+            "service": "privacy-mgmt.com",
+            "entity": "Sourcepoint",
+            "category": "consent_management"
+          }
+        },
+        {
+          "t_ms": 496,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.tagesspiegel.de/wpsafelink.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 251,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 497,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/23.02f5a706.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 262,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 498,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/23.eeb10fe3.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 4912,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 499,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://www.tagesspiegel.de/assets/nda/css/24.e8f08f58.css",
+          "host": "www.tagesspiegel.de",
+          "bytes": 3632,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 499,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://www.tagesspiegel.de/assets/nda/js/24.1213a544.js",
+          "host": "www.tagesspiegel.de",
+          "bytes": 11111,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 500,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://mein.tagesspiegel.de/assets/js/piano.js",
+          "host": "mein.tagesspiegel.de",
+          "bytes": 26230,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 510,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://www.tagesspiegel.de/images/jemand-improve-mache-paare-coup-termin-lane-delight-wanted-zombie-label-yoga-racer-chained-ozGwj6S3FfvL/17998616/4-format2.jpg",
+          "host": "www.tagesspiegel.de",
+          "bytes": 300,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 537,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://cmp-sp.tagesspiegel.de/mms/v2/get_site_data",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 835,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 555,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://www.tagesspiegel.de/community-comments/16346681,16352277,16354460,16354246,16352449,16160747,16354300,16352920,16345321,16333476,16321101,16342656,16351699,16342376,16352185,16344560,16214318,16353511,16327860,16352298,16206302,16351263,16349752,16181287,16203979,16277640,16333187,16303444,16348082,16304077,16296353,16352969,16354414,16268188,16344209,16302672,16246637",
+          "host": "www.tagesspiegel.de",
+          "bytes": 429,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 580,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://cmp-sp.tagesspiegel.de/consent/tcfv2/vendor-list/latest-version",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 806,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 605,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cp.tagesspiegel.de/properties/a05edadd/config.json",
+          "host": "cp.tagesspiegel.de",
+          "bytes": 1993,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 609,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://cmp-sp.tagesspiegel.de/wrapper/tcfv2/v2/gdpr/native-message/new-user",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 19607,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 635,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://cmp-sp.tagesspiegel.de/consent/tcfv2/consent/v2/data-pipeline/pv-data",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 1334,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 639,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdn.piano.io/api/tinypass.min.js",
+          "host": "cdn.piano.io",
+          "bytes": 151971,
+          "domain": "piano.io",
+          "party": "third",
+          "tracker": {
+            "service": "piano.io",
+            "entity": "Piano",
+            "category": "paywall"
+          }
+        },
+        {
+          "t_ms": 649,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://cmp-sp.tagesspiegel.de/index.html",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 2162,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 670,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://cmp-sp.tagesspiegel.de/Notice.9cce2.css",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 7162,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 671,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cmp-sp.tagesspiegel.de/polyfills.01516.js",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 2232,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 671,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cmp-sp.tagesspiegel.de/Notice.4a464.js",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 84799,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 750,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://c2.tagesspiegel.de/xbuilder/experience/execute",
+          "host": "c2.tagesspiegel.de",
+          "bytes": 3667,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 752,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://mein.tagesspiegel.de/assets/svg/cross-white.svg",
+          "host": "mein.tagesspiegel.de",
+          "bytes": 480,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 791,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cmp-sp.tagesspiegel.de/consent/tcfv2/vendor-list/categories",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 1528,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 827,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://cmp-sp.tagesspiegel.de/consent/tcfv2/vendor-list/categories",
+          "host": "cmp-sp.tagesspiegel.de",
+          "bytes": 1520,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 842,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/abril_text_bold-webfont-subset-basic-de.52c0d810a473c222fde74b1323c16eff.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 29780,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 842,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/abril_text_regular-webfont-subset-basic-de.ccb628ca0988004cf76c77f935d95316.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 28937,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 843,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-med-webfont-subset-basic-de.92d281f2ff95c3834682ac684cc6f71f.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 17627,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 843,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-webfont-subset-basic-de.eee39720c7701db8ce51cb4436f4c594.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 17722,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 846,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://benelph.de/partner-taboola-api-media-video/7095160bd89d8e13290a.png",
+          "host": "benelph.de",
+          "bytes": 365,
+          "domain": "benelph.de",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 894,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cp.tagesspiegel.de/chunks/cp-chunk-cmp-sourcepoint.20261201132852-8d65bc8aa1.js",
+          "host": "cp.tagesspiegel.de",
+          "bytes": 4635,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1106,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://vx.tagesspiegel.de/api/v3/anon/template/loadTemplateContext",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 865,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1108,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://vx.tagesspiegel.de/checkout/template/cacheableShow.html",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 8664,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1430,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://vx.tagesspiegel.de/widget/dist/template/css/template.bundle.1.0.css",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 5265,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1430,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://assets.tagesspiegel.de/styles/fonts.aad117e3a5ecd54bed0c579409735761.css",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 1515,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1431,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://assets.tagesspiegel.de/styles/visually-hidden.319609cdb3016fd981ef76d7083e02ad.css",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 378,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1431,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 30692,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1432,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery-migrate/1.4.1/jquery-migrate.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 4212,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1432,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 35428,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1432,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular-animate.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 4261,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1433,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular-cookies.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 741,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1434,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular.js/1.2.22/angular-sanitize.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 2451,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1434,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular-dynamic-locale/0.1.27/tmhDynamicLocale.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 1594,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1434,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular-ui-utils/0.1.1/angular-ui-utils.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 7776,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1435,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular-ui/0.4.0/angular-ui-ieshiv.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 1192,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1435,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://cdnjs.cloudflare.com/ajax/libs/angular-ui-router/0.2.10/angular-ui-router.min.js",
+          "host": "cdnjs.cloudflare.com",
+          "bytes": 7238,
+          "domain": "cloudflare.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 1435,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://vx.tagesspiegel.de/showtemplate/general/loadTranslationMap",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 10485,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1436,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://vx.tagesspiegel.de/ng/common/i18n/platform-translation-map_en_US.js",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 14508,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1436,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://vx.tagesspiegel.de/_sam/H4sIAAAAAAAA_z3IwQ6AIAgA0B9KmJ76m4bJHI6oBa7f7-bt7eEnrXNgEw8Mvh6lYBy-DHVaU95QpTqS9an0pgwFSkHJu63T-yTlgy1Nh-E_BjVxNVoAAAA",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 45833,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1437,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://assets.tagesspiegel.de/logos/tagesspiegel-white.4d1de1ed0e7997af69a59f1911f43f2c.svg",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 1278,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1510,
+          "method": "GET",
+          "resource_type": "image",
+          "url": "https://vx.tagesspiegel.de/widget/dist/template/css/img/fail-icon.png",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 1420,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1518,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/Abril_Text_Bold-basic.ed72f8ea0597f63d7cc1a47ae7bb3acd.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 33381,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1519,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://assets.tagesspiegel.de/fonts/franklingothic-book-basic.c62561d04e5eb023ca3e2fde512605c0.woff2",
+          "host": "assets.tagesspiegel.de",
+          "bytes": 12518,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 1528,
+          "method": "POST",
+          "resource_type": "xhr",
+          "url": "https://c2.tagesspiegel.de/page/track/engagement",
+          "host": "c2.tagesspiegel.de",
+          "bytes": 1602,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 4108,
+          "method": "GET",
+          "resource_type": "xhr",
+          "url": "https://vx.tagesspiegel.de/api/v3/anon/assets/sdk-runtime-config.js",
+          "host": "vx.tagesspiegel.de",
+          "bytes": 681,
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "tracker": null
+        }
+      ],
+      "internal_requests_blocked": [],
+      "cookies": [
+        {
+          "name": "__cf_bm",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "__adblocker",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 0
+        },
+        {
+          "name": "_sp_v1_ss",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "_sp_v1_p",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "_sp_v1_data",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 30
+        },
+        {
+          "name": "traffic_source",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 30
+        },
+        {
+          "name": "__cf_bm",
+          "domain": "piano.io",
+          "party": "third",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "_pprv",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 395
+        },
+        {
+          "name": "_pcid",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 395
+        },
+        {
+          "name": "__pnahc",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 90
+        },
+        {
+          "name": "consentUUID",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "None",
+          "lifetime_days": 365
+        },
+        {
+          "name": "__cf_bm",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "__tbc",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 400
+        },
+        {
+          "name": "__pat",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 30
+        },
+        {
+          "name": "__pvi",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 1
+        },
+        {
+          "name": "_pctx",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 395
+        },
+        {
+          "name": "xbc",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 400
+        },
+        {
+          "name": "_pcus",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 395
+        },
+        {
+          "name": "__cf_bm",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": true,
+          "same_site": "None",
+          "lifetime_days": 0
+        },
+        {
+          "name": "_pcfe",
+          "domain": "tagesspiegel.de",
+          "party": "first",
+          "session": false,
+          "secure": false,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 90
+        }
+      ],
+      "storage_items": {
+        "local": 4,
+        "session": 0
+      },
+      "observations": [
+        {
+          "kind": "key_listener",
+          "script_domain": "tagesspiegel.de",
+          "party": "first"
+        },
+        {
+          "kind": "key_listener",
+          "script_domain": "piano.io",
+          "party": "third"
+        }
+      ]
+    }
+  ]
+}
