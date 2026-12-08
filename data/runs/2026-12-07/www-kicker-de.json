@@ -4,7 +4,7 @@
     "name": "traceguard",
     "version": "0.1.0"
   },
-  "generated_at": "2026-12-07T14:07:46+00:00",
+  "generated_at": "2026-12-08T20:21:36+00:00",
   "site": {
     "name": "kicker",
     "url": "https://www.kicker.de",
@@ -28,28 +28,85 @@
   },
   "summary": {
     "passes_total": 3,
-    "passes_ok": 0,
-    "status": "blocked",
-    "http_status": 403,
-    "error": null,
+    "passes_ok": 3,
+    "status": "ok",
+    "confidence": "high",
+    "failed_passes": {},
+    "http_status": 202,
     "final_url": "https://www.kicker.de/",
+    "navigation_redirects": [],
+    "security_headers": {
+      "strict_transport_security": false,
+      "content_security_policy": "absent"
+    },
+    "tls_protocol": "TLS 1.3",
+    "metrics": {
+      "third_party_requests": 8,
+      "third_party_domains": 2,
+      "tracking_requests": 0,
+      "total_bytes": 278418,
+      "third_party_bytes": 274021,
+      "tracking_bytes": 0,
+      "tracking_services": 0,
+      "third_party_cookies": 0,
+      "cookies_total": 2,
+      "storage_items": 5
+    },
+    "third_party_domains": [
+      {
+        "domain": "awswaf.com",
+        "passes_seen": 3,
+        "stable": true
+      },
+      {
+        "domain": "captcha-delivery.com",
+        "passes_seen": 3,
+        "stable": true
+      }
+    ],
+    "services": [],
+    "observations": [],
     "internal_requests_blocked": 0
   },
   "findings": [
     {
-      "code": "MEASUREMENT_BLOCKED",
+      "code": "THIRD_PARTY_REQUESTS",
       "severity": "info",
-      "text": "The site did not serve the page to the automated browser (HTTP 403). No further measurements were taken.",
+      "text": "During a 12-second window with no user interaction, the page made 8 requests to 2 third-party domains (median of 3 passes).",
       "evidence": {
-        "http_status": 403
+        "requests": 8,
+        "domains": 2
       }
+    },
+    {
+      "code": "THIRD_PARTY_WEIGHT",
+      "severity": "info",
+      "text": "Of 278 kB transferred in that window (compressed responses that finished loading), 274 kB (98%) came from third-party domains, 0 B of it from services classified as tracking (0 requests).",
+      "evidence": {
+        "total_bytes": 278418,
+        "third_party_bytes": 274021,
+        "tracking_bytes": 0,
+        "tracking_requests": 0
+      }
+    },
+    {
+      "code": "NO_HSTS",
+      "severity": "info",
+      "text": "The main document response did not include a Strict-Transport-Security header.",
+      "evidence": {}
+    },
+    {
+      "code": "NO_CSP",
+      "severity": "info",
+      "text": "The main document response did not include a Content-Security-Policy header or meta tag.",
+      "evidence": {}
     }
   ],
   "runs": [
     {
       "pass": 1,
-      "status": "blocked",
-      "http_status": 403,
+      "status": "ok",
+      "http_status": 202,
       "error": null,
       "final_url": "https://www.kicker.de/",
       "navigation_redirects": [],
@@ -60,41 +117,149 @@
       "tls_protocol": "TLS 1.3",
       "requests": [
         {
-          "t_ms": 50,
+          "t_ms": 59,
           "method": "GET",
           "resource_type": "document",
           "url": "https://www.kicker.de/",
           "host": "www.kicker.de",
-          "bytes": 1558
+          "bytes": 2819,
+          "domain": "kicker.de",
+          "party": "first",
+          "tracker": null
         },
         {
-          "t_ms": 138,
+          "t_ms": 103,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com/5e02c5ccc11c/0a9e4ed28e34/8af8c235a244/challenge.js",
+          "host": "5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com",
+          "bytes": 241384,
+          "domain": "awswaf.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 285,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com/5e02c5ccc11c/0a9e4ed28e34/8af8c235a244/inputs",
+          "host": "5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com",
+          "bytes": 1199,
+          "domain": "awswaf.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 327,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com/5e02c5ccc11c/0a9e4ed28e34/8af8c235a244/mp_verify",
+          "host": "5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com",
+          "bytes": 774,
+          "domain": "awswaf.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 368,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.kicker.de/",
+          "host": "www.kicker.de",
+          "bytes": 1578,
+          "domain": "kicker.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 402,
           "method": "GET",
           "resource_type": "script",
           "url": "https://ct.captcha-delivery.com/c.js",
           "host": "ct.captcha-delivery.com",
-          "bytes": 5116
+          "bytes": 5115,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
         },
         {
-          "t_ms": 157,
+          "t_ms": 433,
           "method": "GET",
           "resource_type": "document",
           "url": "https://geo.captcha-delivery.com/captcha/",
-          "host": "geo.captcha-delivery.com"
+          "host": "geo.captcha-delivery.com",
+          "bytes": 6729,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 490,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://static.captcha-delivery.com/captcha/assets/tpl/6dc485c0c428c35b53577b146dc6f9179f55ef9ad41b327a2a179998839364bf/index.css",
+          "host": "static.captcha-delivery.com",
+          "bytes": 1837,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 491,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://static.captcha-delivery.com/common/fonts/roboto/font-face.css",
+          "host": "static.captcha-delivery.com",
+          "bytes": 907,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 508,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://static.captcha-delivery.com/common/fonts/roboto/roboto.woff2",
+          "host": "static.captcha-delivery.com",
+          "bytes": 16076,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
         }
       ],
       "internal_requests_blocked": [],
-      "cookies": [],
+      "cookies": [
+        {
+          "name": "aws-waf-token",
+          "domain": "kicker.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 4
+        },
+        {
+          "name": "datadome",
+          "domain": "kicker.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        }
+      ],
       "storage_items": {
-        "local": 0,
-        "session": 0
+        "local": 4,
+        "session": 1
       },
       "observations": []
     },
     {
       "pass": 2,
-      "status": "blocked",
-      "http_status": 403,
+      "status": "ok",
+      "http_status": 202,
       "error": null,
       "final_url": "https://www.kicker.de/",
       "navigation_redirects": [],
@@ -105,41 +270,149 @@
       "tls_protocol": "TLS 1.3",
       "requests": [
         {
-          "t_ms": 27,
+          "t_ms": 41,
           "method": "GET",
           "resource_type": "document",
           "url": "https://www.kicker.de/",
           "host": "www.kicker.de",
-          "bytes": 1559
+          "bytes": 2817,
+          "domain": "kicker.de",
+          "party": "first",
+          "tracker": null
         },
         {
-          "t_ms": 68,
+          "t_ms": 63,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com/5e02c5ccc11c/0a9e4ed28e34/8af8c235a244/challenge.js",
+          "host": "5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com",
+          "bytes": 241382,
+          "domain": "awswaf.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 221,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com/5e02c5ccc11c/0a9e4ed28e34/8af8c235a244/inputs",
+          "host": "5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com",
+          "bytes": 1103,
+          "domain": "awswaf.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 260,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com/5e02c5ccc11c/0a9e4ed28e34/8af8c235a244/mp_verify",
+          "host": "5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com",
+          "bytes": 774,
+          "domain": "awswaf.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 306,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.kicker.de/",
+          "host": "www.kicker.de",
+          "bytes": 1577,
+          "domain": "kicker.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 340,
           "method": "GET",
           "resource_type": "script",
           "url": "https://ct.captcha-delivery.com/c.js",
           "host": "ct.captcha-delivery.com",
-          "bytes": 5118
+          "bytes": 5114,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
         },
         {
-          "t_ms": 83,
+          "t_ms": 355,
           "method": "GET",
           "resource_type": "document",
           "url": "https://geo.captcha-delivery.com/captcha/",
-          "host": "geo.captcha-delivery.com"
+          "host": "geo.captcha-delivery.com",
+          "bytes": 6734,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 378,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://static.captcha-delivery.com/captcha/assets/tpl/6dc485c0c428c35b53577b146dc6f9179f55ef9ad41b327a2a179998839364bf/index.css",
+          "host": "static.captcha-delivery.com",
+          "bytes": 1837,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 379,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://static.captcha-delivery.com/common/fonts/roboto/font-face.css",
+          "host": "static.captcha-delivery.com",
+          "bytes": 909,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 396,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://static.captcha-delivery.com/common/fonts/roboto/roboto.woff2",
+          "host": "static.captcha-delivery.com",
+          "bytes": 16076,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
         }
       ],
       "internal_requests_blocked": [],
-      "cookies": [],
+      "cookies": [
+        {
+          "name": "aws-waf-token",
+          "domain": "kicker.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 4
+        },
+        {
+          "name": "datadome",
+          "domain": "kicker.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        }
+      ],
       "storage_items": {
-        "local": 0,
-        "session": 0
+        "local": 4,
+        "session": 1
       },
       "observations": []
     },
     {
       "pass": 3,
-      "status": "blocked",
-      "http_status": 403,
+      "status": "ok",
+      "http_status": 202,
       "error": null,
       "final_url": "https://www.kicker.de/",
       "navigation_redirects": [],
@@ -150,36 +423,152 @@
       "tls_protocol": "TLS 1.3",
       "requests": [
         {
-          "t_ms": 26,
+          "t_ms": 39,
           "method": "GET",
           "resource_type": "document",
           "url": "https://www.kicker.de/",
           "host": "www.kicker.de",
-          "bytes": 1562
+          "bytes": 2818,
+          "domain": "kicker.de",
+          "party": "first",
+          "tracker": null
         },
         {
-          "t_ms": 84,
+          "t_ms": 58,
+          "method": "GET",
+          "resource_type": "script",
+          "url": "https://5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com/5e02c5ccc11c/0a9e4ed28e34/8af8c235a244/challenge.js",
+          "host": "5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com",
+          "bytes": 241374,
+          "domain": "awswaf.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 205,
+          "method": "GET",
+          "resource_type": "fetch",
+          "url": "https://5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com/5e02c5ccc11c/0a9e4ed28e34/8af8c235a244/inputs",
+          "host": "5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com",
+          "bytes": 1197,
+          "domain": "awswaf.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 239,
+          "method": "POST",
+          "resource_type": "fetch",
+          "url": "https://5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com/5e02c5ccc11c/0a9e4ed28e34/8af8c235a244/mp_verify",
+          "host": "5e02c5ccc11c.b5ac73a5.us-west-1.token.awswaf.com",
+          "bytes": 772,
+          "domain": "awswaf.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 275,
+          "method": "GET",
+          "resource_type": "document",
+          "url": "https://www.kicker.de/",
+          "host": "www.kicker.de",
+          "bytes": 1576,
+          "domain": "kicker.de",
+          "party": "first",
+          "tracker": null
+        },
+        {
+          "t_ms": 311,
           "method": "GET",
           "resource_type": "script",
           "url": "https://ct.captcha-delivery.com/c.js",
           "host": "ct.captcha-delivery.com",
-          "bytes": 5116
+          "bytes": 5114,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
         },
         {
-          "t_ms": 109,
+          "t_ms": 332,
           "method": "GET",
           "resource_type": "document",
           "url": "https://geo.captcha-delivery.com/captcha/",
-          "host": "geo.captcha-delivery.com"
+          "host": "geo.captcha-delivery.com",
+          "bytes": 6750,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 352,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://static.captcha-delivery.com/captcha/assets/tpl/6dc485c0c428c35b53577b146dc6f9179f55ef9ad41b327a2a179998839364bf/index.css",
+          "host": "static.captcha-delivery.com",
+          "bytes": 1838,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 353,
+          "method": "GET",
+          "resource_type": "stylesheet",
+          "url": "https://static.captcha-delivery.com/common/fonts/roboto/font-face.css",
+          "host": "static.captcha-delivery.com",
+          "bytes": 909,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
+        },
+        {
+          "t_ms": 369,
+          "method": "GET",
+          "resource_type": "font",
+          "url": "https://static.captcha-delivery.com/common/fonts/roboto/roboto.woff2",
+          "host": "static.captcha-delivery.com",
+          "bytes": 16076,
+          "domain": "captcha-delivery.com",
+          "party": "third",
+          "tracker": null
         }
       ],
       "internal_requests_blocked": [],
-      "cookies": [],
+      "cookies": [
+        {
+          "name": "aws-waf-token",
+          "domain": "kicker.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 4
+        },
+        {
+          "name": "datadome",
+          "domain": "kicker.de",
+          "party": "first",
+          "session": false,
+          "secure": true,
+          "http_only": false,
+          "same_site": "Lax",
+          "lifetime_days": 365
+        }
+      ],
       "storage_items": {
-        "local": 0,
-        "session": 0
+        "local": 4,
+        "session": 1
       },
       "observations": []
     }
-  ]
+  ],
+  "retry": {
+    "first_attempt": {
+      "status": "blocked",
+      "http_status": 403,
+      "confidence": null
+    },
+    "at": "2026-12-08T20:21:36+00:00"
+  }
 }
