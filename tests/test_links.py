@@ -172,7 +172,7 @@ def test_each_link_gets_a_static_interstitial_that_never_redirects_by_itself(sit
     assert "example.com" in page and "Continue to example.com" in page and "We never redirect automatically" in page
     assert 'name="robots" content="noindex,nofollow"' in page
     assert 'rel="noopener noreferrer nofollow"' in page
-    assert "http-equiv" not in page.lower() and "window.location" not in page and "location.href" not in page
+    assert 'http-equiv="refresh"' not in page.lower() and "window.location" not in page and "location.href" not in page
     assert "contacted <b>4</b> third-party tracking services (band B)" in page and "doubleclick.net" in page
 
 
@@ -343,6 +343,6 @@ def test_the_page_of_a_direct_link_goes_straight_to_the_destination_and_the_othe
     assert "window.location.replace(" in direct and "&lt;2&gt;" in direct and "noindex,nofollow" in direct
     assert 'href="https://example.com/a?x=1&amp;y=&lt;2&gt;"' in direct  # the visible fallback link
     for code in ("ask", "pub"):
-        assert "http-equiv" not in page(code).lower() and "window.location" not in page(code) and "Continue to" in page(code)
+        assert 'http-equiv="refresh"' not in page(code).lower() and "window.location" not in page(code) and "Continue to" in page(code)
     listing = (out / "shortlinks.html").read_text(encoding="utf-8").split("Active links")[1]
     assert "Goes straight there" in listing and listing.count("Shows where it leads first") == 2

@@ -9,7 +9,7 @@ NOTICE = """New Submission from Tracker Watch website
 Subscribe to Tracker Watch Weekly
 To: asenjo.jose@hotmail.com
 
-email: gel472@hotmail.com
+email: lector@example.com
 message: Request for the Tracker Watch weekly email, sent from the subscribe page. The person ticked the consent box.
 consent: yes
 interest: yes
@@ -21,9 +21,9 @@ TODAY = date(2026, 10, 18)
 def test_a_real_notice_becomes_one_pending_subscriber_with_its_consent_record(tmp_path):
     store = tmp_path / "subs.json"
     done = ops.import_web_request(NOTICE, path=store, today=TODAY)
-    assert done["email"] == "gel472@hotmail.com" and done["interest"] is True
+    assert done["email"] == "lector@example.com" and done["interest"] is True
     [entry] = mailing.load_subscribers({}, store)
-    assert entry["email"] == "gel472@hotmail.com" and entry["status"] == "pending"
+    assert entry["email"] == "lector@example.com" and entry["status"] == "pending"
     assert "consent box ticked" in entry["consent"] and "2026-10-18" in entry["consent"] and entry["asked"] == "2026-10-18"
 
 

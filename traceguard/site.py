@@ -64,9 +64,14 @@ def md_html(path: Path) -> Markup:
     return Markup(mod.markdown_page(path.read_text(encoding="utf-8")))
 
 
+def page_heading(html: Markup) -> Markup:
+    """The document's own title is the title of the page: make that first heading the page's <h1>."""
+    return Markup(str(html).replace("<h2>", "<h1>", 1).replace("</h2>", "</h1>", 1))
+
+
 def guide_html() -> Markup:
     """The protection guide, from the same Markdown the extension ships."""
-    return md_html(GUIDE)
+    return page_heading(md_html(GUIDE))
 
 
 def extension_version() -> str:
@@ -360,6 +365,15 @@ def _feed(ctx: dict, base_url: str) -> str:
             f"<lastBuildDate>{now}</lastBuildDate>{''.join(items)}</channel></rss>")
 
 
+def _sitemap(out: Path, base: str) -> str:
+    """Every page that may be indexed: the short-link pages under go/ are left out."""
+    pages = sorted(p.relative_to(out).as_posix() for p in out.rglob("*.html"))
+    urls = [base + ("" if p == "index.html" else p) for p in pages if not p.startswith("go/")]
+    rows = "".join(f"<url><loc>{escape(u)}</loc></url>\n" for u in urls)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + rows + "</urlset>\n")
+
+
 def _check_analytics_url(url: str | None) -> str:
     """The address of the temporary visit counter, or '' when it is not configured (then the pages carry no counter)."""
     url = (url or "").strip().rstrip("/")
@@ -632,7 +646,7 @@ def build_site(runs_dir: Path | str, out_dir: Path | str, *, sites_file: str | N
     render("protect.html", out / "protect.html", page="protect", guide_html=guide_html())
     render("browser_check.html", out / "browser-check.html", page="browser-check")
     render("extension.html", out / "extension.html", page="extension", extension_version=extension_version())
-    render("extension_privacy.html", out / "extension-privacy.html", page="extension", policy_html=md_html(POLICY))
+    render("extension_privacy.html", out / "extension-privacy.html", page="extension", policy_html=page_heading(md_html(POLICY)))
     render("request.html", out / "request.html", page="request")
     render("consent.html", out / "consent.html", page="consent")
     render("protection.html", out / "protection.html", page="protection")
@@ -654,6 +668,7 @@ def build_site(runs_dir: Path | str, out_dir: Path | str, *, sites_file: str | N
     for entry in ctx["entries"]:
         render("site.html", out / "sites" / f"{entry['stem']}.html", page="site", s=entry)
     (out / "feed.xml").write_text(_feed(ctx, base_url), encoding="utf-8")
+    (out / "sitemap.xml").write_text(_sitemap(out, base), encoding="utf-8")
     for date in published_dates(ctx["history"], RAW_REPORT_SCANS):
         reports = ctx["history"][date]
         (out / "data" / date).mkdir(parents=True, exist_ok=True)

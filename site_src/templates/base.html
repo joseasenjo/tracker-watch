@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}{{ site_name }}{% endblock %} · {{ site_name }}</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'{% block csp_script %}{% endblock %}; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'{% if analytics_url %} {{ analytics_url }}{% endif %}{% block csp_connect %}{% endblock %}; object-src 'none'; base-uri 'self'; form-action 'self'{% block csp_form %}{% endblock %}">
+  <title>{% block full_title %}{% block title %}{{ site_name }}{% endblock %} · {{ site_name }}{% endblock %}</title>
   <meta name="description" content="{% block description %}Weekly, reproducible measurement of the third-party tracking services contacted by news websites before any user interaction.{% endblock %}">
   <link rel="stylesheet" href="{{ root }}assets/style.css?v={{ asset_v }}">
   <link rel="alternate" type="application/rss+xml" title="{{ site_name }}" href="{{ root }}feed.xml">
